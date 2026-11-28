@@ -1,0 +1,73 @@
+{
+  "analysis": "Sobol first-order and total-order sensitivity analysis",
+  "design": {
+    "parameters": [
+      "Substitution Erosion Rate",
+      "Capability Recovery Time",
+      "Knowledge Lifetime",
+      "Shortcut Evaluation Effort",
+      "Innovation Maintenance Load",
+      "Knowledge Capacity Gain"
+    ],
+    "bounds": [
+      [
+        0.4,
+        1.0
+      ],
+      [
+        0.25,
+        0.75
+      ],
+      [
+        0.25,
+        0.75
+      ],
+      [
+        0.2,
+        0.5
+      ],
+      [
+        0.25,
+        0.75
+      ],
+      [
+        0.25,
+        0.75
+      ]
+    ],
+    "rows_per_block": 8,
+    "block_sizes_analyzed": [
+      128,
+      256,
+      512
+    ],
+    "total_rows_available": 4096,
+    "calc_second_order": false
+  },
+  "estimation": {
+    "num_resamples": 2000,
+    "conf_level": 0.95,
+    "seed": 20260920,
+    "confidence_columns_interpretation": "SALib S1_conf and ST_conf are reported as 95% confidence half-widths."
+  },
+  "primary_outputs": [
+    "Unresolved Candidate Pool - Time Average",
+    "Human Cognitive Evaluation Capability - Month 60",
+    "Validated Organizational Knowledge Base - Month 60",
+    "Active Innovation Portfolio - Month 60"
+  ],
+  "input_file": "HISTORICAL_WORKSPACE\\Sobel02_Global_Sensitivity_512_Extension_Package\\Analysis_Results_Extension\\Outcome_Metrics_4096.csv",
+  "output_files": {
+    "indices": "HISTORICAL_WORKSPACE\\Sobel02_Global_Sensitivity_512_Extension_Package\\Analysis_Results_Extension\\Sensitivity_Indices_128_256_512.csv",
+    "comparison": "HISTORICAL_WORKSPACE\\Sobel02_Global_Sensitivity_512_Extension_Package\\Analysis_Results_Extension\\Convergence_Comparison_128_256_512.csv",
+    "summary": "HISTORICAL_WORKSPACE\\Sobel02_Global_Sensitivity_512_Extension_Package\\Analysis_Results_Extension\\Convergence_Summary_128_256_512.csv"
+  },
+  "versions": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "SALib": "1.6.0"
+  },
+  "interpretation_note": "Doubling the number of blocks does not by itself prove convergence. Convergence assessment must consider index stability, ranking stability, and uncertainty changes, especially from 256 to 512 blocks."
+}

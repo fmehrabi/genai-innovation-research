@@ -1,0 +1,453 @@
+{
+  "phase": "Phase 3F — Fresh external Vensim validation",
+  "code_version": "3F.2.0-REBUILD",
+  "overall_status": "PASSED",
+  "fatal_error": null,
+  "method": {
+    "new_vensim_parameter_vectors": 512,
+    "new_vensim_statuses": 4,
+    "total_new_vensim_runs": 2048,
+    "target_convention": {
+      "UCP Time Average Improvement": "Base - Policy",
+      "HCEC Month 60 Improvement": "Policy - Base",
+      "VOKB Month 60 Improvement": "Policy - Base",
+      "AIP Month 60 Improvement": "Policy - Base"
+    },
+    "ucp_time_average_method": "np.trapezoid(path, x=0..60 months) / 60, identical to frozen Phase-2 method",
+    "models_retrained_or_retuned": false,
+    "rules_modified": false,
+    "validation_sample_replaced": false
+  },
+  "versions": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6"
+  },
+  "frozen_inputs": {
+    "Fresh_Validation_Samples.tab": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\06_External_Validation_Design\\Stage_3E_Results\\Fresh_Validation_Samples.tab",
+      "size_bytes": 61266,
+      "sha256": "b3a569a6f9df91ef262bffd4ed6586bbc02efdaf9f97f8f7fd75d33eee686802",
+      "expected_sha256": "b3a569a6f9df91ef262bffd4ed6586bbc02efdaf9f97f8f7fd75d33eee686802",
+      "hash_match": true
+    },
+    "Fresh_Validation_Predictions_Before_Simulation.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\06_External_Validation_Design\\Stage_3E_Results\\Fresh_Validation_Predictions_Before_Simulation.csv",
+      "size_bytes": 3322693,
+      "sha256": "9dfd6cca0b07a480c62480d2c32412c5a37f0d60bc200031f7ed61960cf9b9ba",
+      "expected_sha256": "9dfd6cca0b07a480c62480d2c32412c5a37f0d60bc200031f7ed61960cf9b9ba",
+      "hash_match": true
+    },
+    "Validation_Freeze_Manifest.json": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\06_External_Validation_Design\\Stage_3E_Results\\Validation_Freeze_Manifest.json",
+      "size_bytes": 6152,
+      "sha256": "1fb6c1e2030cf9e017a73ff64cc261d87a89ec35457e2d5a8bee7673f79651ef",
+      "expected_sha256": "1fb6c1e2030cf9e017a73ff64cc261d87a89ec35457e2d5a8bee7673f79651ef",
+      "hash_match": true
+    },
+    "Tree_Conditional_Rules.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\05_Interpretation\\Stage_3D_Results\\Tree_Conditional_Rules.csv",
+      "size_bytes": 57336,
+      "sha256": "83de0826b7036cc5d28bfaa9b5bae596b77c69aa7600685a154d91a506730a29",
+      "expected_sha256": "83de0826b7036cc5d28bfaa9b5bae596b77c69aa7600685a154d91a506730a29",
+      "hash_match": true
+    },
+    "Model_Performance_Comparison.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\05_Interpretation\\Stage_3D_Results\\Model_Performance_Comparison.csv",
+      "size_bytes": 4890,
+      "sha256": "5ac82e6b04e75ba18a7a8a67bc9fb34052c1fcf6779270e58c282f867f770aa6",
+      "expected_sha256": "5ac82e6b04e75ba18a7a8a67bc9fb34052c1fcf6779270e58c282f867f770aa6",
+      "hash_match": true
+    }
+  },
+  "raw_exports": {
+    "Base": {
+      "file": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\07_External_Vensim_Validation\\FreshValidation_Base.tab",
+      "size_bytes": 31337368,
+      "sha256": "a0a3c153952aa3349fe4fe4554d9560dc3c5130b17550f4c1306cfc3317338ef",
+      "rows": 512,
+      "columns": 7691,
+      "simulation_sequence_exact_1_to_512": true,
+      "parameter_checks": {
+        "Substitution Erosion Rate": {
+          "max_abs_difference_vs_frozen_sample": 5.170609952420691e-07,
+          "count_bad": 0
+        },
+        "Capability Recovery Time": {
+          "max_abs_difference_vs_frozen_sample": 5.273031593588939e-07,
+          "count_bad": 0
+        },
+        "Knowledge Lifetime": {
+          "max_abs_difference_vs_frozen_sample": 5.158795417514739e-07,
+          "count_bad": 0
+        },
+        "Shortcut Evaluation Effort": {
+          "max_abs_difference_vs_frozen_sample": 5.090079008840398e-07,
+          "count_bad": 0
+        },
+        "Innovation Maintenance Load": {
+          "max_abs_difference_vs_frozen_sample": 5.15049606519824e-07,
+          "count_bad": 0
+        },
+        "Knowledge Capacity Gain": {
+          "max_abs_difference_vs_frozen_sample": 5.122586786421301e-07,
+          "count_bad": 0
+        }
+      },
+      "stock_checks": {
+        "Unresolved Candidate Pool": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 2.42575,
+          "maximum": 926.333,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        },
+        "Human Cognitive Evaluation Capability": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 21.586,
+          "maximum": 96.8698,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0,
+          "above_100_beyond_tolerance_count": 0
+        },
+        "Validated Organizational Knowledge Base": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 2.82501,
+          "maximum": 8.93597,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        },
+        "Active Innovation Portfolio": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 32.2077,
+          "maximum": 66.5116,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        }
+      },
+      "time_grid_structure": {
+        "time_columns_per_stock": 1921,
+        "T1_month": 0.0,
+        "T1921_month": 60.0,
+        "save_interval_month": 0.03125
+      },
+      "passed": true
+    },
+    "Adaptive": {
+      "file": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\07_External_Vensim_Validation\\FreshValidation_Adaptive.tab",
+      "size_bytes": 31335347,
+      "sha256": "9807fdfd8fab339b8b070a7b94c34bef5988c88eb8c8cbc25fb2e1f1e9a76532",
+      "rows": 512,
+      "columns": 7691,
+      "simulation_sequence_exact_1_to_512": true,
+      "parameter_checks": {
+        "Substitution Erosion Rate": {
+          "max_abs_difference_vs_frozen_sample": 5.170609952420691e-07,
+          "count_bad": 0
+        },
+        "Capability Recovery Time": {
+          "max_abs_difference_vs_frozen_sample": 5.273031593588939e-07,
+          "count_bad": 0
+        },
+        "Knowledge Lifetime": {
+          "max_abs_difference_vs_frozen_sample": 5.158795417514739e-07,
+          "count_bad": 0
+        },
+        "Shortcut Evaluation Effort": {
+          "max_abs_difference_vs_frozen_sample": 5.090079008840398e-07,
+          "count_bad": 0
+        },
+        "Innovation Maintenance Load": {
+          "max_abs_difference_vs_frozen_sample": 5.15049606519824e-07,
+          "count_bad": 0
+        },
+        "Knowledge Capacity Gain": {
+          "max_abs_difference_vs_frozen_sample": 5.122586786421301e-07,
+          "count_bad": 0
+        }
+      },
+      "stock_checks": {
+        "Unresolved Candidate Pool": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 2.42575,
+          "maximum": 35.9912,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        },
+        "Human Cognitive Evaluation Capability": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 73.3586,
+          "maximum": 96.8698,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0,
+          "above_100_beyond_tolerance_count": 0
+        },
+        "Validated Organizational Knowledge Base": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 3.48133,
+          "maximum": 8.93597,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        },
+        "Active Innovation Portfolio": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 38.5793,
+          "maximum": 66.7258,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        }
+      },
+      "time_grid_structure": {
+        "time_columns_per_stock": 1921,
+        "T1_month": 0.0,
+        "T1921_month": 60.0,
+        "save_interval_month": 0.03125
+      },
+      "passed": true
+    },
+    "Protected": {
+      "file": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\07_External_Vensim_Validation\\FreshValidation_Protected.tab",
+      "size_bytes": 31337085,
+      "sha256": "fe1b414d386d3d071a62151ccf6a2f4377e999b52f09568e81e92b3a4d4eac4f",
+      "rows": 512,
+      "columns": 7691,
+      "simulation_sequence_exact_1_to_512": true,
+      "parameter_checks": {
+        "Substitution Erosion Rate": {
+          "max_abs_difference_vs_frozen_sample": 5.170609952420691e-07,
+          "count_bad": 0
+        },
+        "Capability Recovery Time": {
+          "max_abs_difference_vs_frozen_sample": 5.273031593588939e-07,
+          "count_bad": 0
+        },
+        "Knowledge Lifetime": {
+          "max_abs_difference_vs_frozen_sample": 5.158795417514739e-07,
+          "count_bad": 0
+        },
+        "Shortcut Evaluation Effort": {
+          "max_abs_difference_vs_frozen_sample": 5.090079008840398e-07,
+          "count_bad": 0
+        },
+        "Innovation Maintenance Load": {
+          "max_abs_difference_vs_frozen_sample": 5.15049606519824e-07,
+          "count_bad": 0
+        },
+        "Knowledge Capacity Gain": {
+          "max_abs_difference_vs_frozen_sample": 5.122586786421301e-07,
+          "count_bad": 0
+        }
+      },
+      "stock_checks": {
+        "Unresolved Candidate Pool": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 2.42575,
+          "maximum": 810.438,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        },
+        "Human Cognitive Evaluation Capability": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 61.6311,
+          "maximum": 96.8698,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0,
+          "above_100_beyond_tolerance_count": 0
+        },
+        "Validated Organizational Knowledge Base": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 3.48133,
+          "maximum": 8.93597,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        },
+        "Active Innovation Portfolio": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 36.6562,
+          "maximum": 66.5116,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        }
+      },
+      "time_grid_structure": {
+        "time_columns_per_stock": 1921,
+        "T1_month": 0.0,
+        "T1921_month": 60.0,
+        "save_interval_month": 0.03125
+      },
+      "passed": true
+    },
+    "Additional": {
+      "file": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\07_External_Vensim_Validation\\FreshValidation_Additional.tab",
+      "size_bytes": 31354375,
+      "sha256": "cf788b054a821eb4660f40ce4c6dae32bc9e81451540df0da04f2841ccd2aaf0",
+      "rows": 512,
+      "columns": 7691,
+      "simulation_sequence_exact_1_to_512": true,
+      "parameter_checks": {
+        "Substitution Erosion Rate": {
+          "max_abs_difference_vs_frozen_sample": 5.170609952420691e-07,
+          "count_bad": 0
+        },
+        "Capability Recovery Time": {
+          "max_abs_difference_vs_frozen_sample": 5.273031593588939e-07,
+          "count_bad": 0
+        },
+        "Knowledge Lifetime": {
+          "max_abs_difference_vs_frozen_sample": 5.158795417514739e-07,
+          "count_bad": 0
+        },
+        "Shortcut Evaluation Effort": {
+          "max_abs_difference_vs_frozen_sample": 5.090079008840398e-07,
+          "count_bad": 0
+        },
+        "Innovation Maintenance Load": {
+          "max_abs_difference_vs_frozen_sample": 5.15049606519824e-07,
+          "count_bad": 0
+        },
+        "Knowledge Capacity Gain": {
+          "max_abs_difference_vs_frozen_sample": 5.122586786421301e-07,
+          "count_bad": 0
+        }
+      },
+      "stock_checks": {
+        "Unresolved Candidate Pool": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 2.42575,
+          "maximum": 1008.18,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        },
+        "Human Cognitive Evaluation Capability": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 27.9023,
+          "maximum": 95.1843,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0,
+          "above_100_beyond_tolerance_count": 0
+        },
+        "Validated Organizational Knowledge Base": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 2.70601,
+          "maximum": 8.35438,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        },
+        "Active Innovation Portfolio": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "minimum": 32.0022,
+          "maximum": 62.0293,
+          "initial_max_abs_difference": 0.0,
+          "below_zero_beyond_tolerance_count": 0
+        }
+      },
+      "time_grid_structure": {
+        "time_columns_per_stock": 1921,
+        "T1_month": 0.0,
+        "T1921_month": 60.0,
+        "save_interval_month": 0.03125
+      },
+      "passed": true
+    }
+  },
+  "checks": {
+    "freeze_integrity": {
+      "all_frozen_hashes_match": true,
+      "prediction_parameter_max_abs_difference_vs_sample": 0.0,
+      "frozen_prediction_rows": 6144,
+      "frozen_rule_rows": 90,
+      "passed": true
+    },
+    "cross_status_pairing": {
+      "same_512_parameter_vectors_across_all_four_statuses": true,
+      "maximum_absolute_differences_vs_base": {
+        "Adaptive": 0.0,
+        "Protected": 0.0,
+        "Additional": 0.0
+      },
+      "passed": true
+    },
+    "external_validation": {
+      "prediction_actual_rows": 6144,
+      "policy_outcome_problems": 12,
+      "linear_external_r2_min": 0.5665328032473478,
+      "linear_external_r2_max": 0.9054798297931305,
+      "tree_external_r2_min": 0.6818522505686764,
+      "tree_external_r2_max": 0.8964618527306163,
+      "linear_lower_external_mae_count": 8,
+      "tree_lower_external_mae_count": 4,
+      "internal_external_lower_mae_family_same_count": 12,
+      "external_linear_mae_to_internal_ratio_min": 1.0394429437572792,
+      "external_linear_mae_to_internal_ratio_max": 1.1419761716030132,
+      "external_tree_mae_to_internal_ratio_min": 0.8927384197095968,
+      "external_tree_mae_to_internal_ratio_max": 1.1811908133577633,
+      "passed": true
+    },
+    "rule_validation": {
+      "frozen_rules_total": 90,
+      "externally_represented_rules": 90,
+      "minimum_external_n_per_rule": 28,
+      "maximum_external_n_per_rule": 139,
+      "rule_mean_direction_replication_count": 90,
+      "rule_mean_direction_replication_total": 90,
+      "median_run_level_direction_concordance_percent": 100.0,
+      "minimum_run_level_direction_concordance_percent": 37.81512605042017,
+      "passed": true
+    }
+  },
+  "outputs": {
+    "External_Outcome_Metrics.csv": {
+      "size_bytes": 402183,
+      "sha256": "f7e697038d5057f45568831ef226babfc4a4406ecc354fb5855504c6a8bad5de"
+    },
+    "External_Paired_Targets.csv": {
+      "size_bytes": 353341,
+      "sha256": "0de1a36bea9c8f928270d8d58fd0d2354faf7f132a114b849685b9077902a87f"
+    },
+    "External_Predictions_vs_Actual.csv": {
+      "size_bytes": 3654946,
+      "sha256": "fafc8e0ace80d7036512ac1734cbcbed1cdaf30b75e0e0ee315cbf6051e5eb4c"
+    },
+    "External_Model_Performance.csv": {
+      "size_bytes": 6054,
+      "sha256": "ef47d9d79628989563280e0711725318a025607bd9d01cf4bee994ddfd0e8731"
+    },
+    "External_Problem_Comparison.csv": {
+      "size_bytes": 8200,
+      "sha256": "0f6e3ab1c74691816181c4ec578aca910cfd1b358c163b34b18066839fde841f"
+    },
+    "External_Rule_Validation.csv": {
+      "size_bytes": 37623,
+      "sha256": "9d75fe4f5230bb35e83dc84820cf375bfd2846c30bb9396e458b8bde0377a192"
+    },
+    "External_Outcome_Summary.csv": {
+      "size_bytes": 1878,
+      "sha256": "8d6824835a74f0746066ba2911d8fa8c97002c9aa0892c0e731f5d85994390a6"
+    },
+    "Stage_3F_Report_FA.txt": {
+      "size_bytes": 1648,
+      "sha256": "88ad160f369681bd7e60319535ca926f87eaa867ab64d6b9d58e3848942d72d8"
+    },
+    "Stage_3F_External_Validation_REBUILD.py": {
+      "size_bytes": 35911,
+      "sha256": "775214fdd6b6c6d245de1871b8a09eb2f651d265be3ebce8231a19800075f3b7"
+    }
+  }
+}

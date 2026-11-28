@@ -1,0 +1,45 @@
+{
+  "status": "PASSED",
+  "scientific_protection": {
+    "models_retrained": false,
+    "models_retuned": false,
+    "rules_modified": false,
+    "predictions_regenerated": false,
+    "source_files_modified": false
+  },
+  "source_row_checks": {
+    "internal_model_performance": 12,
+    "linear_effect_summary": 72,
+    "conditional_tree_rules": 90,
+    "external_model_performance": 24,
+    "external_predictions_versus_actual_values": 6144,
+    "external_conditional_rule_validation": 90,
+    "global_sensitivity_indices": 72
+  },
+  "publication_output_counts": {
+    "main_figures_portable_network_graphics": 5,
+    "main_figures_portable_document_format": 5,
+    "main_figures_scalable_vector_graphics": 5,
+    "supplementary_figures_portable_network_graphics": 16,
+    "supplementary_figures_portable_document_format": 16,
+    "supplementary_figures_scalable_vector_graphics": 16,
+    "main_tables": 5,
+    "supplementary_tables": 4
+  },
+  "expected_output_counts": {
+    "main_figures_each_format": 5,
+    "supplementary_figures_each_format": 16,
+    "main_tables": 5,
+    "supplementary_tables": 4
+  },
+  "performance_consistency": {
+    "policy_outcome_problems": 12,
+    "same_lower_mean_absolute_error_model_family_internal_and_external": 12
+  },
+  "rule_validation": {
+    "frozen_rules": 90,
+    "rules_replicating_mean_direction": 90,
+    "median_run_level_directional_concordance_percent": 100.0,
+    "minimum_run_level_directional_concordance_percent": 37.81512605042017
+  }
+}

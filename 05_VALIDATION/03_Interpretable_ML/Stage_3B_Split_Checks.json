@@ -1,0 +1,215 @@
+{
+  "phase": "Phase 3B — Frozen grouped development/internal-test split",
+  "code_version": "3B.2.0-REBUILD",
+  "overall_status": "PASSED",
+  "fatal_error": null,
+  "versions": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6"
+  },
+  "inputs": {
+    "Learning_AB_Data.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\02_Data_Audit\\Stage_3A_Results\\Learning_AB_Data.csv",
+      "size_bytes": 513086,
+      "sha256": "1f2cd2cf629b528f6d8397ee27247fcdc63fc0c9ec9213549ff4fbe14d6d12ab",
+      "expected_sha256": "1f2cd2cf629b528f6d8397ee27247fcdc63fc0c9ec9213549ff4fbe14d6d12ab",
+      "hash_match": true
+    },
+    "Learning_Data_Checks.json": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\02_Data_Audit\\Stage_3A_Results\\Learning_Data_Checks.json",
+      "size_bytes": 6115,
+      "sha256": "cdc5e67eab6f10a34e71d38444a03bff5ac5ba978f494ee49899bea5c193ea8a",
+      "expected_sha256": "cdc5e67eab6f10a34e71d38444a03bff5ac5ba978f494ee49899bea5c193ea8a",
+      "hash_match": true
+    }
+  },
+  "checks": {
+    "pre_split_structure": {
+      "rows_total": 3072,
+      "policy_count": 3,
+      "sampling_blocks": 512,
+      "A_and_B_exactly_once_per_policy_block": true,
+      "per_policy": {
+        "Policy_Adaptive_Admission_Control": {
+          "rows": 1024,
+          "blocks": 512,
+          "A_rows": 512,
+          "B_rows": 512,
+          "A_and_B_exactly_once_per_block": true
+        },
+        "Policy_Protected_Evaluation": {
+          "rows": 1024,
+          "blocks": 512,
+          "A_rows": 512,
+          "B_rows": 512,
+          "A_and_B_exactly_once_per_block": true
+        },
+        "Policy_Additional_Training_Time": {
+          "rows": 1024,
+          "blocks": 512,
+          "A_rows": 512,
+          "B_rows": 512,
+          "A_and_B_exactly_once_per_block": true
+        }
+      }
+    },
+    "frozen_split": {
+      "random_seed": 20260921,
+      "random_generator": "numpy.random.default_rng / PCG64",
+      "selection_algorithm": "Permutation of integer Sampling Blocks 1..512; first 102 permuted blocks = Internal Test; remaining 410 = Development",
+      "development_blocks": 410,
+      "internal_test_blocks": 102,
+      "development_rows_per_policy": 820,
+      "internal_test_rows_per_policy": 204,
+      "block_overlap": 0,
+      "all_512_blocks_covered": true,
+      "same_split_used_for_all_policies": true,
+      "same_split_used_for_all_targets": true,
+      "outcomes_used_to_construct_split": false,
+      "predictors_used_to_construct_split": false,
+      "per_policy": {
+        "Policy_Adaptive_Admission_Control": {
+          "Development rows": 820,
+          "Internal test rows": 204,
+          "Development blocks": 410,
+          "Internal test blocks": 102,
+          "A/B leakage detected": false
+        },
+        "Policy_Protected_Evaluation": {
+          "Development rows": 820,
+          "Internal test rows": 204,
+          "Development blocks": 410,
+          "Internal test blocks": 102,
+          "A/B leakage detected": false
+        },
+        "Policy_Additional_Training_Time": {
+          "Development rows": 820,
+          "Internal test rows": 204,
+          "Development blocks": 410,
+          "Internal test blocks": 102,
+          "A/B leakage detected": false
+        }
+      },
+      "internal_test_block_ids": [
+        5,
+        8,
+        15,
+        17,
+        23,
+        28,
+        29,
+        36,
+        38,
+        39,
+        42,
+        47,
+        51,
+        54,
+        59,
+        65,
+        67,
+        78,
+        93,
+        99,
+        103,
+        106,
+        110,
+        114,
+        116,
+        134,
+        135,
+        138,
+        139,
+        145,
+        146,
+        148,
+        160,
+        165,
+        168,
+        184,
+        185,
+        190,
+        198,
+        203,
+        208,
+        235,
+        238,
+        246,
+        252,
+        253,
+        267,
+        268,
+        274,
+        276,
+        283,
+        285,
+        288,
+        289,
+        295,
+        298,
+        304,
+        305,
+        306,
+        313,
+        316,
+        322,
+        329,
+        331,
+        343,
+        345,
+        350,
+        353,
+        354,
+        355,
+        363,
+        367,
+        369,
+        372,
+        396,
+        399,
+        400,
+        401,
+        403,
+        411,
+        413,
+        420,
+        421,
+        424,
+        427,
+        429,
+        434,
+        439,
+        441,
+        451,
+        457,
+        459,
+        467,
+        474,
+        481,
+        482,
+        486,
+        488,
+        493,
+        501,
+        506,
+        509
+      ]
+    }
+  },
+  "outputs": {
+    "Learning_Data_Split.csv": {
+      "size_bytes": 8822,
+      "sha256": "e471fcbca70d32e1ed4a1f4d932ccd46609be1ca5c52daf1d42cd2911498792a"
+    },
+    "Learning_Protocol.json": {
+      "size_bytes": 2683,
+      "sha256": "9a6f471e9edec2007a6d382d686ecee53684f3f0ab9b8d4065df97d33d7b267f"
+    },
+    "Stage_3B_Freeze_Split_REBUILD.py": {
+      "size_bytes": 17997,
+      "sha256": "41362fee533a9d1dfcf3c6e127f905d2e69d584cb0296bfe9d82ada2efad47a8"
+    }
+  }
+}

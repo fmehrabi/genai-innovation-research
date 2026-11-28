@@ -1,0 +1,2049 @@
+Simulation Number	Sampling Block	Row Role	Replaced Parameter
+1	1	First independent vector	
+2	1	Single parameter replacement	Substitution Erosion Rate
+3	1	Single parameter replacement	Capability Recovery Time
+4	1	Single parameter replacement	Knowledge Lifetime
+5	1	Single parameter replacement	Shortcut Evaluation Effort
+6	1	Single parameter replacement	Innovation Maintenance Load
+7	1	Single parameter replacement	Knowledge Capacity Gain
+8	1	Second independent vector	
+9	2	First independent vector	
+10	2	Single parameter replacement	Substitution Erosion Rate
+11	2	Single parameter replacement	Capability Recovery Time
+12	2	Single parameter replacement	Knowledge Lifetime
+13	2	Single parameter replacement	Shortcut Evaluation Effort
+14	2	Single parameter replacement	Innovation Maintenance Load
+15	2	Single parameter replacement	Knowledge Capacity Gain
+16	2	Second independent vector	
+17	3	First independent vector	
+18	3	Single parameter replacement	Substitution Erosion Rate
+19	3	Single parameter replacement	Capability Recovery Time
+20	3	Single parameter replacement	Knowledge Lifetime
+21	3	Single parameter replacement	Shortcut Evaluation Effort
+22	3	Single parameter replacement	Innovation Maintenance Load
+23	3	Single parameter replacement	Knowledge Capacity Gain
+24	3	Second independent vector	
+25	4	First independent vector	
+26	4	Single parameter replacement	Substitution Erosion Rate
+27	4	Single parameter replacement	Capability Recovery Time
+28	4	Single parameter replacement	Knowledge Lifetime
+29	4	Single parameter replacement	Shortcut Evaluation Effort
+30	4	Single parameter replacement	Innovation Maintenance Load
+31	4	Single parameter replacement	Knowledge Capacity Gain
+32	4	Second independent vector	
+33	5	First independent vector	
+34	5	Single parameter replacement	Substitution Erosion Rate
+35	5	Single parameter replacement	Capability Recovery Time
+36	5	Single parameter replacement	Knowledge Lifetime
+37	5	Single parameter replacement	Shortcut Evaluation Effort
+38	5	Single parameter replacement	Innovation Maintenance Load
+39	5	Single parameter replacement	Knowledge Capacity Gain
+40	5	Second independent vector	
+41	6	First independent vector	
+42	6	Single parameter replacement	Substitution Erosion Rate
+43	6	Single parameter replacement	Capability Recovery Time
+44	6	Single parameter replacement	Knowledge Lifetime
+45	6	Single parameter replacement	Shortcut Evaluation Effort
+46	6	Single parameter replacement	Innovation Maintenance Load
+47	6	Single parameter replacement	Knowledge Capacity Gain
+48	6	Second independent vector	
+49	7	First independent vector	
+50	7	Single parameter replacement	Substitution Erosion Rate
+51	7	Single parameter replacement	Capability Recovery Time
+52	7	Single parameter replacement	Knowledge Lifetime
+53	7	Single parameter replacement	Shortcut Evaluation Effort
+54	7	Single parameter replacement	Innovation Maintenance Load
+55	7	Single parameter replacement	Knowledge Capacity Gain
+56	7	Second independent vector	
+57	8	First independent vector	
+58	8	Single parameter replacement	Substitution Erosion Rate
+59	8	Single parameter replacement	Capability Recovery Time
+60	8	Single parameter replacement	Knowledge Lifetime
+61	8	Single parameter replacement	Shortcut Evaluation Effort
+62	8	Single parameter replacement	Innovation Maintenance Load
+63	8	Single parameter replacement	Knowledge Capacity Gain
+64	8	Second independent vector	
+65	9	First independent vector	
+66	9	Single parameter replacement	Substitution Erosion Rate
+67	9	Single parameter replacement	Capability Recovery Time
+68	9	Single parameter replacement	Knowledge Lifetime
+69	9	Single parameter replacement	Shortcut Evaluation Effort
+70	9	Single parameter replacement	Innovation Maintenance Load
+71	9	Single parameter replacement	Knowledge Capacity Gain
+72	9	Second independent vector	
+73	10	First independent vector	
+74	10	Single parameter replacement	Substitution Erosion Rate
+75	10	Single parameter replacement	Capability Recovery Time
+76	10	Single parameter replacement	Knowledge Lifetime
+77	10	Single parameter replacement	Shortcut Evaluation Effort
+78	10	Single parameter replacement	Innovation Maintenance Load
+79	10	Single parameter replacement	Knowledge Capacity Gain
+80	10	Second independent vector	
+81	11	First independent vector	
+82	11	Single parameter replacement	Substitution Erosion Rate
+83	11	Single parameter replacement	Capability Recovery Time
+84	11	Single parameter replacement	Knowledge Lifetime
+85	11	Single parameter replacement	Shortcut Evaluation Effort
+86	11	Single parameter replacement	Innovation Maintenance Load
+87	11	Single parameter replacement	Knowledge Capacity Gain
+88	11	Second independent vector	
+89	12	First independent vector	
+90	12	Single parameter replacement	Substitution Erosion Rate
+91	12	Single parameter replacement	Capability Recovery Time
+92	12	Single parameter replacement	Knowledge Lifetime
+93	12	Single parameter replacement	Shortcut Evaluation Effort
+94	12	Single parameter replacement	Innovation Maintenance Load
+95	12	Single parameter replacement	Knowledge Capacity Gain
+96	12	Second independent vector	
+97	13	First independent vector	
+98	13	Single parameter replacement	Substitution Erosion Rate
+99	13	Single parameter replacement	Capability Recovery Time
+100	13	Single parameter replacement	Knowledge Lifetime
+101	13	Single parameter replacement	Shortcut Evaluation Effort
+102	13	Single parameter replacement	Innovation Maintenance Load
+103	13	Single parameter replacement	Knowledge Capacity Gain
+104	13	Second independent vector	
+105	14	First independent vector	
+106	14	Single parameter replacement	Substitution Erosion Rate
+107	14	Single parameter replacement	Capability Recovery Time
+108	14	Single parameter replacement	Knowledge Lifetime
+109	14	Single parameter replacement	Shortcut Evaluation Effort
+110	14	Single parameter replacement	Innovation Maintenance Load
+111	14	Single parameter replacement	Knowledge Capacity Gain
+112	14	Second independent vector	
+113	15	First independent vector	
+114	15	Single parameter replacement	Substitution Erosion Rate
+115	15	Single parameter replacement	Capability Recovery Time
+116	15	Single parameter replacement	Knowledge Lifetime
+117	15	Single parameter replacement	Shortcut Evaluation Effort
+118	15	Single parameter replacement	Innovation Maintenance Load
+119	15	Single parameter replacement	Knowledge Capacity Gain
+120	15	Second independent vector	
+121	16	First independent vector	
+122	16	Single parameter replacement	Substitution Erosion Rate
+123	16	Single parameter replacement	Capability Recovery Time
+124	16	Single parameter replacement	Knowledge Lifetime
+125	16	Single parameter replacement	Shortcut Evaluation Effort
+126	16	Single parameter replacement	Innovation Maintenance Load
+127	16	Single parameter replacement	Knowledge Capacity Gain
+128	16	Second independent vector	
+129	17	First independent vector	
+130	17	Single parameter replacement	Substitution Erosion Rate
+131	17	Single parameter replacement	Capability Recovery Time
+132	17	Single parameter replacement	Knowledge Lifetime
+133	17	Single parameter replacement	Shortcut Evaluation Effort
+134	17	Single parameter replacement	Innovation Maintenance Load
+135	17	Single parameter replacement	Knowledge Capacity Gain
+136	17	Second independent vector	
+137	18	First independent vector	
+138	18	Single parameter replacement	Substitution Erosion Rate
+139	18	Single parameter replacement	Capability Recovery Time
+140	18	Single parameter replacement	Knowledge Lifetime
+141	18	Single parameter replacement	Shortcut Evaluation Effort
+142	18	Single parameter replacement	Innovation Maintenance Load
+143	18	Single parameter replacement	Knowledge Capacity Gain
+144	18	Second independent vector	
+145	19	First independent vector	
+146	19	Single parameter replacement	Substitution Erosion Rate
+147	19	Single parameter replacement	Capability Recovery Time
+148	19	Single parameter replacement	Knowledge Lifetime
+149	19	Single parameter replacement	Shortcut Evaluation Effort
+150	19	Single parameter replacement	Innovation Maintenance Load
+151	19	Single parameter replacement	Knowledge Capacity Gain
+152	19	Second independent vector	
+153	20	First independent vector	
+154	20	Single parameter replacement	Substitution Erosion Rate
+155	20	Single parameter replacement	Capability Recovery Time
+156	20	Single parameter replacement	Knowledge Lifetime
+157	20	Single parameter replacement	Shortcut Evaluation Effort
+158	20	Single parameter replacement	Innovation Maintenance Load
+159	20	Single parameter replacement	Knowledge Capacity Gain
+160	20	Second independent vector	
+161	21	First independent vector	
+162	21	Single parameter replacement	Substitution Erosion Rate
+163	21	Single parameter replacement	Capability Recovery Time
+164	21	Single parameter replacement	Knowledge Lifetime
+165	21	Single parameter replacement	Shortcut Evaluation Effort
+166	21	Single parameter replacement	Innovation Maintenance Load
+167	21	Single parameter replacement	Knowledge Capacity Gain
+168	21	Second independent vector	
+169	22	First independent vector	
+170	22	Single parameter replacement	Substitution Erosion Rate
+171	22	Single parameter replacement	Capability Recovery Time
+172	22	Single parameter replacement	Knowledge Lifetime
+173	22	Single parameter replacement	Shortcut Evaluation Effort
+174	22	Single parameter replacement	Innovation Maintenance Load
+175	22	Single parameter replacement	Knowledge Capacity Gain
+176	22	Second independent vector	
+177	23	First independent vector	
+178	23	Single parameter replacement	Substitution Erosion Rate
+179	23	Single parameter replacement	Capability Recovery Time
+180	23	Single parameter replacement	Knowledge Lifetime
+181	23	Single parameter replacement	Shortcut Evaluation Effort
+182	23	Single parameter replacement	Innovation Maintenance Load
+183	23	Single parameter replacement	Knowledge Capacity Gain
+184	23	Second independent vector	
+185	24	First independent vector	
+186	24	Single parameter replacement	Substitution Erosion Rate
+187	24	Single parameter replacement	Capability Recovery Time
+188	24	Single parameter replacement	Knowledge Lifetime
+189	24	Single parameter replacement	Shortcut Evaluation Effort
+190	24	Single parameter replacement	Innovation Maintenance Load
+191	24	Single parameter replacement	Knowledge Capacity Gain
+192	24	Second independent vector	
+193	25	First independent vector	
+194	25	Single parameter replacement	Substitution Erosion Rate
+195	25	Single parameter replacement	Capability Recovery Time
+196	25	Single parameter replacement	Knowledge Lifetime
+197	25	Single parameter replacement	Shortcut Evaluation Effort
+198	25	Single parameter replacement	Innovation Maintenance Load
+199	25	Single parameter replacement	Knowledge Capacity Gain
+200	25	Second independent vector	
+201	26	First independent vector	
+202	26	Single parameter replacement	Substitution Erosion Rate
+203	26	Single parameter replacement	Capability Recovery Time
+204	26	Single parameter replacement	Knowledge Lifetime
+205	26	Single parameter replacement	Shortcut Evaluation Effort
+206	26	Single parameter replacement	Innovation Maintenance Load
+207	26	Single parameter replacement	Knowledge Capacity Gain
+208	26	Second independent vector	
+209	27	First independent vector	
+210	27	Single parameter replacement	Substitution Erosion Rate
+211	27	Single parameter replacement	Capability Recovery Time
+212	27	Single parameter replacement	Knowledge Lifetime
+213	27	Single parameter replacement	Shortcut Evaluation Effort
+214	27	Single parameter replacement	Innovation Maintenance Load
+215	27	Single parameter replacement	Knowledge Capacity Gain
+216	27	Second independent vector	
+217	28	First independent vector	
+218	28	Single parameter replacement	Substitution Erosion Rate
+219	28	Single parameter replacement	Capability Recovery Time
+220	28	Single parameter replacement	Knowledge Lifetime
+221	28	Single parameter replacement	Shortcut Evaluation Effort
+222	28	Single parameter replacement	Innovation Maintenance Load
+223	28	Single parameter replacement	Knowledge Capacity Gain
+224	28	Second independent vector	
+225	29	First independent vector	
+226	29	Single parameter replacement	Substitution Erosion Rate
+227	29	Single parameter replacement	Capability Recovery Time
+228	29	Single parameter replacement	Knowledge Lifetime
+229	29	Single parameter replacement	Shortcut Evaluation Effort
+230	29	Single parameter replacement	Innovation Maintenance Load
+231	29	Single parameter replacement	Knowledge Capacity Gain
+232	29	Second independent vector	
+233	30	First independent vector	
+234	30	Single parameter replacement	Substitution Erosion Rate
+235	30	Single parameter replacement	Capability Recovery Time
+236	30	Single parameter replacement	Knowledge Lifetime
+237	30	Single parameter replacement	Shortcut Evaluation Effort
+238	30	Single parameter replacement	Innovation Maintenance Load
+239	30	Single parameter replacement	Knowledge Capacity Gain
+240	30	Second independent vector	
+241	31	First independent vector	
+242	31	Single parameter replacement	Substitution Erosion Rate
+243	31	Single parameter replacement	Capability Recovery Time
+244	31	Single parameter replacement	Knowledge Lifetime
+245	31	Single parameter replacement	Shortcut Evaluation Effort
+246	31	Single parameter replacement	Innovation Maintenance Load
+247	31	Single parameter replacement	Knowledge Capacity Gain
+248	31	Second independent vector	
+249	32	First independent vector	
+250	32	Single parameter replacement	Substitution Erosion Rate
+251	32	Single parameter replacement	Capability Recovery Time
+252	32	Single parameter replacement	Knowledge Lifetime
+253	32	Single parameter replacement	Shortcut Evaluation Effort
+254	32	Single parameter replacement	Innovation Maintenance Load
+255	32	Single parameter replacement	Knowledge Capacity Gain
+256	32	Second independent vector	
+257	33	First independent vector	
+258	33	Single parameter replacement	Substitution Erosion Rate
+259	33	Single parameter replacement	Capability Recovery Time
+260	33	Single parameter replacement	Knowledge Lifetime
+261	33	Single parameter replacement	Shortcut Evaluation Effort
+262	33	Single parameter replacement	Innovation Maintenance Load
+263	33	Single parameter replacement	Knowledge Capacity Gain
+264	33	Second independent vector	
+265	34	First independent vector	
+266	34	Single parameter replacement	Substitution Erosion Rate
+267	34	Single parameter replacement	Capability Recovery Time
+268	34	Single parameter replacement	Knowledge Lifetime
+269	34	Single parameter replacement	Shortcut Evaluation Effort
+270	34	Single parameter replacement	Innovation Maintenance Load
+271	34	Single parameter replacement	Knowledge Capacity Gain
+272	34	Second independent vector	
+273	35	First independent vector	
+274	35	Single parameter replacement	Substitution Erosion Rate
+275	35	Single parameter replacement	Capability Recovery Time
+276	35	Single parameter replacement	Knowledge Lifetime
+277	35	Single parameter replacement	Shortcut Evaluation Effort
+278	35	Single parameter replacement	Innovation Maintenance Load
+279	35	Single parameter replacement	Knowledge Capacity Gain
+280	35	Second independent vector	
+281	36	First independent vector	
+282	36	Single parameter replacement	Substitution Erosion Rate
+283	36	Single parameter replacement	Capability Recovery Time
+284	36	Single parameter replacement	Knowledge Lifetime
+285	36	Single parameter replacement	Shortcut Evaluation Effort
+286	36	Single parameter replacement	Innovation Maintenance Load
+287	36	Single parameter replacement	Knowledge Capacity Gain
+288	36	Second independent vector	
+289	37	First independent vector	
+290	37	Single parameter replacement	Substitution Erosion Rate
+291	37	Single parameter replacement	Capability Recovery Time
+292	37	Single parameter replacement	Knowledge Lifetime
+293	37	Single parameter replacement	Shortcut Evaluation Effort
+294	37	Single parameter replacement	Innovation Maintenance Load
+295	37	Single parameter replacement	Knowledge Capacity Gain
+296	37	Second independent vector	
+297	38	First independent vector	
+298	38	Single parameter replacement	Substitution Erosion Rate
+299	38	Single parameter replacement	Capability Recovery Time
+300	38	Single parameter replacement	Knowledge Lifetime
+301	38	Single parameter replacement	Shortcut Evaluation Effort
+302	38	Single parameter replacement	Innovation Maintenance Load
+303	38	Single parameter replacement	Knowledge Capacity Gain
+304	38	Second independent vector	
+305	39	First independent vector	
+306	39	Single parameter replacement	Substitution Erosion Rate
+307	39	Single parameter replacement	Capability Recovery Time
+308	39	Single parameter replacement	Knowledge Lifetime
+309	39	Single parameter replacement	Shortcut Evaluation Effort
+310	39	Single parameter replacement	Innovation Maintenance Load
+311	39	Single parameter replacement	Knowledge Capacity Gain
+312	39	Second independent vector	
+313	40	First independent vector	
+314	40	Single parameter replacement	Substitution Erosion Rate
+315	40	Single parameter replacement	Capability Recovery Time
+316	40	Single parameter replacement	Knowledge Lifetime
+317	40	Single parameter replacement	Shortcut Evaluation Effort
+318	40	Single parameter replacement	Innovation Maintenance Load
+319	40	Single parameter replacement	Knowledge Capacity Gain
+320	40	Second independent vector	
+321	41	First independent vector	
+322	41	Single parameter replacement	Substitution Erosion Rate
+323	41	Single parameter replacement	Capability Recovery Time
+324	41	Single parameter replacement	Knowledge Lifetime
+325	41	Single parameter replacement	Shortcut Evaluation Effort
+326	41	Single parameter replacement	Innovation Maintenance Load
+327	41	Single parameter replacement	Knowledge Capacity Gain
+328	41	Second independent vector	
+329	42	First independent vector	
+330	42	Single parameter replacement	Substitution Erosion Rate
+331	42	Single parameter replacement	Capability Recovery Time
+332	42	Single parameter replacement	Knowledge Lifetime
+333	42	Single parameter replacement	Shortcut Evaluation Effort
+334	42	Single parameter replacement	Innovation Maintenance Load
+335	42	Single parameter replacement	Knowledge Capacity Gain
+336	42	Second independent vector	
+337	43	First independent vector	
+338	43	Single parameter replacement	Substitution Erosion Rate
+339	43	Single parameter replacement	Capability Recovery Time
+340	43	Single parameter replacement	Knowledge Lifetime
+341	43	Single parameter replacement	Shortcut Evaluation Effort
+342	43	Single parameter replacement	Innovation Maintenance Load
+343	43	Single parameter replacement	Knowledge Capacity Gain
+344	43	Second independent vector	
+345	44	First independent vector	
+346	44	Single parameter replacement	Substitution Erosion Rate
+347	44	Single parameter replacement	Capability Recovery Time
+348	44	Single parameter replacement	Knowledge Lifetime
+349	44	Single parameter replacement	Shortcut Evaluation Effort
+350	44	Single parameter replacement	Innovation Maintenance Load
+351	44	Single parameter replacement	Knowledge Capacity Gain
+352	44	Second independent vector	
+353	45	First independent vector	
+354	45	Single parameter replacement	Substitution Erosion Rate
+355	45	Single parameter replacement	Capability Recovery Time
+356	45	Single parameter replacement	Knowledge Lifetime
+357	45	Single parameter replacement	Shortcut Evaluation Effort
+358	45	Single parameter replacement	Innovation Maintenance Load
+359	45	Single parameter replacement	Knowledge Capacity Gain
+360	45	Second independent vector	
+361	46	First independent vector	
+362	46	Single parameter replacement	Substitution Erosion Rate
+363	46	Single parameter replacement	Capability Recovery Time
+364	46	Single parameter replacement	Knowledge Lifetime
+365	46	Single parameter replacement	Shortcut Evaluation Effort
+366	46	Single parameter replacement	Innovation Maintenance Load
+367	46	Single parameter replacement	Knowledge Capacity Gain
+368	46	Second independent vector	
+369	47	First independent vector	
+370	47	Single parameter replacement	Substitution Erosion Rate
+371	47	Single parameter replacement	Capability Recovery Time
+372	47	Single parameter replacement	Knowledge Lifetime
+373	47	Single parameter replacement	Shortcut Evaluation Effort
+374	47	Single parameter replacement	Innovation Maintenance Load
+375	47	Single parameter replacement	Knowledge Capacity Gain
+376	47	Second independent vector	
+377	48	First independent vector	
+378	48	Single parameter replacement	Substitution Erosion Rate
+379	48	Single parameter replacement	Capability Recovery Time
+380	48	Single parameter replacement	Knowledge Lifetime
+381	48	Single parameter replacement	Shortcut Evaluation Effort
+382	48	Single parameter replacement	Innovation Maintenance Load
+383	48	Single parameter replacement	Knowledge Capacity Gain
+384	48	Second independent vector	
+385	49	First independent vector	
+386	49	Single parameter replacement	Substitution Erosion Rate
+387	49	Single parameter replacement	Capability Recovery Time
+388	49	Single parameter replacement	Knowledge Lifetime
+389	49	Single parameter replacement	Shortcut Evaluation Effort
+390	49	Single parameter replacement	Innovation Maintenance Load
+391	49	Single parameter replacement	Knowledge Capacity Gain
+392	49	Second independent vector	
+393	50	First independent vector	
+394	50	Single parameter replacement	Substitution Erosion Rate
+395	50	Single parameter replacement	Capability Recovery Time
+396	50	Single parameter replacement	Knowledge Lifetime
+397	50	Single parameter replacement	Shortcut Evaluation Effort
+398	50	Single parameter replacement	Innovation Maintenance Load
+399	50	Single parameter replacement	Knowledge Capacity Gain
+400	50	Second independent vector	
+401	51	First independent vector	
+402	51	Single parameter replacement	Substitution Erosion Rate
+403	51	Single parameter replacement	Capability Recovery Time
+404	51	Single parameter replacement	Knowledge Lifetime
+405	51	Single parameter replacement	Shortcut Evaluation Effort
+406	51	Single parameter replacement	Innovation Maintenance Load
+407	51	Single parameter replacement	Knowledge Capacity Gain
+408	51	Second independent vector	
+409	52	First independent vector	
+410	52	Single parameter replacement	Substitution Erosion Rate
+411	52	Single parameter replacement	Capability Recovery Time
+412	52	Single parameter replacement	Knowledge Lifetime
+413	52	Single parameter replacement	Shortcut Evaluation Effort
+414	52	Single parameter replacement	Innovation Maintenance Load
+415	52	Single parameter replacement	Knowledge Capacity Gain
+416	52	Second independent vector	
+417	53	First independent vector	
+418	53	Single parameter replacement	Substitution Erosion Rate
+419	53	Single parameter replacement	Capability Recovery Time
+420	53	Single parameter replacement	Knowledge Lifetime
+421	53	Single parameter replacement	Shortcut Evaluation Effort
+422	53	Single parameter replacement	Innovation Maintenance Load
+423	53	Single parameter replacement	Knowledge Capacity Gain
+424	53	Second independent vector	
+425	54	First independent vector	
+426	54	Single parameter replacement	Substitution Erosion Rate
+427	54	Single parameter replacement	Capability Recovery Time
+428	54	Single parameter replacement	Knowledge Lifetime
+429	54	Single parameter replacement	Shortcut Evaluation Effort
+430	54	Single parameter replacement	Innovation Maintenance Load
+431	54	Single parameter replacement	Knowledge Capacity Gain
+432	54	Second independent vector	
+433	55	First independent vector	
+434	55	Single parameter replacement	Substitution Erosion Rate
+435	55	Single parameter replacement	Capability Recovery Time
+436	55	Single parameter replacement	Knowledge Lifetime
+437	55	Single parameter replacement	Shortcut Evaluation Effort
+438	55	Single parameter replacement	Innovation Maintenance Load
+439	55	Single parameter replacement	Knowledge Capacity Gain
+440	55	Second independent vector	
+441	56	First independent vector	
+442	56	Single parameter replacement	Substitution Erosion Rate
+443	56	Single parameter replacement	Capability Recovery Time
+444	56	Single parameter replacement	Knowledge Lifetime
+445	56	Single parameter replacement	Shortcut Evaluation Effort
+446	56	Single parameter replacement	Innovation Maintenance Load
+447	56	Single parameter replacement	Knowledge Capacity Gain
+448	56	Second independent vector	
+449	57	First independent vector	
+450	57	Single parameter replacement	Substitution Erosion Rate
+451	57	Single parameter replacement	Capability Recovery Time
+452	57	Single parameter replacement	Knowledge Lifetime
+453	57	Single parameter replacement	Shortcut Evaluation Effort
+454	57	Single parameter replacement	Innovation Maintenance Load
+455	57	Single parameter replacement	Knowledge Capacity Gain
+456	57	Second independent vector	
+457	58	First independent vector	
+458	58	Single parameter replacement	Substitution Erosion Rate
+459	58	Single parameter replacement	Capability Recovery Time
+460	58	Single parameter replacement	Knowledge Lifetime
+461	58	Single parameter replacement	Shortcut Evaluation Effort
+462	58	Single parameter replacement	Innovation Maintenance Load
+463	58	Single parameter replacement	Knowledge Capacity Gain
+464	58	Second independent vector	
+465	59	First independent vector	
+466	59	Single parameter replacement	Substitution Erosion Rate
+467	59	Single parameter replacement	Capability Recovery Time
+468	59	Single parameter replacement	Knowledge Lifetime
+469	59	Single parameter replacement	Shortcut Evaluation Effort
+470	59	Single parameter replacement	Innovation Maintenance Load
+471	59	Single parameter replacement	Knowledge Capacity Gain
+472	59	Second independent vector	
+473	60	First independent vector	
+474	60	Single parameter replacement	Substitution Erosion Rate
+475	60	Single parameter replacement	Capability Recovery Time
+476	60	Single parameter replacement	Knowledge Lifetime
+477	60	Single parameter replacement	Shortcut Evaluation Effort
+478	60	Single parameter replacement	Innovation Maintenance Load
+479	60	Single parameter replacement	Knowledge Capacity Gain
+480	60	Second independent vector	
+481	61	First independent vector	
+482	61	Single parameter replacement	Substitution Erosion Rate
+483	61	Single parameter replacement	Capability Recovery Time
+484	61	Single parameter replacement	Knowledge Lifetime
+485	61	Single parameter replacement	Shortcut Evaluation Effort
+486	61	Single parameter replacement	Innovation Maintenance Load
+487	61	Single parameter replacement	Knowledge Capacity Gain
+488	61	Second independent vector	
+489	62	First independent vector	
+490	62	Single parameter replacement	Substitution Erosion Rate
+491	62	Single parameter replacement	Capability Recovery Time
+492	62	Single parameter replacement	Knowledge Lifetime
+493	62	Single parameter replacement	Shortcut Evaluation Effort
+494	62	Single parameter replacement	Innovation Maintenance Load
+495	62	Single parameter replacement	Knowledge Capacity Gain
+496	62	Second independent vector	
+497	63	First independent vector	
+498	63	Single parameter replacement	Substitution Erosion Rate
+499	63	Single parameter replacement	Capability Recovery Time
+500	63	Single parameter replacement	Knowledge Lifetime
+501	63	Single parameter replacement	Shortcut Evaluation Effort
+502	63	Single parameter replacement	Innovation Maintenance Load
+503	63	Single parameter replacement	Knowledge Capacity Gain
+504	63	Second independent vector	
+505	64	First independent vector	
+506	64	Single parameter replacement	Substitution Erosion Rate
+507	64	Single parameter replacement	Capability Recovery Time
+508	64	Single parameter replacement	Knowledge Lifetime
+509	64	Single parameter replacement	Shortcut Evaluation Effort
+510	64	Single parameter replacement	Innovation Maintenance Load
+511	64	Single parameter replacement	Knowledge Capacity Gain
+512	64	Second independent vector	
+513	65	First independent vector	
+514	65	Single parameter replacement	Substitution Erosion Rate
+515	65	Single parameter replacement	Capability Recovery Time
+516	65	Single parameter replacement	Knowledge Lifetime
+517	65	Single parameter replacement	Shortcut Evaluation Effort
+518	65	Single parameter replacement	Innovation Maintenance Load
+519	65	Single parameter replacement	Knowledge Capacity Gain
+520	65	Second independent vector	
+521	66	First independent vector	
+522	66	Single parameter replacement	Substitution Erosion Rate
+523	66	Single parameter replacement	Capability Recovery Time
+524	66	Single parameter replacement	Knowledge Lifetime
+525	66	Single parameter replacement	Shortcut Evaluation Effort
+526	66	Single parameter replacement	Innovation Maintenance Load
+527	66	Single parameter replacement	Knowledge Capacity Gain
+528	66	Second independent vector	
+529	67	First independent vector	
+530	67	Single parameter replacement	Substitution Erosion Rate
+531	67	Single parameter replacement	Capability Recovery Time
+532	67	Single parameter replacement	Knowledge Lifetime
+533	67	Single parameter replacement	Shortcut Evaluation Effort
+534	67	Single parameter replacement	Innovation Maintenance Load
+535	67	Single parameter replacement	Knowledge Capacity Gain
+536	67	Second independent vector	
+537	68	First independent vector	
+538	68	Single parameter replacement	Substitution Erosion Rate
+539	68	Single parameter replacement	Capability Recovery Time
+540	68	Single parameter replacement	Knowledge Lifetime
+541	68	Single parameter replacement	Shortcut Evaluation Effort
+542	68	Single parameter replacement	Innovation Maintenance Load
+543	68	Single parameter replacement	Knowledge Capacity Gain
+544	68	Second independent vector	
+545	69	First independent vector	
+546	69	Single parameter replacement	Substitution Erosion Rate
+547	69	Single parameter replacement	Capability Recovery Time
+548	69	Single parameter replacement	Knowledge Lifetime
+549	69	Single parameter replacement	Shortcut Evaluation Effort
+550	69	Single parameter replacement	Innovation Maintenance Load
+551	69	Single parameter replacement	Knowledge Capacity Gain
+552	69	Second independent vector	
+553	70	First independent vector	
+554	70	Single parameter replacement	Substitution Erosion Rate
+555	70	Single parameter replacement	Capability Recovery Time
+556	70	Single parameter replacement	Knowledge Lifetime
+557	70	Single parameter replacement	Shortcut Evaluation Effort
+558	70	Single parameter replacement	Innovation Maintenance Load
+559	70	Single parameter replacement	Knowledge Capacity Gain
+560	70	Second independent vector	
+561	71	First independent vector	
+562	71	Single parameter replacement	Substitution Erosion Rate
+563	71	Single parameter replacement	Capability Recovery Time
+564	71	Single parameter replacement	Knowledge Lifetime
+565	71	Single parameter replacement	Shortcut Evaluation Effort
+566	71	Single parameter replacement	Innovation Maintenance Load
+567	71	Single parameter replacement	Knowledge Capacity Gain
+568	71	Second independent vector	
+569	72	First independent vector	
+570	72	Single parameter replacement	Substitution Erosion Rate
+571	72	Single parameter replacement	Capability Recovery Time
+572	72	Single parameter replacement	Knowledge Lifetime
+573	72	Single parameter replacement	Shortcut Evaluation Effort
+574	72	Single parameter replacement	Innovation Maintenance Load
+575	72	Single parameter replacement	Knowledge Capacity Gain
+576	72	Second independent vector	
+577	73	First independent vector	
+578	73	Single parameter replacement	Substitution Erosion Rate
+579	73	Single parameter replacement	Capability Recovery Time
+580	73	Single parameter replacement	Knowledge Lifetime
+581	73	Single parameter replacement	Shortcut Evaluation Effort
+582	73	Single parameter replacement	Innovation Maintenance Load
+583	73	Single parameter replacement	Knowledge Capacity Gain
+584	73	Second independent vector	
+585	74	First independent vector	
+586	74	Single parameter replacement	Substitution Erosion Rate
+587	74	Single parameter replacement	Capability Recovery Time
+588	74	Single parameter replacement	Knowledge Lifetime
+589	74	Single parameter replacement	Shortcut Evaluation Effort
+590	74	Single parameter replacement	Innovation Maintenance Load
+591	74	Single parameter replacement	Knowledge Capacity Gain
+592	74	Second independent vector	
+593	75	First independent vector	
+594	75	Single parameter replacement	Substitution Erosion Rate
+595	75	Single parameter replacement	Capability Recovery Time
+596	75	Single parameter replacement	Knowledge Lifetime
+597	75	Single parameter replacement	Shortcut Evaluation Effort
+598	75	Single parameter replacement	Innovation Maintenance Load
+599	75	Single parameter replacement	Knowledge Capacity Gain
+600	75	Second independent vector	
+601	76	First independent vector	
+602	76	Single parameter replacement	Substitution Erosion Rate
+603	76	Single parameter replacement	Capability Recovery Time
+604	76	Single parameter replacement	Knowledge Lifetime
+605	76	Single parameter replacement	Shortcut Evaluation Effort
+606	76	Single parameter replacement	Innovation Maintenance Load
+607	76	Single parameter replacement	Knowledge Capacity Gain
+608	76	Second independent vector	
+609	77	First independent vector	
+610	77	Single parameter replacement	Substitution Erosion Rate
+611	77	Single parameter replacement	Capability Recovery Time
+612	77	Single parameter replacement	Knowledge Lifetime
+613	77	Single parameter replacement	Shortcut Evaluation Effort
+614	77	Single parameter replacement	Innovation Maintenance Load
+615	77	Single parameter replacement	Knowledge Capacity Gain
+616	77	Second independent vector	
+617	78	First independent vector	
+618	78	Single parameter replacement	Substitution Erosion Rate
+619	78	Single parameter replacement	Capability Recovery Time
+620	78	Single parameter replacement	Knowledge Lifetime
+621	78	Single parameter replacement	Shortcut Evaluation Effort
+622	78	Single parameter replacement	Innovation Maintenance Load
+623	78	Single parameter replacement	Knowledge Capacity Gain
+624	78	Second independent vector	
+625	79	First independent vector	
+626	79	Single parameter replacement	Substitution Erosion Rate
+627	79	Single parameter replacement	Capability Recovery Time
+628	79	Single parameter replacement	Knowledge Lifetime
+629	79	Single parameter replacement	Shortcut Evaluation Effort
+630	79	Single parameter replacement	Innovation Maintenance Load
+631	79	Single parameter replacement	Knowledge Capacity Gain
+632	79	Second independent vector	
+633	80	First independent vector	
+634	80	Single parameter replacement	Substitution Erosion Rate
+635	80	Single parameter replacement	Capability Recovery Time
+636	80	Single parameter replacement	Knowledge Lifetime
+637	80	Single parameter replacement	Shortcut Evaluation Effort
+638	80	Single parameter replacement	Innovation Maintenance Load
+639	80	Single parameter replacement	Knowledge Capacity Gain
+640	80	Second independent vector	
+641	81	First independent vector	
+642	81	Single parameter replacement	Substitution Erosion Rate
+643	81	Single parameter replacement	Capability Recovery Time
+644	81	Single parameter replacement	Knowledge Lifetime
+645	81	Single parameter replacement	Shortcut Evaluation Effort
+646	81	Single parameter replacement	Innovation Maintenance Load
+647	81	Single parameter replacement	Knowledge Capacity Gain
+648	81	Second independent vector	
+649	82	First independent vector	
+650	82	Single parameter replacement	Substitution Erosion Rate
+651	82	Single parameter replacement	Capability Recovery Time
+652	82	Single parameter replacement	Knowledge Lifetime
+653	82	Single parameter replacement	Shortcut Evaluation Effort
+654	82	Single parameter replacement	Innovation Maintenance Load
+655	82	Single parameter replacement	Knowledge Capacity Gain
+656	82	Second independent vector	
+657	83	First independent vector	
+658	83	Single parameter replacement	Substitution Erosion Rate
+659	83	Single parameter replacement	Capability Recovery Time
+660	83	Single parameter replacement	Knowledge Lifetime
+661	83	Single parameter replacement	Shortcut Evaluation Effort
+662	83	Single parameter replacement	Innovation Maintenance Load
+663	83	Single parameter replacement	Knowledge Capacity Gain
+664	83	Second independent vector	
+665	84	First independent vector	
+666	84	Single parameter replacement	Substitution Erosion Rate
+667	84	Single parameter replacement	Capability Recovery Time
+668	84	Single parameter replacement	Knowledge Lifetime
+669	84	Single parameter replacement	Shortcut Evaluation Effort
+670	84	Single parameter replacement	Innovation Maintenance Load
+671	84	Single parameter replacement	Knowledge Capacity Gain
+672	84	Second independent vector	
+673	85	First independent vector	
+674	85	Single parameter replacement	Substitution Erosion Rate
+675	85	Single parameter replacement	Capability Recovery Time
+676	85	Single parameter replacement	Knowledge Lifetime
+677	85	Single parameter replacement	Shortcut Evaluation Effort
+678	85	Single parameter replacement	Innovation Maintenance Load
+679	85	Single parameter replacement	Knowledge Capacity Gain
+680	85	Second independent vector	
+681	86	First independent vector	
+682	86	Single parameter replacement	Substitution Erosion Rate
+683	86	Single parameter replacement	Capability Recovery Time
+684	86	Single parameter replacement	Knowledge Lifetime
+685	86	Single parameter replacement	Shortcut Evaluation Effort
+686	86	Single parameter replacement	Innovation Maintenance Load
+687	86	Single parameter replacement	Knowledge Capacity Gain
+688	86	Second independent vector	
+689	87	First independent vector	
+690	87	Single parameter replacement	Substitution Erosion Rate
+691	87	Single parameter replacement	Capability Recovery Time
+692	87	Single parameter replacement	Knowledge Lifetime
+693	87	Single parameter replacement	Shortcut Evaluation Effort
+694	87	Single parameter replacement	Innovation Maintenance Load
+695	87	Single parameter replacement	Knowledge Capacity Gain
+696	87	Second independent vector	
+697	88	First independent vector	
+698	88	Single parameter replacement	Substitution Erosion Rate
+699	88	Single parameter replacement	Capability Recovery Time
+700	88	Single parameter replacement	Knowledge Lifetime
+701	88	Single parameter replacement	Shortcut Evaluation Effort
+702	88	Single parameter replacement	Innovation Maintenance Load
+703	88	Single parameter replacement	Knowledge Capacity Gain
+704	88	Second independent vector	
+705	89	First independent vector	
+706	89	Single parameter replacement	Substitution Erosion Rate
+707	89	Single parameter replacement	Capability Recovery Time
+708	89	Single parameter replacement	Knowledge Lifetime
+709	89	Single parameter replacement	Shortcut Evaluation Effort
+710	89	Single parameter replacement	Innovation Maintenance Load
+711	89	Single parameter replacement	Knowledge Capacity Gain
+712	89	Second independent vector	
+713	90	First independent vector	
+714	90	Single parameter replacement	Substitution Erosion Rate
+715	90	Single parameter replacement	Capability Recovery Time
+716	90	Single parameter replacement	Knowledge Lifetime
+717	90	Single parameter replacement	Shortcut Evaluation Effort
+718	90	Single parameter replacement	Innovation Maintenance Load
+719	90	Single parameter replacement	Knowledge Capacity Gain
+720	90	Second independent vector	
+721	91	First independent vector	
+722	91	Single parameter replacement	Substitution Erosion Rate
+723	91	Single parameter replacement	Capability Recovery Time
+724	91	Single parameter replacement	Knowledge Lifetime
+725	91	Single parameter replacement	Shortcut Evaluation Effort
+726	91	Single parameter replacement	Innovation Maintenance Load
+727	91	Single parameter replacement	Knowledge Capacity Gain
+728	91	Second independent vector	
+729	92	First independent vector	
+730	92	Single parameter replacement	Substitution Erosion Rate
+731	92	Single parameter replacement	Capability Recovery Time
+732	92	Single parameter replacement	Knowledge Lifetime
+733	92	Single parameter replacement	Shortcut Evaluation Effort
+734	92	Single parameter replacement	Innovation Maintenance Load
+735	92	Single parameter replacement	Knowledge Capacity Gain
+736	92	Second independent vector	
+737	93	First independent vector	
+738	93	Single parameter replacement	Substitution Erosion Rate
+739	93	Single parameter replacement	Capability Recovery Time
+740	93	Single parameter replacement	Knowledge Lifetime
+741	93	Single parameter replacement	Shortcut Evaluation Effort
+742	93	Single parameter replacement	Innovation Maintenance Load
+743	93	Single parameter replacement	Knowledge Capacity Gain
+744	93	Second independent vector	
+745	94	First independent vector	
+746	94	Single parameter replacement	Substitution Erosion Rate
+747	94	Single parameter replacement	Capability Recovery Time
+748	94	Single parameter replacement	Knowledge Lifetime
+749	94	Single parameter replacement	Shortcut Evaluation Effort
+750	94	Single parameter replacement	Innovation Maintenance Load
+751	94	Single parameter replacement	Knowledge Capacity Gain
+752	94	Second independent vector	
+753	95	First independent vector	
+754	95	Single parameter replacement	Substitution Erosion Rate
+755	95	Single parameter replacement	Capability Recovery Time
+756	95	Single parameter replacement	Knowledge Lifetime
+757	95	Single parameter replacement	Shortcut Evaluation Effort
+758	95	Single parameter replacement	Innovation Maintenance Load
+759	95	Single parameter replacement	Knowledge Capacity Gain
+760	95	Second independent vector	
+761	96	First independent vector	
+762	96	Single parameter replacement	Substitution Erosion Rate
+763	96	Single parameter replacement	Capability Recovery Time
+764	96	Single parameter replacement	Knowledge Lifetime
+765	96	Single parameter replacement	Shortcut Evaluation Effort
+766	96	Single parameter replacement	Innovation Maintenance Load
+767	96	Single parameter replacement	Knowledge Capacity Gain
+768	96	Second independent vector	
+769	97	First independent vector	
+770	97	Single parameter replacement	Substitution Erosion Rate
+771	97	Single parameter replacement	Capability Recovery Time
+772	97	Single parameter replacement	Knowledge Lifetime
+773	97	Single parameter replacement	Shortcut Evaluation Effort
+774	97	Single parameter replacement	Innovation Maintenance Load
+775	97	Single parameter replacement	Knowledge Capacity Gain
+776	97	Second independent vector	
+777	98	First independent vector	
+778	98	Single parameter replacement	Substitution Erosion Rate
+779	98	Single parameter replacement	Capability Recovery Time
+780	98	Single parameter replacement	Knowledge Lifetime
+781	98	Single parameter replacement	Shortcut Evaluation Effort
+782	98	Single parameter replacement	Innovation Maintenance Load
+783	98	Single parameter replacement	Knowledge Capacity Gain
+784	98	Second independent vector	
+785	99	First independent vector	
+786	99	Single parameter replacement	Substitution Erosion Rate
+787	99	Single parameter replacement	Capability Recovery Time
+788	99	Single parameter replacement	Knowledge Lifetime
+789	99	Single parameter replacement	Shortcut Evaluation Effort
+790	99	Single parameter replacement	Innovation Maintenance Load
+791	99	Single parameter replacement	Knowledge Capacity Gain
+792	99	Second independent vector	
+793	100	First independent vector	
+794	100	Single parameter replacement	Substitution Erosion Rate
+795	100	Single parameter replacement	Capability Recovery Time
+796	100	Single parameter replacement	Knowledge Lifetime
+797	100	Single parameter replacement	Shortcut Evaluation Effort
+798	100	Single parameter replacement	Innovation Maintenance Load
+799	100	Single parameter replacement	Knowledge Capacity Gain
+800	100	Second independent vector	
+801	101	First independent vector	
+802	101	Single parameter replacement	Substitution Erosion Rate
+803	101	Single parameter replacement	Capability Recovery Time
+804	101	Single parameter replacement	Knowledge Lifetime
+805	101	Single parameter replacement	Shortcut Evaluation Effort
+806	101	Single parameter replacement	Innovation Maintenance Load
+807	101	Single parameter replacement	Knowledge Capacity Gain
+808	101	Second independent vector	
+809	102	First independent vector	
+810	102	Single parameter replacement	Substitution Erosion Rate
+811	102	Single parameter replacement	Capability Recovery Time
+812	102	Single parameter replacement	Knowledge Lifetime
+813	102	Single parameter replacement	Shortcut Evaluation Effort
+814	102	Single parameter replacement	Innovation Maintenance Load
+815	102	Single parameter replacement	Knowledge Capacity Gain
+816	102	Second independent vector	
+817	103	First independent vector	
+818	103	Single parameter replacement	Substitution Erosion Rate
+819	103	Single parameter replacement	Capability Recovery Time
+820	103	Single parameter replacement	Knowledge Lifetime
+821	103	Single parameter replacement	Shortcut Evaluation Effort
+822	103	Single parameter replacement	Innovation Maintenance Load
+823	103	Single parameter replacement	Knowledge Capacity Gain
+824	103	Second independent vector	
+825	104	First independent vector	
+826	104	Single parameter replacement	Substitution Erosion Rate
+827	104	Single parameter replacement	Capability Recovery Time
+828	104	Single parameter replacement	Knowledge Lifetime
+829	104	Single parameter replacement	Shortcut Evaluation Effort
+830	104	Single parameter replacement	Innovation Maintenance Load
+831	104	Single parameter replacement	Knowledge Capacity Gain
+832	104	Second independent vector	
+833	105	First independent vector	
+834	105	Single parameter replacement	Substitution Erosion Rate
+835	105	Single parameter replacement	Capability Recovery Time
+836	105	Single parameter replacement	Knowledge Lifetime
+837	105	Single parameter replacement	Shortcut Evaluation Effort
+838	105	Single parameter replacement	Innovation Maintenance Load
+839	105	Single parameter replacement	Knowledge Capacity Gain
+840	105	Second independent vector	
+841	106	First independent vector	
+842	106	Single parameter replacement	Substitution Erosion Rate
+843	106	Single parameter replacement	Capability Recovery Time
+844	106	Single parameter replacement	Knowledge Lifetime
+845	106	Single parameter replacement	Shortcut Evaluation Effort
+846	106	Single parameter replacement	Innovation Maintenance Load
+847	106	Single parameter replacement	Knowledge Capacity Gain
+848	106	Second independent vector	
+849	107	First independent vector	
+850	107	Single parameter replacement	Substitution Erosion Rate
+851	107	Single parameter replacement	Capability Recovery Time
+852	107	Single parameter replacement	Knowledge Lifetime
+853	107	Single parameter replacement	Shortcut Evaluation Effort
+854	107	Single parameter replacement	Innovation Maintenance Load
+855	107	Single parameter replacement	Knowledge Capacity Gain
+856	107	Second independent vector	
+857	108	First independent vector	
+858	108	Single parameter replacement	Substitution Erosion Rate
+859	108	Single parameter replacement	Capability Recovery Time
+860	108	Single parameter replacement	Knowledge Lifetime
+861	108	Single parameter replacement	Shortcut Evaluation Effort
+862	108	Single parameter replacement	Innovation Maintenance Load
+863	108	Single parameter replacement	Knowledge Capacity Gain
+864	108	Second independent vector	
+865	109	First independent vector	
+866	109	Single parameter replacement	Substitution Erosion Rate
+867	109	Single parameter replacement	Capability Recovery Time
+868	109	Single parameter replacement	Knowledge Lifetime
+869	109	Single parameter replacement	Shortcut Evaluation Effort
+870	109	Single parameter replacement	Innovation Maintenance Load
+871	109	Single parameter replacement	Knowledge Capacity Gain
+872	109	Second independent vector	
+873	110	First independent vector	
+874	110	Single parameter replacement	Substitution Erosion Rate
+875	110	Single parameter replacement	Capability Recovery Time
+876	110	Single parameter replacement	Knowledge Lifetime
+877	110	Single parameter replacement	Shortcut Evaluation Effort
+878	110	Single parameter replacement	Innovation Maintenance Load
+879	110	Single parameter replacement	Knowledge Capacity Gain
+880	110	Second independent vector	
+881	111	First independent vector	
+882	111	Single parameter replacement	Substitution Erosion Rate
+883	111	Single parameter replacement	Capability Recovery Time
+884	111	Single parameter replacement	Knowledge Lifetime
+885	111	Single parameter replacement	Shortcut Evaluation Effort
+886	111	Single parameter replacement	Innovation Maintenance Load
+887	111	Single parameter replacement	Knowledge Capacity Gain
+888	111	Second independent vector	
+889	112	First independent vector	
+890	112	Single parameter replacement	Substitution Erosion Rate
+891	112	Single parameter replacement	Capability Recovery Time
+892	112	Single parameter replacement	Knowledge Lifetime
+893	112	Single parameter replacement	Shortcut Evaluation Effort
+894	112	Single parameter replacement	Innovation Maintenance Load
+895	112	Single parameter replacement	Knowledge Capacity Gain
+896	112	Second independent vector	
+897	113	First independent vector	
+898	113	Single parameter replacement	Substitution Erosion Rate
+899	113	Single parameter replacement	Capability Recovery Time
+900	113	Single parameter replacement	Knowledge Lifetime
+901	113	Single parameter replacement	Shortcut Evaluation Effort
+902	113	Single parameter replacement	Innovation Maintenance Load
+903	113	Single parameter replacement	Knowledge Capacity Gain
+904	113	Second independent vector	
+905	114	First independent vector	
+906	114	Single parameter replacement	Substitution Erosion Rate
+907	114	Single parameter replacement	Capability Recovery Time
+908	114	Single parameter replacement	Knowledge Lifetime
+909	114	Single parameter replacement	Shortcut Evaluation Effort
+910	114	Single parameter replacement	Innovation Maintenance Load
+911	114	Single parameter replacement	Knowledge Capacity Gain
+912	114	Second independent vector	
+913	115	First independent vector	
+914	115	Single parameter replacement	Substitution Erosion Rate
+915	115	Single parameter replacement	Capability Recovery Time
+916	115	Single parameter replacement	Knowledge Lifetime
+917	115	Single parameter replacement	Shortcut Evaluation Effort
+918	115	Single parameter replacement	Innovation Maintenance Load
+919	115	Single parameter replacement	Knowledge Capacity Gain
+920	115	Second independent vector	
+921	116	First independent vector	
+922	116	Single parameter replacement	Substitution Erosion Rate
+923	116	Single parameter replacement	Capability Recovery Time
+924	116	Single parameter replacement	Knowledge Lifetime
+925	116	Single parameter replacement	Shortcut Evaluation Effort
+926	116	Single parameter replacement	Innovation Maintenance Load
+927	116	Single parameter replacement	Knowledge Capacity Gain
+928	116	Second independent vector	
+929	117	First independent vector	
+930	117	Single parameter replacement	Substitution Erosion Rate
+931	117	Single parameter replacement	Capability Recovery Time
+932	117	Single parameter replacement	Knowledge Lifetime
+933	117	Single parameter replacement	Shortcut Evaluation Effort
+934	117	Single parameter replacement	Innovation Maintenance Load
+935	117	Single parameter replacement	Knowledge Capacity Gain
+936	117	Second independent vector	
+937	118	First independent vector	
+938	118	Single parameter replacement	Substitution Erosion Rate
+939	118	Single parameter replacement	Capability Recovery Time
+940	118	Single parameter replacement	Knowledge Lifetime
+941	118	Single parameter replacement	Shortcut Evaluation Effort
+942	118	Single parameter replacement	Innovation Maintenance Load
+943	118	Single parameter replacement	Knowledge Capacity Gain
+944	118	Second independent vector	
+945	119	First independent vector	
+946	119	Single parameter replacement	Substitution Erosion Rate
+947	119	Single parameter replacement	Capability Recovery Time
+948	119	Single parameter replacement	Knowledge Lifetime
+949	119	Single parameter replacement	Shortcut Evaluation Effort
+950	119	Single parameter replacement	Innovation Maintenance Load
+951	119	Single parameter replacement	Knowledge Capacity Gain
+952	119	Second independent vector	
+953	120	First independent vector	
+954	120	Single parameter replacement	Substitution Erosion Rate
+955	120	Single parameter replacement	Capability Recovery Time
+956	120	Single parameter replacement	Knowledge Lifetime
+957	120	Single parameter replacement	Shortcut Evaluation Effort
+958	120	Single parameter replacement	Innovation Maintenance Load
+959	120	Single parameter replacement	Knowledge Capacity Gain
+960	120	Second independent vector	
+961	121	First independent vector	
+962	121	Single parameter replacement	Substitution Erosion Rate
+963	121	Single parameter replacement	Capability Recovery Time
+964	121	Single parameter replacement	Knowledge Lifetime
+965	121	Single parameter replacement	Shortcut Evaluation Effort
+966	121	Single parameter replacement	Innovation Maintenance Load
+967	121	Single parameter replacement	Knowledge Capacity Gain
+968	121	Second independent vector	
+969	122	First independent vector	
+970	122	Single parameter replacement	Substitution Erosion Rate
+971	122	Single parameter replacement	Capability Recovery Time
+972	122	Single parameter replacement	Knowledge Lifetime
+973	122	Single parameter replacement	Shortcut Evaluation Effort
+974	122	Single parameter replacement	Innovation Maintenance Load
+975	122	Single parameter replacement	Knowledge Capacity Gain
+976	122	Second independent vector	
+977	123	First independent vector	
+978	123	Single parameter replacement	Substitution Erosion Rate
+979	123	Single parameter replacement	Capability Recovery Time
+980	123	Single parameter replacement	Knowledge Lifetime
+981	123	Single parameter replacement	Shortcut Evaluation Effort
+982	123	Single parameter replacement	Innovation Maintenance Load
+983	123	Single parameter replacement	Knowledge Capacity Gain
+984	123	Second independent vector	
+985	124	First independent vector	
+986	124	Single parameter replacement	Substitution Erosion Rate
+987	124	Single parameter replacement	Capability Recovery Time
+988	124	Single parameter replacement	Knowledge Lifetime
+989	124	Single parameter replacement	Shortcut Evaluation Effort
+990	124	Single parameter replacement	Innovation Maintenance Load
+991	124	Single parameter replacement	Knowledge Capacity Gain
+992	124	Second independent vector	
+993	125	First independent vector	
+994	125	Single parameter replacement	Substitution Erosion Rate
+995	125	Single parameter replacement	Capability Recovery Time
+996	125	Single parameter replacement	Knowledge Lifetime
+997	125	Single parameter replacement	Shortcut Evaluation Effort
+998	125	Single parameter replacement	Innovation Maintenance Load
+999	125	Single parameter replacement	Knowledge Capacity Gain
+1000	125	Second independent vector	
+1001	126	First independent vector	
+1002	126	Single parameter replacement	Substitution Erosion Rate
+1003	126	Single parameter replacement	Capability Recovery Time
+1004	126	Single parameter replacement	Knowledge Lifetime
+1005	126	Single parameter replacement	Shortcut Evaluation Effort
+1006	126	Single parameter replacement	Innovation Maintenance Load
+1007	126	Single parameter replacement	Knowledge Capacity Gain
+1008	126	Second independent vector	
+1009	127	First independent vector	
+1010	127	Single parameter replacement	Substitution Erosion Rate
+1011	127	Single parameter replacement	Capability Recovery Time
+1012	127	Single parameter replacement	Knowledge Lifetime
+1013	127	Single parameter replacement	Shortcut Evaluation Effort
+1014	127	Single parameter replacement	Innovation Maintenance Load
+1015	127	Single parameter replacement	Knowledge Capacity Gain
+1016	127	Second independent vector	
+1017	128	First independent vector	
+1018	128	Single parameter replacement	Substitution Erosion Rate
+1019	128	Single parameter replacement	Capability Recovery Time
+1020	128	Single parameter replacement	Knowledge Lifetime
+1021	128	Single parameter replacement	Shortcut Evaluation Effort
+1022	128	Single parameter replacement	Innovation Maintenance Load
+1023	128	Single parameter replacement	Knowledge Capacity Gain
+1024	128	Second independent vector	
+1025	129	First independent vector	
+1026	129	Single parameter replacement	Substitution Erosion Rate
+1027	129	Single parameter replacement	Capability Recovery Time
+1028	129	Single parameter replacement	Knowledge Lifetime
+1029	129	Single parameter replacement	Shortcut Evaluation Effort
+1030	129	Single parameter replacement	Innovation Maintenance Load
+1031	129	Single parameter replacement	Knowledge Capacity Gain
+1032	129	Second independent vector	
+1033	130	First independent vector	
+1034	130	Single parameter replacement	Substitution Erosion Rate
+1035	130	Single parameter replacement	Capability Recovery Time
+1036	130	Single parameter replacement	Knowledge Lifetime
+1037	130	Single parameter replacement	Shortcut Evaluation Effort
+1038	130	Single parameter replacement	Innovation Maintenance Load
+1039	130	Single parameter replacement	Knowledge Capacity Gain
+1040	130	Second independent vector	
+1041	131	First independent vector	
+1042	131	Single parameter replacement	Substitution Erosion Rate
+1043	131	Single parameter replacement	Capability Recovery Time
+1044	131	Single parameter replacement	Knowledge Lifetime
+1045	131	Single parameter replacement	Shortcut Evaluation Effort
+1046	131	Single parameter replacement	Innovation Maintenance Load
+1047	131	Single parameter replacement	Knowledge Capacity Gain
+1048	131	Second independent vector	
+1049	132	First independent vector	
+1050	132	Single parameter replacement	Substitution Erosion Rate
+1051	132	Single parameter replacement	Capability Recovery Time
+1052	132	Single parameter replacement	Knowledge Lifetime
+1053	132	Single parameter replacement	Shortcut Evaluation Effort
+1054	132	Single parameter replacement	Innovation Maintenance Load
+1055	132	Single parameter replacement	Knowledge Capacity Gain
+1056	132	Second independent vector	
+1057	133	First independent vector	
+1058	133	Single parameter replacement	Substitution Erosion Rate
+1059	133	Single parameter replacement	Capability Recovery Time
+1060	133	Single parameter replacement	Knowledge Lifetime
+1061	133	Single parameter replacement	Shortcut Evaluation Effort
+1062	133	Single parameter replacement	Innovation Maintenance Load
+1063	133	Single parameter replacement	Knowledge Capacity Gain
+1064	133	Second independent vector	
+1065	134	First independent vector	
+1066	134	Single parameter replacement	Substitution Erosion Rate
+1067	134	Single parameter replacement	Capability Recovery Time
+1068	134	Single parameter replacement	Knowledge Lifetime
+1069	134	Single parameter replacement	Shortcut Evaluation Effort
+1070	134	Single parameter replacement	Innovation Maintenance Load
+1071	134	Single parameter replacement	Knowledge Capacity Gain
+1072	134	Second independent vector	
+1073	135	First independent vector	
+1074	135	Single parameter replacement	Substitution Erosion Rate
+1075	135	Single parameter replacement	Capability Recovery Time
+1076	135	Single parameter replacement	Knowledge Lifetime
+1077	135	Single parameter replacement	Shortcut Evaluation Effort
+1078	135	Single parameter replacement	Innovation Maintenance Load
+1079	135	Single parameter replacement	Knowledge Capacity Gain
+1080	135	Second independent vector	
+1081	136	First independent vector	
+1082	136	Single parameter replacement	Substitution Erosion Rate
+1083	136	Single parameter replacement	Capability Recovery Time
+1084	136	Single parameter replacement	Knowledge Lifetime
+1085	136	Single parameter replacement	Shortcut Evaluation Effort
+1086	136	Single parameter replacement	Innovation Maintenance Load
+1087	136	Single parameter replacement	Knowledge Capacity Gain
+1088	136	Second independent vector	
+1089	137	First independent vector	
+1090	137	Single parameter replacement	Substitution Erosion Rate
+1091	137	Single parameter replacement	Capability Recovery Time
+1092	137	Single parameter replacement	Knowledge Lifetime
+1093	137	Single parameter replacement	Shortcut Evaluation Effort
+1094	137	Single parameter replacement	Innovation Maintenance Load
+1095	137	Single parameter replacement	Knowledge Capacity Gain
+1096	137	Second independent vector	
+1097	138	First independent vector	
+1098	138	Single parameter replacement	Substitution Erosion Rate
+1099	138	Single parameter replacement	Capability Recovery Time
+1100	138	Single parameter replacement	Knowledge Lifetime
+1101	138	Single parameter replacement	Shortcut Evaluation Effort
+1102	138	Single parameter replacement	Innovation Maintenance Load
+1103	138	Single parameter replacement	Knowledge Capacity Gain
+1104	138	Second independent vector	
+1105	139	First independent vector	
+1106	139	Single parameter replacement	Substitution Erosion Rate
+1107	139	Single parameter replacement	Capability Recovery Time
+1108	139	Single parameter replacement	Knowledge Lifetime
+1109	139	Single parameter replacement	Shortcut Evaluation Effort
+1110	139	Single parameter replacement	Innovation Maintenance Load
+1111	139	Single parameter replacement	Knowledge Capacity Gain
+1112	139	Second independent vector	
+1113	140	First independent vector	
+1114	140	Single parameter replacement	Substitution Erosion Rate
+1115	140	Single parameter replacement	Capability Recovery Time
+1116	140	Single parameter replacement	Knowledge Lifetime
+1117	140	Single parameter replacement	Shortcut Evaluation Effort
+1118	140	Single parameter replacement	Innovation Maintenance Load
+1119	140	Single parameter replacement	Knowledge Capacity Gain
+1120	140	Second independent vector	
+1121	141	First independent vector	
+1122	141	Single parameter replacement	Substitution Erosion Rate
+1123	141	Single parameter replacement	Capability Recovery Time
+1124	141	Single parameter replacement	Knowledge Lifetime
+1125	141	Single parameter replacement	Shortcut Evaluation Effort
+1126	141	Single parameter replacement	Innovation Maintenance Load
+1127	141	Single parameter replacement	Knowledge Capacity Gain
+1128	141	Second independent vector	
+1129	142	First independent vector	
+1130	142	Single parameter replacement	Substitution Erosion Rate
+1131	142	Single parameter replacement	Capability Recovery Time
+1132	142	Single parameter replacement	Knowledge Lifetime
+1133	142	Single parameter replacement	Shortcut Evaluation Effort
+1134	142	Single parameter replacement	Innovation Maintenance Load
+1135	142	Single parameter replacement	Knowledge Capacity Gain
+1136	142	Second independent vector	
+1137	143	First independent vector	
+1138	143	Single parameter replacement	Substitution Erosion Rate
+1139	143	Single parameter replacement	Capability Recovery Time
+1140	143	Single parameter replacement	Knowledge Lifetime
+1141	143	Single parameter replacement	Shortcut Evaluation Effort
+1142	143	Single parameter replacement	Innovation Maintenance Load
+1143	143	Single parameter replacement	Knowledge Capacity Gain
+1144	143	Second independent vector	
+1145	144	First independent vector	
+1146	144	Single parameter replacement	Substitution Erosion Rate
+1147	144	Single parameter replacement	Capability Recovery Time
+1148	144	Single parameter replacement	Knowledge Lifetime
+1149	144	Single parameter replacement	Shortcut Evaluation Effort
+1150	144	Single parameter replacement	Innovation Maintenance Load
+1151	144	Single parameter replacement	Knowledge Capacity Gain
+1152	144	Second independent vector	
+1153	145	First independent vector	
+1154	145	Single parameter replacement	Substitution Erosion Rate
+1155	145	Single parameter replacement	Capability Recovery Time
+1156	145	Single parameter replacement	Knowledge Lifetime
+1157	145	Single parameter replacement	Shortcut Evaluation Effort
+1158	145	Single parameter replacement	Innovation Maintenance Load
+1159	145	Single parameter replacement	Knowledge Capacity Gain
+1160	145	Second independent vector	
+1161	146	First independent vector	
+1162	146	Single parameter replacement	Substitution Erosion Rate
+1163	146	Single parameter replacement	Capability Recovery Time
+1164	146	Single parameter replacement	Knowledge Lifetime
+1165	146	Single parameter replacement	Shortcut Evaluation Effort
+1166	146	Single parameter replacement	Innovation Maintenance Load
+1167	146	Single parameter replacement	Knowledge Capacity Gain
+1168	146	Second independent vector	
+1169	147	First independent vector	
+1170	147	Single parameter replacement	Substitution Erosion Rate
+1171	147	Single parameter replacement	Capability Recovery Time
+1172	147	Single parameter replacement	Knowledge Lifetime
+1173	147	Single parameter replacement	Shortcut Evaluation Effort
+1174	147	Single parameter replacement	Innovation Maintenance Load
+1175	147	Single parameter replacement	Knowledge Capacity Gain
+1176	147	Second independent vector	
+1177	148	First independent vector	
+1178	148	Single parameter replacement	Substitution Erosion Rate
+1179	148	Single parameter replacement	Capability Recovery Time
+1180	148	Single parameter replacement	Knowledge Lifetime
+1181	148	Single parameter replacement	Shortcut Evaluation Effort
+1182	148	Single parameter replacement	Innovation Maintenance Load
+1183	148	Single parameter replacement	Knowledge Capacity Gain
+1184	148	Second independent vector	
+1185	149	First independent vector	
+1186	149	Single parameter replacement	Substitution Erosion Rate
+1187	149	Single parameter replacement	Capability Recovery Time
+1188	149	Single parameter replacement	Knowledge Lifetime
+1189	149	Single parameter replacement	Shortcut Evaluation Effort
+1190	149	Single parameter replacement	Innovation Maintenance Load
+1191	149	Single parameter replacement	Knowledge Capacity Gain
+1192	149	Second independent vector	
+1193	150	First independent vector	
+1194	150	Single parameter replacement	Substitution Erosion Rate
+1195	150	Single parameter replacement	Capability Recovery Time
+1196	150	Single parameter replacement	Knowledge Lifetime
+1197	150	Single parameter replacement	Shortcut Evaluation Effort
+1198	150	Single parameter replacement	Innovation Maintenance Load
+1199	150	Single parameter replacement	Knowledge Capacity Gain
+1200	150	Second independent vector	
+1201	151	First independent vector	
+1202	151	Single parameter replacement	Substitution Erosion Rate
+1203	151	Single parameter replacement	Capability Recovery Time
+1204	151	Single parameter replacement	Knowledge Lifetime
+1205	151	Single parameter replacement	Shortcut Evaluation Effort
+1206	151	Single parameter replacement	Innovation Maintenance Load
+1207	151	Single parameter replacement	Knowledge Capacity Gain
+1208	151	Second independent vector	
+1209	152	First independent vector	
+1210	152	Single parameter replacement	Substitution Erosion Rate
+1211	152	Single parameter replacement	Capability Recovery Time
+1212	152	Single parameter replacement	Knowledge Lifetime
+1213	152	Single parameter replacement	Shortcut Evaluation Effort
+1214	152	Single parameter replacement	Innovation Maintenance Load
+1215	152	Single parameter replacement	Knowledge Capacity Gain
+1216	152	Second independent vector	
+1217	153	First independent vector	
+1218	153	Single parameter replacement	Substitution Erosion Rate
+1219	153	Single parameter replacement	Capability Recovery Time
+1220	153	Single parameter replacement	Knowledge Lifetime
+1221	153	Single parameter replacement	Shortcut Evaluation Effort
+1222	153	Single parameter replacement	Innovation Maintenance Load
+1223	153	Single parameter replacement	Knowledge Capacity Gain
+1224	153	Second independent vector	
+1225	154	First independent vector	
+1226	154	Single parameter replacement	Substitution Erosion Rate
+1227	154	Single parameter replacement	Capability Recovery Time
+1228	154	Single parameter replacement	Knowledge Lifetime
+1229	154	Single parameter replacement	Shortcut Evaluation Effort
+1230	154	Single parameter replacement	Innovation Maintenance Load
+1231	154	Single parameter replacement	Knowledge Capacity Gain
+1232	154	Second independent vector	
+1233	155	First independent vector	
+1234	155	Single parameter replacement	Substitution Erosion Rate
+1235	155	Single parameter replacement	Capability Recovery Time
+1236	155	Single parameter replacement	Knowledge Lifetime
+1237	155	Single parameter replacement	Shortcut Evaluation Effort
+1238	155	Single parameter replacement	Innovation Maintenance Load
+1239	155	Single parameter replacement	Knowledge Capacity Gain
+1240	155	Second independent vector	
+1241	156	First independent vector	
+1242	156	Single parameter replacement	Substitution Erosion Rate
+1243	156	Single parameter replacement	Capability Recovery Time
+1244	156	Single parameter replacement	Knowledge Lifetime
+1245	156	Single parameter replacement	Shortcut Evaluation Effort
+1246	156	Single parameter replacement	Innovation Maintenance Load
+1247	156	Single parameter replacement	Knowledge Capacity Gain
+1248	156	Second independent vector	
+1249	157	First independent vector	
+1250	157	Single parameter replacement	Substitution Erosion Rate
+1251	157	Single parameter replacement	Capability Recovery Time
+1252	157	Single parameter replacement	Knowledge Lifetime
+1253	157	Single parameter replacement	Shortcut Evaluation Effort
+1254	157	Single parameter replacement	Innovation Maintenance Load
+1255	157	Single parameter replacement	Knowledge Capacity Gain
+1256	157	Second independent vector	
+1257	158	First independent vector	
+1258	158	Single parameter replacement	Substitution Erosion Rate
+1259	158	Single parameter replacement	Capability Recovery Time
+1260	158	Single parameter replacement	Knowledge Lifetime
+1261	158	Single parameter replacement	Shortcut Evaluation Effort
+1262	158	Single parameter replacement	Innovation Maintenance Load
+1263	158	Single parameter replacement	Knowledge Capacity Gain
+1264	158	Second independent vector	
+1265	159	First independent vector	
+1266	159	Single parameter replacement	Substitution Erosion Rate
+1267	159	Single parameter replacement	Capability Recovery Time
+1268	159	Single parameter replacement	Knowledge Lifetime
+1269	159	Single parameter replacement	Shortcut Evaluation Effort
+1270	159	Single parameter replacement	Innovation Maintenance Load
+1271	159	Single parameter replacement	Knowledge Capacity Gain
+1272	159	Second independent vector	
+1273	160	First independent vector	
+1274	160	Single parameter replacement	Substitution Erosion Rate
+1275	160	Single parameter replacement	Capability Recovery Time
+1276	160	Single parameter replacement	Knowledge Lifetime
+1277	160	Single parameter replacement	Shortcut Evaluation Effort
+1278	160	Single parameter replacement	Innovation Maintenance Load
+1279	160	Single parameter replacement	Knowledge Capacity Gain
+1280	160	Second independent vector	
+1281	161	First independent vector	
+1282	161	Single parameter replacement	Substitution Erosion Rate
+1283	161	Single parameter replacement	Capability Recovery Time
+1284	161	Single parameter replacement	Knowledge Lifetime
+1285	161	Single parameter replacement	Shortcut Evaluation Effort
+1286	161	Single parameter replacement	Innovation Maintenance Load
+1287	161	Single parameter replacement	Knowledge Capacity Gain
+1288	161	Second independent vector	
+1289	162	First independent vector	
+1290	162	Single parameter replacement	Substitution Erosion Rate
+1291	162	Single parameter replacement	Capability Recovery Time
+1292	162	Single parameter replacement	Knowledge Lifetime
+1293	162	Single parameter replacement	Shortcut Evaluation Effort
+1294	162	Single parameter replacement	Innovation Maintenance Load
+1295	162	Single parameter replacement	Knowledge Capacity Gain
+1296	162	Second independent vector	
+1297	163	First independent vector	
+1298	163	Single parameter replacement	Substitution Erosion Rate
+1299	163	Single parameter replacement	Capability Recovery Time
+1300	163	Single parameter replacement	Knowledge Lifetime
+1301	163	Single parameter replacement	Shortcut Evaluation Effort
+1302	163	Single parameter replacement	Innovation Maintenance Load
+1303	163	Single parameter replacement	Knowledge Capacity Gain
+1304	163	Second independent vector	
+1305	164	First independent vector	
+1306	164	Single parameter replacement	Substitution Erosion Rate
+1307	164	Single parameter replacement	Capability Recovery Time
+1308	164	Single parameter replacement	Knowledge Lifetime
+1309	164	Single parameter replacement	Shortcut Evaluation Effort
+1310	164	Single parameter replacement	Innovation Maintenance Load
+1311	164	Single parameter replacement	Knowledge Capacity Gain
+1312	164	Second independent vector	
+1313	165	First independent vector	
+1314	165	Single parameter replacement	Substitution Erosion Rate
+1315	165	Single parameter replacement	Capability Recovery Time
+1316	165	Single parameter replacement	Knowledge Lifetime
+1317	165	Single parameter replacement	Shortcut Evaluation Effort
+1318	165	Single parameter replacement	Innovation Maintenance Load
+1319	165	Single parameter replacement	Knowledge Capacity Gain
+1320	165	Second independent vector	
+1321	166	First independent vector	
+1322	166	Single parameter replacement	Substitution Erosion Rate
+1323	166	Single parameter replacement	Capability Recovery Time
+1324	166	Single parameter replacement	Knowledge Lifetime
+1325	166	Single parameter replacement	Shortcut Evaluation Effort
+1326	166	Single parameter replacement	Innovation Maintenance Load
+1327	166	Single parameter replacement	Knowledge Capacity Gain
+1328	166	Second independent vector	
+1329	167	First independent vector	
+1330	167	Single parameter replacement	Substitution Erosion Rate
+1331	167	Single parameter replacement	Capability Recovery Time
+1332	167	Single parameter replacement	Knowledge Lifetime
+1333	167	Single parameter replacement	Shortcut Evaluation Effort
+1334	167	Single parameter replacement	Innovation Maintenance Load
+1335	167	Single parameter replacement	Knowledge Capacity Gain
+1336	167	Second independent vector	
+1337	168	First independent vector	
+1338	168	Single parameter replacement	Substitution Erosion Rate
+1339	168	Single parameter replacement	Capability Recovery Time
+1340	168	Single parameter replacement	Knowledge Lifetime
+1341	168	Single parameter replacement	Shortcut Evaluation Effort
+1342	168	Single parameter replacement	Innovation Maintenance Load
+1343	168	Single parameter replacement	Knowledge Capacity Gain
+1344	168	Second independent vector	
+1345	169	First independent vector	
+1346	169	Single parameter replacement	Substitution Erosion Rate
+1347	169	Single parameter replacement	Capability Recovery Time
+1348	169	Single parameter replacement	Knowledge Lifetime
+1349	169	Single parameter replacement	Shortcut Evaluation Effort
+1350	169	Single parameter replacement	Innovation Maintenance Load
+1351	169	Single parameter replacement	Knowledge Capacity Gain
+1352	169	Second independent vector	
+1353	170	First independent vector	
+1354	170	Single parameter replacement	Substitution Erosion Rate
+1355	170	Single parameter replacement	Capability Recovery Time
+1356	170	Single parameter replacement	Knowledge Lifetime
+1357	170	Single parameter replacement	Shortcut Evaluation Effort
+1358	170	Single parameter replacement	Innovation Maintenance Load
+1359	170	Single parameter replacement	Knowledge Capacity Gain
+1360	170	Second independent vector	
+1361	171	First independent vector	
+1362	171	Single parameter replacement	Substitution Erosion Rate
+1363	171	Single parameter replacement	Capability Recovery Time
+1364	171	Single parameter replacement	Knowledge Lifetime
+1365	171	Single parameter replacement	Shortcut Evaluation Effort
+1366	171	Single parameter replacement	Innovation Maintenance Load
+1367	171	Single parameter replacement	Knowledge Capacity Gain
+1368	171	Second independent vector	
+1369	172	First independent vector	
+1370	172	Single parameter replacement	Substitution Erosion Rate
+1371	172	Single parameter replacement	Capability Recovery Time
+1372	172	Single parameter replacement	Knowledge Lifetime
+1373	172	Single parameter replacement	Shortcut Evaluation Effort
+1374	172	Single parameter replacement	Innovation Maintenance Load
+1375	172	Single parameter replacement	Knowledge Capacity Gain
+1376	172	Second independent vector	
+1377	173	First independent vector	
+1378	173	Single parameter replacement	Substitution Erosion Rate
+1379	173	Single parameter replacement	Capability Recovery Time
+1380	173	Single parameter replacement	Knowledge Lifetime
+1381	173	Single parameter replacement	Shortcut Evaluation Effort
+1382	173	Single parameter replacement	Innovation Maintenance Load
+1383	173	Single parameter replacement	Knowledge Capacity Gain
+1384	173	Second independent vector	
+1385	174	First independent vector	
+1386	174	Single parameter replacement	Substitution Erosion Rate
+1387	174	Single parameter replacement	Capability Recovery Time
+1388	174	Single parameter replacement	Knowledge Lifetime
+1389	174	Single parameter replacement	Shortcut Evaluation Effort
+1390	174	Single parameter replacement	Innovation Maintenance Load
+1391	174	Single parameter replacement	Knowledge Capacity Gain
+1392	174	Second independent vector	
+1393	175	First independent vector	
+1394	175	Single parameter replacement	Substitution Erosion Rate
+1395	175	Single parameter replacement	Capability Recovery Time
+1396	175	Single parameter replacement	Knowledge Lifetime
+1397	175	Single parameter replacement	Shortcut Evaluation Effort
+1398	175	Single parameter replacement	Innovation Maintenance Load
+1399	175	Single parameter replacement	Knowledge Capacity Gain
+1400	175	Second independent vector	
+1401	176	First independent vector	
+1402	176	Single parameter replacement	Substitution Erosion Rate
+1403	176	Single parameter replacement	Capability Recovery Time
+1404	176	Single parameter replacement	Knowledge Lifetime
+1405	176	Single parameter replacement	Shortcut Evaluation Effort
+1406	176	Single parameter replacement	Innovation Maintenance Load
+1407	176	Single parameter replacement	Knowledge Capacity Gain
+1408	176	Second independent vector	
+1409	177	First independent vector	
+1410	177	Single parameter replacement	Substitution Erosion Rate
+1411	177	Single parameter replacement	Capability Recovery Time
+1412	177	Single parameter replacement	Knowledge Lifetime
+1413	177	Single parameter replacement	Shortcut Evaluation Effort
+1414	177	Single parameter replacement	Innovation Maintenance Load
+1415	177	Single parameter replacement	Knowledge Capacity Gain
+1416	177	Second independent vector	
+1417	178	First independent vector	
+1418	178	Single parameter replacement	Substitution Erosion Rate
+1419	178	Single parameter replacement	Capability Recovery Time
+1420	178	Single parameter replacement	Knowledge Lifetime
+1421	178	Single parameter replacement	Shortcut Evaluation Effort
+1422	178	Single parameter replacement	Innovation Maintenance Load
+1423	178	Single parameter replacement	Knowledge Capacity Gain
+1424	178	Second independent vector	
+1425	179	First independent vector	
+1426	179	Single parameter replacement	Substitution Erosion Rate
+1427	179	Single parameter replacement	Capability Recovery Time
+1428	179	Single parameter replacement	Knowledge Lifetime
+1429	179	Single parameter replacement	Shortcut Evaluation Effort
+1430	179	Single parameter replacement	Innovation Maintenance Load
+1431	179	Single parameter replacement	Knowledge Capacity Gain
+1432	179	Second independent vector	
+1433	180	First independent vector	
+1434	180	Single parameter replacement	Substitution Erosion Rate
+1435	180	Single parameter replacement	Capability Recovery Time
+1436	180	Single parameter replacement	Knowledge Lifetime
+1437	180	Single parameter replacement	Shortcut Evaluation Effort
+1438	180	Single parameter replacement	Innovation Maintenance Load
+1439	180	Single parameter replacement	Knowledge Capacity Gain
+1440	180	Second independent vector	
+1441	181	First independent vector	
+1442	181	Single parameter replacement	Substitution Erosion Rate
+1443	181	Single parameter replacement	Capability Recovery Time
+1444	181	Single parameter replacement	Knowledge Lifetime
+1445	181	Single parameter replacement	Shortcut Evaluation Effort
+1446	181	Single parameter replacement	Innovation Maintenance Load
+1447	181	Single parameter replacement	Knowledge Capacity Gain
+1448	181	Second independent vector	
+1449	182	First independent vector	
+1450	182	Single parameter replacement	Substitution Erosion Rate
+1451	182	Single parameter replacement	Capability Recovery Time
+1452	182	Single parameter replacement	Knowledge Lifetime
+1453	182	Single parameter replacement	Shortcut Evaluation Effort
+1454	182	Single parameter replacement	Innovation Maintenance Load
+1455	182	Single parameter replacement	Knowledge Capacity Gain
+1456	182	Second independent vector	
+1457	183	First independent vector	
+1458	183	Single parameter replacement	Substitution Erosion Rate
+1459	183	Single parameter replacement	Capability Recovery Time
+1460	183	Single parameter replacement	Knowledge Lifetime
+1461	183	Single parameter replacement	Shortcut Evaluation Effort
+1462	183	Single parameter replacement	Innovation Maintenance Load
+1463	183	Single parameter replacement	Knowledge Capacity Gain
+1464	183	Second independent vector	
+1465	184	First independent vector	
+1466	184	Single parameter replacement	Substitution Erosion Rate
+1467	184	Single parameter replacement	Capability Recovery Time
+1468	184	Single parameter replacement	Knowledge Lifetime
+1469	184	Single parameter replacement	Shortcut Evaluation Effort
+1470	184	Single parameter replacement	Innovation Maintenance Load
+1471	184	Single parameter replacement	Knowledge Capacity Gain
+1472	184	Second independent vector	
+1473	185	First independent vector	
+1474	185	Single parameter replacement	Substitution Erosion Rate
+1475	185	Single parameter replacement	Capability Recovery Time
+1476	185	Single parameter replacement	Knowledge Lifetime
+1477	185	Single parameter replacement	Shortcut Evaluation Effort
+1478	185	Single parameter replacement	Innovation Maintenance Load
+1479	185	Single parameter replacement	Knowledge Capacity Gain
+1480	185	Second independent vector	
+1481	186	First independent vector	
+1482	186	Single parameter replacement	Substitution Erosion Rate
+1483	186	Single parameter replacement	Capability Recovery Time
+1484	186	Single parameter replacement	Knowledge Lifetime
+1485	186	Single parameter replacement	Shortcut Evaluation Effort
+1486	186	Single parameter replacement	Innovation Maintenance Load
+1487	186	Single parameter replacement	Knowledge Capacity Gain
+1488	186	Second independent vector	
+1489	187	First independent vector	
+1490	187	Single parameter replacement	Substitution Erosion Rate
+1491	187	Single parameter replacement	Capability Recovery Time
+1492	187	Single parameter replacement	Knowledge Lifetime
+1493	187	Single parameter replacement	Shortcut Evaluation Effort
+1494	187	Single parameter replacement	Innovation Maintenance Load
+1495	187	Single parameter replacement	Knowledge Capacity Gain
+1496	187	Second independent vector	
+1497	188	First independent vector	
+1498	188	Single parameter replacement	Substitution Erosion Rate
+1499	188	Single parameter replacement	Capability Recovery Time
+1500	188	Single parameter replacement	Knowledge Lifetime
+1501	188	Single parameter replacement	Shortcut Evaluation Effort
+1502	188	Single parameter replacement	Innovation Maintenance Load
+1503	188	Single parameter replacement	Knowledge Capacity Gain
+1504	188	Second independent vector	
+1505	189	First independent vector	
+1506	189	Single parameter replacement	Substitution Erosion Rate
+1507	189	Single parameter replacement	Capability Recovery Time
+1508	189	Single parameter replacement	Knowledge Lifetime
+1509	189	Single parameter replacement	Shortcut Evaluation Effort
+1510	189	Single parameter replacement	Innovation Maintenance Load
+1511	189	Single parameter replacement	Knowledge Capacity Gain
+1512	189	Second independent vector	
+1513	190	First independent vector	
+1514	190	Single parameter replacement	Substitution Erosion Rate
+1515	190	Single parameter replacement	Capability Recovery Time
+1516	190	Single parameter replacement	Knowledge Lifetime
+1517	190	Single parameter replacement	Shortcut Evaluation Effort
+1518	190	Single parameter replacement	Innovation Maintenance Load
+1519	190	Single parameter replacement	Knowledge Capacity Gain
+1520	190	Second independent vector	
+1521	191	First independent vector	
+1522	191	Single parameter replacement	Substitution Erosion Rate
+1523	191	Single parameter replacement	Capability Recovery Time
+1524	191	Single parameter replacement	Knowledge Lifetime
+1525	191	Single parameter replacement	Shortcut Evaluation Effort
+1526	191	Single parameter replacement	Innovation Maintenance Load
+1527	191	Single parameter replacement	Knowledge Capacity Gain
+1528	191	Second independent vector	
+1529	192	First independent vector	
+1530	192	Single parameter replacement	Substitution Erosion Rate
+1531	192	Single parameter replacement	Capability Recovery Time
+1532	192	Single parameter replacement	Knowledge Lifetime
+1533	192	Single parameter replacement	Shortcut Evaluation Effort
+1534	192	Single parameter replacement	Innovation Maintenance Load
+1535	192	Single parameter replacement	Knowledge Capacity Gain
+1536	192	Second independent vector	
+1537	193	First independent vector	
+1538	193	Single parameter replacement	Substitution Erosion Rate
+1539	193	Single parameter replacement	Capability Recovery Time
+1540	193	Single parameter replacement	Knowledge Lifetime
+1541	193	Single parameter replacement	Shortcut Evaluation Effort
+1542	193	Single parameter replacement	Innovation Maintenance Load
+1543	193	Single parameter replacement	Knowledge Capacity Gain
+1544	193	Second independent vector	
+1545	194	First independent vector	
+1546	194	Single parameter replacement	Substitution Erosion Rate
+1547	194	Single parameter replacement	Capability Recovery Time
+1548	194	Single parameter replacement	Knowledge Lifetime
+1549	194	Single parameter replacement	Shortcut Evaluation Effort
+1550	194	Single parameter replacement	Innovation Maintenance Load
+1551	194	Single parameter replacement	Knowledge Capacity Gain
+1552	194	Second independent vector	
+1553	195	First independent vector	
+1554	195	Single parameter replacement	Substitution Erosion Rate
+1555	195	Single parameter replacement	Capability Recovery Time
+1556	195	Single parameter replacement	Knowledge Lifetime
+1557	195	Single parameter replacement	Shortcut Evaluation Effort
+1558	195	Single parameter replacement	Innovation Maintenance Load
+1559	195	Single parameter replacement	Knowledge Capacity Gain
+1560	195	Second independent vector	
+1561	196	First independent vector	
+1562	196	Single parameter replacement	Substitution Erosion Rate
+1563	196	Single parameter replacement	Capability Recovery Time
+1564	196	Single parameter replacement	Knowledge Lifetime
+1565	196	Single parameter replacement	Shortcut Evaluation Effort
+1566	196	Single parameter replacement	Innovation Maintenance Load
+1567	196	Single parameter replacement	Knowledge Capacity Gain
+1568	196	Second independent vector	
+1569	197	First independent vector	
+1570	197	Single parameter replacement	Substitution Erosion Rate
+1571	197	Single parameter replacement	Capability Recovery Time
+1572	197	Single parameter replacement	Knowledge Lifetime
+1573	197	Single parameter replacement	Shortcut Evaluation Effort
+1574	197	Single parameter replacement	Innovation Maintenance Load
+1575	197	Single parameter replacement	Knowledge Capacity Gain
+1576	197	Second independent vector	
+1577	198	First independent vector	
+1578	198	Single parameter replacement	Substitution Erosion Rate
+1579	198	Single parameter replacement	Capability Recovery Time
+1580	198	Single parameter replacement	Knowledge Lifetime
+1581	198	Single parameter replacement	Shortcut Evaluation Effort
+1582	198	Single parameter replacement	Innovation Maintenance Load
+1583	198	Single parameter replacement	Knowledge Capacity Gain
+1584	198	Second independent vector	
+1585	199	First independent vector	
+1586	199	Single parameter replacement	Substitution Erosion Rate
+1587	199	Single parameter replacement	Capability Recovery Time
+1588	199	Single parameter replacement	Knowledge Lifetime
+1589	199	Single parameter replacement	Shortcut Evaluation Effort
+1590	199	Single parameter replacement	Innovation Maintenance Load
+1591	199	Single parameter replacement	Knowledge Capacity Gain
+1592	199	Second independent vector	
+1593	200	First independent vector	
+1594	200	Single parameter replacement	Substitution Erosion Rate
+1595	200	Single parameter replacement	Capability Recovery Time
+1596	200	Single parameter replacement	Knowledge Lifetime
+1597	200	Single parameter replacement	Shortcut Evaluation Effort
+1598	200	Single parameter replacement	Innovation Maintenance Load
+1599	200	Single parameter replacement	Knowledge Capacity Gain
+1600	200	Second independent vector	
+1601	201	First independent vector	
+1602	201	Single parameter replacement	Substitution Erosion Rate
+1603	201	Single parameter replacement	Capability Recovery Time
+1604	201	Single parameter replacement	Knowledge Lifetime
+1605	201	Single parameter replacement	Shortcut Evaluation Effort
+1606	201	Single parameter replacement	Innovation Maintenance Load
+1607	201	Single parameter replacement	Knowledge Capacity Gain
+1608	201	Second independent vector	
+1609	202	First independent vector	
+1610	202	Single parameter replacement	Substitution Erosion Rate
+1611	202	Single parameter replacement	Capability Recovery Time
+1612	202	Single parameter replacement	Knowledge Lifetime
+1613	202	Single parameter replacement	Shortcut Evaluation Effort
+1614	202	Single parameter replacement	Innovation Maintenance Load
+1615	202	Single parameter replacement	Knowledge Capacity Gain
+1616	202	Second independent vector	
+1617	203	First independent vector	
+1618	203	Single parameter replacement	Substitution Erosion Rate
+1619	203	Single parameter replacement	Capability Recovery Time
+1620	203	Single parameter replacement	Knowledge Lifetime
+1621	203	Single parameter replacement	Shortcut Evaluation Effort
+1622	203	Single parameter replacement	Innovation Maintenance Load
+1623	203	Single parameter replacement	Knowledge Capacity Gain
+1624	203	Second independent vector	
+1625	204	First independent vector	
+1626	204	Single parameter replacement	Substitution Erosion Rate
+1627	204	Single parameter replacement	Capability Recovery Time
+1628	204	Single parameter replacement	Knowledge Lifetime
+1629	204	Single parameter replacement	Shortcut Evaluation Effort
+1630	204	Single parameter replacement	Innovation Maintenance Load
+1631	204	Single parameter replacement	Knowledge Capacity Gain
+1632	204	Second independent vector	
+1633	205	First independent vector	
+1634	205	Single parameter replacement	Substitution Erosion Rate
+1635	205	Single parameter replacement	Capability Recovery Time
+1636	205	Single parameter replacement	Knowledge Lifetime
+1637	205	Single parameter replacement	Shortcut Evaluation Effort
+1638	205	Single parameter replacement	Innovation Maintenance Load
+1639	205	Single parameter replacement	Knowledge Capacity Gain
+1640	205	Second independent vector	
+1641	206	First independent vector	
+1642	206	Single parameter replacement	Substitution Erosion Rate
+1643	206	Single parameter replacement	Capability Recovery Time
+1644	206	Single parameter replacement	Knowledge Lifetime
+1645	206	Single parameter replacement	Shortcut Evaluation Effort
+1646	206	Single parameter replacement	Innovation Maintenance Load
+1647	206	Single parameter replacement	Knowledge Capacity Gain
+1648	206	Second independent vector	
+1649	207	First independent vector	
+1650	207	Single parameter replacement	Substitution Erosion Rate
+1651	207	Single parameter replacement	Capability Recovery Time
+1652	207	Single parameter replacement	Knowledge Lifetime
+1653	207	Single parameter replacement	Shortcut Evaluation Effort
+1654	207	Single parameter replacement	Innovation Maintenance Load
+1655	207	Single parameter replacement	Knowledge Capacity Gain
+1656	207	Second independent vector	
+1657	208	First independent vector	
+1658	208	Single parameter replacement	Substitution Erosion Rate
+1659	208	Single parameter replacement	Capability Recovery Time
+1660	208	Single parameter replacement	Knowledge Lifetime
+1661	208	Single parameter replacement	Shortcut Evaluation Effort
+1662	208	Single parameter replacement	Innovation Maintenance Load
+1663	208	Single parameter replacement	Knowledge Capacity Gain
+1664	208	Second independent vector	
+1665	209	First independent vector	
+1666	209	Single parameter replacement	Substitution Erosion Rate
+1667	209	Single parameter replacement	Capability Recovery Time
+1668	209	Single parameter replacement	Knowledge Lifetime
+1669	209	Single parameter replacement	Shortcut Evaluation Effort
+1670	209	Single parameter replacement	Innovation Maintenance Load
+1671	209	Single parameter replacement	Knowledge Capacity Gain
+1672	209	Second independent vector	
+1673	210	First independent vector	
+1674	210	Single parameter replacement	Substitution Erosion Rate
+1675	210	Single parameter replacement	Capability Recovery Time
+1676	210	Single parameter replacement	Knowledge Lifetime
+1677	210	Single parameter replacement	Shortcut Evaluation Effort
+1678	210	Single parameter replacement	Innovation Maintenance Load
+1679	210	Single parameter replacement	Knowledge Capacity Gain
+1680	210	Second independent vector	
+1681	211	First independent vector	
+1682	211	Single parameter replacement	Substitution Erosion Rate
+1683	211	Single parameter replacement	Capability Recovery Time
+1684	211	Single parameter replacement	Knowledge Lifetime
+1685	211	Single parameter replacement	Shortcut Evaluation Effort
+1686	211	Single parameter replacement	Innovation Maintenance Load
+1687	211	Single parameter replacement	Knowledge Capacity Gain
+1688	211	Second independent vector	
+1689	212	First independent vector	
+1690	212	Single parameter replacement	Substitution Erosion Rate
+1691	212	Single parameter replacement	Capability Recovery Time
+1692	212	Single parameter replacement	Knowledge Lifetime
+1693	212	Single parameter replacement	Shortcut Evaluation Effort
+1694	212	Single parameter replacement	Innovation Maintenance Load
+1695	212	Single parameter replacement	Knowledge Capacity Gain
+1696	212	Second independent vector	
+1697	213	First independent vector	
+1698	213	Single parameter replacement	Substitution Erosion Rate
+1699	213	Single parameter replacement	Capability Recovery Time
+1700	213	Single parameter replacement	Knowledge Lifetime
+1701	213	Single parameter replacement	Shortcut Evaluation Effort
+1702	213	Single parameter replacement	Innovation Maintenance Load
+1703	213	Single parameter replacement	Knowledge Capacity Gain
+1704	213	Second independent vector	
+1705	214	First independent vector	
+1706	214	Single parameter replacement	Substitution Erosion Rate
+1707	214	Single parameter replacement	Capability Recovery Time
+1708	214	Single parameter replacement	Knowledge Lifetime
+1709	214	Single parameter replacement	Shortcut Evaluation Effort
+1710	214	Single parameter replacement	Innovation Maintenance Load
+1711	214	Single parameter replacement	Knowledge Capacity Gain
+1712	214	Second independent vector	
+1713	215	First independent vector	
+1714	215	Single parameter replacement	Substitution Erosion Rate
+1715	215	Single parameter replacement	Capability Recovery Time
+1716	215	Single parameter replacement	Knowledge Lifetime
+1717	215	Single parameter replacement	Shortcut Evaluation Effort
+1718	215	Single parameter replacement	Innovation Maintenance Load
+1719	215	Single parameter replacement	Knowledge Capacity Gain
+1720	215	Second independent vector	
+1721	216	First independent vector	
+1722	216	Single parameter replacement	Substitution Erosion Rate
+1723	216	Single parameter replacement	Capability Recovery Time
+1724	216	Single parameter replacement	Knowledge Lifetime
+1725	216	Single parameter replacement	Shortcut Evaluation Effort
+1726	216	Single parameter replacement	Innovation Maintenance Load
+1727	216	Single parameter replacement	Knowledge Capacity Gain
+1728	216	Second independent vector	
+1729	217	First independent vector	
+1730	217	Single parameter replacement	Substitution Erosion Rate
+1731	217	Single parameter replacement	Capability Recovery Time
+1732	217	Single parameter replacement	Knowledge Lifetime
+1733	217	Single parameter replacement	Shortcut Evaluation Effort
+1734	217	Single parameter replacement	Innovation Maintenance Load
+1735	217	Single parameter replacement	Knowledge Capacity Gain
+1736	217	Second independent vector	
+1737	218	First independent vector	
+1738	218	Single parameter replacement	Substitution Erosion Rate
+1739	218	Single parameter replacement	Capability Recovery Time
+1740	218	Single parameter replacement	Knowledge Lifetime
+1741	218	Single parameter replacement	Shortcut Evaluation Effort
+1742	218	Single parameter replacement	Innovation Maintenance Load
+1743	218	Single parameter replacement	Knowledge Capacity Gain
+1744	218	Second independent vector	
+1745	219	First independent vector	
+1746	219	Single parameter replacement	Substitution Erosion Rate
+1747	219	Single parameter replacement	Capability Recovery Time
+1748	219	Single parameter replacement	Knowledge Lifetime
+1749	219	Single parameter replacement	Shortcut Evaluation Effort
+1750	219	Single parameter replacement	Innovation Maintenance Load
+1751	219	Single parameter replacement	Knowledge Capacity Gain
+1752	219	Second independent vector	
+1753	220	First independent vector	
+1754	220	Single parameter replacement	Substitution Erosion Rate
+1755	220	Single parameter replacement	Capability Recovery Time
+1756	220	Single parameter replacement	Knowledge Lifetime
+1757	220	Single parameter replacement	Shortcut Evaluation Effort
+1758	220	Single parameter replacement	Innovation Maintenance Load
+1759	220	Single parameter replacement	Knowledge Capacity Gain
+1760	220	Second independent vector	
+1761	221	First independent vector	
+1762	221	Single parameter replacement	Substitution Erosion Rate
+1763	221	Single parameter replacement	Capability Recovery Time
+1764	221	Single parameter replacement	Knowledge Lifetime
+1765	221	Single parameter replacement	Shortcut Evaluation Effort
+1766	221	Single parameter replacement	Innovation Maintenance Load
+1767	221	Single parameter replacement	Knowledge Capacity Gain
+1768	221	Second independent vector	
+1769	222	First independent vector	
+1770	222	Single parameter replacement	Substitution Erosion Rate
+1771	222	Single parameter replacement	Capability Recovery Time
+1772	222	Single parameter replacement	Knowledge Lifetime
+1773	222	Single parameter replacement	Shortcut Evaluation Effort
+1774	222	Single parameter replacement	Innovation Maintenance Load
+1775	222	Single parameter replacement	Knowledge Capacity Gain
+1776	222	Second independent vector	
+1777	223	First independent vector	
+1778	223	Single parameter replacement	Substitution Erosion Rate
+1779	223	Single parameter replacement	Capability Recovery Time
+1780	223	Single parameter replacement	Knowledge Lifetime
+1781	223	Single parameter replacement	Shortcut Evaluation Effort
+1782	223	Single parameter replacement	Innovation Maintenance Load
+1783	223	Single parameter replacement	Knowledge Capacity Gain
+1784	223	Second independent vector	
+1785	224	First independent vector	
+1786	224	Single parameter replacement	Substitution Erosion Rate
+1787	224	Single parameter replacement	Capability Recovery Time
+1788	224	Single parameter replacement	Knowledge Lifetime
+1789	224	Single parameter replacement	Shortcut Evaluation Effort
+1790	224	Single parameter replacement	Innovation Maintenance Load
+1791	224	Single parameter replacement	Knowledge Capacity Gain
+1792	224	Second independent vector	
+1793	225	First independent vector	
+1794	225	Single parameter replacement	Substitution Erosion Rate
+1795	225	Single parameter replacement	Capability Recovery Time
+1796	225	Single parameter replacement	Knowledge Lifetime
+1797	225	Single parameter replacement	Shortcut Evaluation Effort
+1798	225	Single parameter replacement	Innovation Maintenance Load
+1799	225	Single parameter replacement	Knowledge Capacity Gain
+1800	225	Second independent vector	
+1801	226	First independent vector	
+1802	226	Single parameter replacement	Substitution Erosion Rate
+1803	226	Single parameter replacement	Capability Recovery Time
+1804	226	Single parameter replacement	Knowledge Lifetime
+1805	226	Single parameter replacement	Shortcut Evaluation Effort
+1806	226	Single parameter replacement	Innovation Maintenance Load
+1807	226	Single parameter replacement	Knowledge Capacity Gain
+1808	226	Second independent vector	
+1809	227	First independent vector	
+1810	227	Single parameter replacement	Substitution Erosion Rate
+1811	227	Single parameter replacement	Capability Recovery Time
+1812	227	Single parameter replacement	Knowledge Lifetime
+1813	227	Single parameter replacement	Shortcut Evaluation Effort
+1814	227	Single parameter replacement	Innovation Maintenance Load
+1815	227	Single parameter replacement	Knowledge Capacity Gain
+1816	227	Second independent vector	
+1817	228	First independent vector	
+1818	228	Single parameter replacement	Substitution Erosion Rate
+1819	228	Single parameter replacement	Capability Recovery Time
+1820	228	Single parameter replacement	Knowledge Lifetime
+1821	228	Single parameter replacement	Shortcut Evaluation Effort
+1822	228	Single parameter replacement	Innovation Maintenance Load
+1823	228	Single parameter replacement	Knowledge Capacity Gain
+1824	228	Second independent vector	
+1825	229	First independent vector	
+1826	229	Single parameter replacement	Substitution Erosion Rate
+1827	229	Single parameter replacement	Capability Recovery Time
+1828	229	Single parameter replacement	Knowledge Lifetime
+1829	229	Single parameter replacement	Shortcut Evaluation Effort
+1830	229	Single parameter replacement	Innovation Maintenance Load
+1831	229	Single parameter replacement	Knowledge Capacity Gain
+1832	229	Second independent vector	
+1833	230	First independent vector	
+1834	230	Single parameter replacement	Substitution Erosion Rate
+1835	230	Single parameter replacement	Capability Recovery Time
+1836	230	Single parameter replacement	Knowledge Lifetime
+1837	230	Single parameter replacement	Shortcut Evaluation Effort
+1838	230	Single parameter replacement	Innovation Maintenance Load
+1839	230	Single parameter replacement	Knowledge Capacity Gain
+1840	230	Second independent vector	
+1841	231	First independent vector	
+1842	231	Single parameter replacement	Substitution Erosion Rate
+1843	231	Single parameter replacement	Capability Recovery Time
+1844	231	Single parameter replacement	Knowledge Lifetime
+1845	231	Single parameter replacement	Shortcut Evaluation Effort
+1846	231	Single parameter replacement	Innovation Maintenance Load
+1847	231	Single parameter replacement	Knowledge Capacity Gain
+1848	231	Second independent vector	
+1849	232	First independent vector	
+1850	232	Single parameter replacement	Substitution Erosion Rate
+1851	232	Single parameter replacement	Capability Recovery Time
+1852	232	Single parameter replacement	Knowledge Lifetime
+1853	232	Single parameter replacement	Shortcut Evaluation Effort
+1854	232	Single parameter replacement	Innovation Maintenance Load
+1855	232	Single parameter replacement	Knowledge Capacity Gain
+1856	232	Second independent vector	
+1857	233	First independent vector	
+1858	233	Single parameter replacement	Substitution Erosion Rate
+1859	233	Single parameter replacement	Capability Recovery Time
+1860	233	Single parameter replacement	Knowledge Lifetime
+1861	233	Single parameter replacement	Shortcut Evaluation Effort
+1862	233	Single parameter replacement	Innovation Maintenance Load
+1863	233	Single parameter replacement	Knowledge Capacity Gain
+1864	233	Second independent vector	
+1865	234	First independent vector	
+1866	234	Single parameter replacement	Substitution Erosion Rate
+1867	234	Single parameter replacement	Capability Recovery Time
+1868	234	Single parameter replacement	Knowledge Lifetime
+1869	234	Single parameter replacement	Shortcut Evaluation Effort
+1870	234	Single parameter replacement	Innovation Maintenance Load
+1871	234	Single parameter replacement	Knowledge Capacity Gain
+1872	234	Second independent vector	
+1873	235	First independent vector	
+1874	235	Single parameter replacement	Substitution Erosion Rate
+1875	235	Single parameter replacement	Capability Recovery Time
+1876	235	Single parameter replacement	Knowledge Lifetime
+1877	235	Single parameter replacement	Shortcut Evaluation Effort
+1878	235	Single parameter replacement	Innovation Maintenance Load
+1879	235	Single parameter replacement	Knowledge Capacity Gain
+1880	235	Second independent vector	
+1881	236	First independent vector	
+1882	236	Single parameter replacement	Substitution Erosion Rate
+1883	236	Single parameter replacement	Capability Recovery Time
+1884	236	Single parameter replacement	Knowledge Lifetime
+1885	236	Single parameter replacement	Shortcut Evaluation Effort
+1886	236	Single parameter replacement	Innovation Maintenance Load
+1887	236	Single parameter replacement	Knowledge Capacity Gain
+1888	236	Second independent vector	
+1889	237	First independent vector	
+1890	237	Single parameter replacement	Substitution Erosion Rate
+1891	237	Single parameter replacement	Capability Recovery Time
+1892	237	Single parameter replacement	Knowledge Lifetime
+1893	237	Single parameter replacement	Shortcut Evaluation Effort
+1894	237	Single parameter replacement	Innovation Maintenance Load
+1895	237	Single parameter replacement	Knowledge Capacity Gain
+1896	237	Second independent vector	
+1897	238	First independent vector	
+1898	238	Single parameter replacement	Substitution Erosion Rate
+1899	238	Single parameter replacement	Capability Recovery Time
+1900	238	Single parameter replacement	Knowledge Lifetime
+1901	238	Single parameter replacement	Shortcut Evaluation Effort
+1902	238	Single parameter replacement	Innovation Maintenance Load
+1903	238	Single parameter replacement	Knowledge Capacity Gain
+1904	238	Second independent vector	
+1905	239	First independent vector	
+1906	239	Single parameter replacement	Substitution Erosion Rate
+1907	239	Single parameter replacement	Capability Recovery Time
+1908	239	Single parameter replacement	Knowledge Lifetime
+1909	239	Single parameter replacement	Shortcut Evaluation Effort
+1910	239	Single parameter replacement	Innovation Maintenance Load
+1911	239	Single parameter replacement	Knowledge Capacity Gain
+1912	239	Second independent vector	
+1913	240	First independent vector	
+1914	240	Single parameter replacement	Substitution Erosion Rate
+1915	240	Single parameter replacement	Capability Recovery Time
+1916	240	Single parameter replacement	Knowledge Lifetime
+1917	240	Single parameter replacement	Shortcut Evaluation Effort
+1918	240	Single parameter replacement	Innovation Maintenance Load
+1919	240	Single parameter replacement	Knowledge Capacity Gain
+1920	240	Second independent vector	
+1921	241	First independent vector	
+1922	241	Single parameter replacement	Substitution Erosion Rate
+1923	241	Single parameter replacement	Capability Recovery Time
+1924	241	Single parameter replacement	Knowledge Lifetime
+1925	241	Single parameter replacement	Shortcut Evaluation Effort
+1926	241	Single parameter replacement	Innovation Maintenance Load
+1927	241	Single parameter replacement	Knowledge Capacity Gain
+1928	241	Second independent vector	
+1929	242	First independent vector	
+1930	242	Single parameter replacement	Substitution Erosion Rate
+1931	242	Single parameter replacement	Capability Recovery Time
+1932	242	Single parameter replacement	Knowledge Lifetime
+1933	242	Single parameter replacement	Shortcut Evaluation Effort
+1934	242	Single parameter replacement	Innovation Maintenance Load
+1935	242	Single parameter replacement	Knowledge Capacity Gain
+1936	242	Second independent vector	
+1937	243	First independent vector	
+1938	243	Single parameter replacement	Substitution Erosion Rate
+1939	243	Single parameter replacement	Capability Recovery Time
+1940	243	Single parameter replacement	Knowledge Lifetime
+1941	243	Single parameter replacement	Shortcut Evaluation Effort
+1942	243	Single parameter replacement	Innovation Maintenance Load
+1943	243	Single parameter replacement	Knowledge Capacity Gain
+1944	243	Second independent vector	
+1945	244	First independent vector	
+1946	244	Single parameter replacement	Substitution Erosion Rate
+1947	244	Single parameter replacement	Capability Recovery Time
+1948	244	Single parameter replacement	Knowledge Lifetime
+1949	244	Single parameter replacement	Shortcut Evaluation Effort
+1950	244	Single parameter replacement	Innovation Maintenance Load
+1951	244	Single parameter replacement	Knowledge Capacity Gain
+1952	244	Second independent vector	
+1953	245	First independent vector	
+1954	245	Single parameter replacement	Substitution Erosion Rate
+1955	245	Single parameter replacement	Capability Recovery Time
+1956	245	Single parameter replacement	Knowledge Lifetime
+1957	245	Single parameter replacement	Shortcut Evaluation Effort
+1958	245	Single parameter replacement	Innovation Maintenance Load
+1959	245	Single parameter replacement	Knowledge Capacity Gain
+1960	245	Second independent vector	
+1961	246	First independent vector	
+1962	246	Single parameter replacement	Substitution Erosion Rate
+1963	246	Single parameter replacement	Capability Recovery Time
+1964	246	Single parameter replacement	Knowledge Lifetime
+1965	246	Single parameter replacement	Shortcut Evaluation Effort
+1966	246	Single parameter replacement	Innovation Maintenance Load
+1967	246	Single parameter replacement	Knowledge Capacity Gain
+1968	246	Second independent vector	
+1969	247	First independent vector	
+1970	247	Single parameter replacement	Substitution Erosion Rate
+1971	247	Single parameter replacement	Capability Recovery Time
+1972	247	Single parameter replacement	Knowledge Lifetime
+1973	247	Single parameter replacement	Shortcut Evaluation Effort
+1974	247	Single parameter replacement	Innovation Maintenance Load
+1975	247	Single parameter replacement	Knowledge Capacity Gain
+1976	247	Second independent vector	
+1977	248	First independent vector	
+1978	248	Single parameter replacement	Substitution Erosion Rate
+1979	248	Single parameter replacement	Capability Recovery Time
+1980	248	Single parameter replacement	Knowledge Lifetime
+1981	248	Single parameter replacement	Shortcut Evaluation Effort
+1982	248	Single parameter replacement	Innovation Maintenance Load
+1983	248	Single parameter replacement	Knowledge Capacity Gain
+1984	248	Second independent vector	
+1985	249	First independent vector	
+1986	249	Single parameter replacement	Substitution Erosion Rate
+1987	249	Single parameter replacement	Capability Recovery Time
+1988	249	Single parameter replacement	Knowledge Lifetime
+1989	249	Single parameter replacement	Shortcut Evaluation Effort
+1990	249	Single parameter replacement	Innovation Maintenance Load
+1991	249	Single parameter replacement	Knowledge Capacity Gain
+1992	249	Second independent vector	
+1993	250	First independent vector	
+1994	250	Single parameter replacement	Substitution Erosion Rate
+1995	250	Single parameter replacement	Capability Recovery Time
+1996	250	Single parameter replacement	Knowledge Lifetime
+1997	250	Single parameter replacement	Shortcut Evaluation Effort
+1998	250	Single parameter replacement	Innovation Maintenance Load
+1999	250	Single parameter replacement	Knowledge Capacity Gain
+2000	250	Second independent vector	
+2001	251	First independent vector	
+2002	251	Single parameter replacement	Substitution Erosion Rate
+2003	251	Single parameter replacement	Capability Recovery Time
+2004	251	Single parameter replacement	Knowledge Lifetime
+2005	251	Single parameter replacement	Shortcut Evaluation Effort
+2006	251	Single parameter replacement	Innovation Maintenance Load
+2007	251	Single parameter replacement	Knowledge Capacity Gain
+2008	251	Second independent vector	
+2009	252	First independent vector	
+2010	252	Single parameter replacement	Substitution Erosion Rate
+2011	252	Single parameter replacement	Capability Recovery Time
+2012	252	Single parameter replacement	Knowledge Lifetime
+2013	252	Single parameter replacement	Shortcut Evaluation Effort
+2014	252	Single parameter replacement	Innovation Maintenance Load
+2015	252	Single parameter replacement	Knowledge Capacity Gain
+2016	252	Second independent vector	
+2017	253	First independent vector	
+2018	253	Single parameter replacement	Substitution Erosion Rate
+2019	253	Single parameter replacement	Capability Recovery Time
+2020	253	Single parameter replacement	Knowledge Lifetime
+2021	253	Single parameter replacement	Shortcut Evaluation Effort
+2022	253	Single parameter replacement	Innovation Maintenance Load
+2023	253	Single parameter replacement	Knowledge Capacity Gain
+2024	253	Second independent vector	
+2025	254	First independent vector	
+2026	254	Single parameter replacement	Substitution Erosion Rate
+2027	254	Single parameter replacement	Capability Recovery Time
+2028	254	Single parameter replacement	Knowledge Lifetime
+2029	254	Single parameter replacement	Shortcut Evaluation Effort
+2030	254	Single parameter replacement	Innovation Maintenance Load
+2031	254	Single parameter replacement	Knowledge Capacity Gain
+2032	254	Second independent vector	
+2033	255	First independent vector	
+2034	255	Single parameter replacement	Substitution Erosion Rate
+2035	255	Single parameter replacement	Capability Recovery Time
+2036	255	Single parameter replacement	Knowledge Lifetime
+2037	255	Single parameter replacement	Shortcut Evaluation Effort
+2038	255	Single parameter replacement	Innovation Maintenance Load
+2039	255	Single parameter replacement	Knowledge Capacity Gain
+2040	255	Second independent vector	
+2041	256	First independent vector	
+2042	256	Single parameter replacement	Substitution Erosion Rate
+2043	256	Single parameter replacement	Capability Recovery Time
+2044	256	Single parameter replacement	Knowledge Lifetime
+2045	256	Single parameter replacement	Shortcut Evaluation Effort
+2046	256	Single parameter replacement	Innovation Maintenance Load
+2047	256	Single parameter replacement	Knowledge Capacity Gain
+2048	256	Second independent vector	

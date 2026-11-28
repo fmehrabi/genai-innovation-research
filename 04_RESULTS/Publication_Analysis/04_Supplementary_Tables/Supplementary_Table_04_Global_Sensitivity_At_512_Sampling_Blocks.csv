@@ -1,0 +1,25 @@
+﻿Outcome,Parameter,First-Order Sobol Sensitivity Index,First-Order Sobol Sensitivity Index 95 Percent Confidence Half-Width,First-Order Sobol Sensitivity Rank,Total-Order Sobol Sensitivity Index,Total-Order Sobol Sensitivity Index 95 Percent Confidence Half-Width,Total-Order Sobol Sensitivity Rank
+Active Innovation Portfolio at Month 60,Innovation Maintenance Load,0.5408032658794827,0.0810432081219203,1,0.5669430790585401,0.0669359067886617,1
+Active Innovation Portfolio at Month 60,Knowledge Capacity Gain,0.3609263819194518,0.0723645067625471,2,0.4046013191658149,0.052965676976562,2
+Active Innovation Portfolio at Month 60,Shortcut Evaluation Effort,0.0137588941000393,0.0164046472442066,4,0.0206520745034755,0.0038629163967837,3
+Active Innovation Portfolio at Month 60,Capability Recovery Time,0.0154116386958179,0.0153054154598006,3,0.0154350592005623,0.0031091361146087,4
+Active Innovation Portfolio at Month 60,Substitution Erosion Rate,0.0060622782900925,0.0140255910975082,5,0.0128713854478871,0.002418657995428,5
+Active Innovation Portfolio at Month 60,Knowledge Lifetime,0.0014201530842989,0.0070856872820141,6,0.0033423739647775,0.0006312112968965,6
+Human Cognitive Evaluation Capability at Month 60,Knowledge Capacity Gain,0.6959398425958836,0.092841173234324,1,0.7694514515340155,0.090789750452793,1
+Human Cognitive Evaluation Capability at Month 60,Substitution Erosion Rate,0.1121867277036962,0.0498267984315428,2,0.1590049617933854,0.0254077175623413,2
+Human Cognitive Evaluation Capability at Month 60,Capability Recovery Time,0.0819726370003581,0.0370546414575215,3,0.0931062724635308,0.0160307482305781,3
+Human Cognitive Evaluation Capability at Month 60,Shortcut Evaluation Effort,0.0688661381099388,0.0378261944208729,4,0.0908509126023955,0.0157129356218174,4
+Human Cognitive Evaluation Capability at Month 60,Knowledge Lifetime,0.0024628587077195,0.0059980139780576,5,0.0024455481572952,0.0005430047714495,5
+Human Cognitive Evaluation Capability at Month 60,Innovation Maintenance Load,-6.227992056936045e-05,0.000840335147654,6,4.984540489315086e-05,1.0725025753415976e-05,6
+Unresolved Candidate Pool Time-Average,Knowledge Capacity Gain,0.6591224066131486,0.1090368120486991,1,0.8036994068752709,0.1266439353313278,1
+Unresolved Candidate Pool Time-Average,Shortcut Evaluation Effort,0.1258016991992648,0.0573545121702629,2,0.2396875320072272,0.0480021665768627,2
+Unresolved Candidate Pool Time-Average,Substitution Erosion Rate,0.0376756261774307,0.0367547180128023,3,0.0653335510685141,0.014655125042057,3
+Unresolved Candidate Pool Time-Average,Capability Recovery Time,0.0139049032221218,0.0202448087310298,4,0.0289584795961909,0.0066637815471372,4
+Unresolved Candidate Pool Time-Average,Knowledge Lifetime,0.0027686301801126,0.0055808057738705,5,0.0021833271126515,0.0004540552411052,5
+Unresolved Candidate Pool Time-Average,Innovation Maintenance Load,-9.242450124368856e-05,0.0007684485851297,6,3.535697508030619e-05,7.927276607283182e-06,6
+Validated Organizational Knowledge Base at Month 60,Knowledge Lifetime,0.4923570390065856,0.0765871184780457,1,0.4993181954763763,0.0586795498994751,1
+Validated Organizational Knowledge Base at Month 60,Knowledge Capacity Gain,0.4071559409707343,0.0711982042557096,2,0.4329898706623227,0.0564314854769771,2
+Validated Organizational Knowledge Base at Month 60,Shortcut Evaluation Effort,0.0340454015926732,0.0252754461288047,3,0.045499435326511,0.0077987439533905,3
+Validated Organizational Knowledge Base at Month 60,Substitution Erosion Rate,0.0165755231926521,0.0192110017635866,4,0.0228725115551729,0.0042453526665059,4
+Validated Organizational Knowledge Base at Month 60,Capability Recovery Time,0.0162894095449204,0.0152274874830638,5,0.0169789288186733,0.0028863697410956,5
+Validated Organizational Knowledge Base at Month 60,Innovation Maintenance Load,0.0084470592065773,0.0132382287120755,6,0.0123327297641445,0.0017003079308742,6

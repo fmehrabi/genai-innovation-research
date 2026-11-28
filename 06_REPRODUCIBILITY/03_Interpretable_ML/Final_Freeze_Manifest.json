@@ -1,0 +1,76 @@
+{
+  "freeze_scope": "Corrected Phase-1/Phase-2/Phase-3 computational evidence synthesis",
+  "computational_evidence_freeze": "FROZEN",
+  "manuscript_final_freeze": "HOLD",
+  "hold_until": [
+    "Vensim solver/integration method is verified and documented.",
+    "Formal System Dynamics validation evidence is explicitly assembled for the manuscript/supplement."
+  ],
+  "outputs": {
+    "Convergence_Comparison_128_256_512.csv": {
+      "size_bytes": 19640,
+      "sha256": "33b80ff5f0406d6b8558dc4cbc4c87a5b065b9ff62ddd775b7b61df3f241e6ec"
+    },
+    "Convergence_Summary_128_256_512.csv": {
+      "size_bytes": 1983,
+      "sha256": "b368e38970568defd4201067f8ab5a550f3ca28125f7bc3a6d845e31543adc55"
+    },
+    "Final_Claim_Register.csv": {
+      "size_bytes": 2789,
+      "sha256": "a71fcc46b22536cc00413fb4295c3154b1d9bf25f6e80a1602916469ea1416af"
+    },
+    "Final_Evidence_Matrix.csv": {
+      "size_bytes": 6948,
+      "sha256": "73817e57295c0bd4d61d0de9bbb39a04c89682096679e66f9b9e8f35a1137e4e"
+    },
+    "Final_Global_Sensitivity_Context.csv": {
+      "size_bytes": 13477,
+      "sha256": "52e9045088423c5aff706fa3140733270e677b593adfd2b5b13b5cdd18824d00"
+    },
+    "Final_Policy_Tradeoff_Summary.csv": {
+      "size_bytes": 618,
+      "sha256": "932bfb3cf91e774793aeab410b7b6012fe14237a49d9ab2ff2ebda41b049df01"
+    },
+    "Manuscript_Core_Limitations_FA.txt": {
+      "size_bytes": 2990,
+      "sha256": "12884e3edbfc15b0824f2f4e6532e2e98853618af2bb0db2a14997bc776ec19f"
+    },
+    "Manuscript_Core_Results_FA.txt": {
+      "size_bytes": 4961,
+      "sha256": "8fb643ed7dcf3814d4c4ad263b80f68e8393fe1d77bbabfa40c98b0d76fe1753"
+    },
+    "Reviewer_Risk_Register.csv": {
+      "size_bytes": 3666,
+      "sha256": "eba408726498bdb9f31c2c59f21b233fcac5a93af967acb7d084397eae07fc68"
+    },
+    "Run_Sobol_128_256_512.py": {
+      "size_bytes": 11288,
+      "sha256": "2ab611222b9aac1281c691ef15d56eebe19f3a2ec6df3f1ae830740d5ca79903"
+    },
+    "Sensitivity_Indices_128_256_512.csv": {
+      "size_bytes": 13562,
+      "sha256": "9e160f6964fdfefdc35455ec7584e751232dbb0d0967e02979122e6d7590258c"
+    },
+    "Sobol_512_Audit_Report_FA.txt": {
+      "size_bytes": 2347,
+      "sha256": "2b860c6c732133fdc582954918aa4cf8654d2f8cf48e1ef2d84eb2820487c3f2"
+    },
+    "Sobol_512_Convergence_Audit.csv": {
+      "size_bytes": 960,
+      "sha256": "2f10be60f6c9f2245c2ca4c2c5cddc3e5f1791ddb1f764963a09d30e83f7e38a"
+    },
+    "Stage_3G_Final_Synthesis_Checks.json": {
+      "size_bytes": 2896,
+      "sha256": "a535fdf3d7b2285fe0692592bd21aa92bce143f0d91048c5df7bf83e6ab5e6f9"
+    },
+    "Stage_3G_Final_Synthesis_REBUILD.py": {
+      "size_bytes": 12363,
+      "sha256": "1a633fb77974e737046f537671730eb74abd1ef4893b2b171bf7cdc6ddfd854d"
+    },
+    "Stage_3G_Report_FA.txt": {
+      "size_bytes": 2341,
+      "sha256": "2b08a54ee3cbb21f96f897432fac93bbca6cc9367bf5655a5bcb546a21fe3b89"
+    }
+  },
+  "correction_note": "Previous package incorrectly treated the 512-block Sobol analysis as missing; recovered archived 128/256/512 outputs resolve that blocker."
+}

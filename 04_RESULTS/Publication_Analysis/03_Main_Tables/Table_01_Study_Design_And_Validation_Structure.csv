@@ -1,0 +1,12 @@
+﻿Design Element,Value
+Policies evaluated,3
+Uncertain model parameters,6
+Policy-outcome prediction problems,12
+Development sampling blocks,410
+Internal test sampling blocks,102
+Development observations per prediction problem,820
+Internal test observations per prediction problem,204
+Frozen interpretable models,24
+Fresh validation parameter vectors,512
+New Vensim simulation runs for fresh validation,2048
+Frozen conditional tree rules,90

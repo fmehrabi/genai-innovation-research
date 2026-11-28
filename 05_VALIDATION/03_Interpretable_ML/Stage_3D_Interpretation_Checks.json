@@ -1,0 +1,192 @@
+{
+  "phase": "Phase 3D — Interpretation of frozen linear and tree models",
+  "code_version": "3D.3.0-REBUILD",
+  "overall_status": "PASSED",
+  "fatal_error": null,
+  "method": {
+    "frozen_stage3c_models_reused": true,
+    "final_models_retrained_or_retuned": false,
+    "linear_and_tree_both_interpreted": true,
+    "single_model_family_winner_declared": false,
+    "external_validation_used": false,
+    "stability_resampling": "5-fold GroupKFold on Development only"
+  },
+  "versions": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6"
+  },
+  "inputs": {
+    "Learning_AB_Data.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\02_Data_Audit\\Stage_3A_Results\\Learning_AB_Data.csv",
+      "size_bytes": 513086,
+      "sha256": "1f2cd2cf629b528f6d8397ee27247fcdc63fc0c9ec9213549ff4fbe14d6d12ab",
+      "expected_sha256": "1f2cd2cf629b528f6d8397ee27247fcdc63fc0c9ec9213549ff4fbe14d6d12ab",
+      "hash_match": true
+    },
+    "Learning_Data_Split.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\03_Grouped_Split\\Stage_3B_Results\\Learning_Data_Split.csv",
+      "size_bytes": 8822,
+      "sha256": "e471fcbca70d32e1ed4a1f4d932ccd46609be1ca5c52daf1d42cd2911498792a",
+      "expected_sha256": "e471fcbca70d32e1ed4a1f4d932ccd46609be1ca5c52daf1d42cd2911498792a",
+      "hash_match": true
+    },
+    "Learning_Protocol.json": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\03_Grouped_Split\\Stage_3B_Results\\Learning_Protocol.json",
+      "size_bytes": 2683,
+      "sha256": "9a6f471e9edec2007a6d382d686ecee53684f3f0ab9b8d4065df97d33d7b267f",
+      "expected_sha256": "9a6f471e9edec2007a6d382d686ecee53684f3f0ab9b8d4065df97d33d7b267f",
+      "hash_match": true
+    },
+    "Learning_Candidate_CV_Performance.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\04_Model_Training\\Stage_3C_Results\\Learning_Candidate_CV_Performance.csv",
+      "size_bytes": 20192,
+      "sha256": "50cb57d964fad01b225c05c06e0588937d71fd8716182623efa5f420a7b55602",
+      "expected_sha256": "50cb57d964fad01b225c05c06e0588937d71fd8716182623efa5f420a7b55602",
+      "hash_match": true
+    },
+    "Learning_Model_Performance.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\04_Model_Training\\Stage_3C_Results\\Learning_Model_Performance.csv",
+      "size_bytes": 6386,
+      "sha256": "23746f7d7f46dcacb338fd832da908457286d331135d742e2a4597b11b1c31c4",
+      "expected_sha256": "23746f7d7f46dcacb338fd832da908457286d331135d742e2a4597b11b1c31c4",
+      "hash_match": true
+    },
+    "Learning_Test_Predictions.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\04_Model_Training\\Stage_3C_Results\\Learning_Test_Predictions.csv",
+      "size_bytes": 374070,
+      "sha256": "104b8b157719eaef1db062bec78ae0336815f616f530f00e6c26a5e4fcc3ba6e",
+      "expected_sha256": "104b8b157719eaef1db062bec78ae0336815f616f530f00e6c26a5e4fcc3ba6e",
+      "hash_match": true
+    },
+    "Linear_Coefficients.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\04_Model_Training\\Stage_3C_Results\\Linear_Coefficients.csv",
+      "size_bytes": 13694,
+      "sha256": "ff96c9934606612031e9145492f02848e2e608eeb17e1a78f74d2ff04e752186",
+      "expected_sha256": "ff96c9934606612031e9145492f02848e2e608eeb17e1a78f74d2ff04e752186",
+      "hash_match": true
+    },
+    "Selected_Tree_Settings_Before_Internal_Test.json": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\04_Model_Training\\Stage_3C_Results\\Selected_Tree_Settings_Before_Internal_Test.json",
+      "size_bytes": 5657,
+      "sha256": "39aa9abd2ba65e5fdb75332c14c8e4488fcb03ee7535f159deca02fa33b93358",
+      "expected_sha256": "39aa9abd2ba65e5fdb75332c14c8e4488fcb03ee7535f159deca02fa33b93358",
+      "hash_match": true
+    },
+    "Policy_Paired_Comparisons.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\02_Data_Audit\\Policy_Paired_Comparisons.csv",
+      "size_bytes": 6127840,
+      "sha256": "398ec38e4f26b4ac91e684ccb5383fcc669e2201cb802efea13ff43af3a3f6ee",
+      "expected_sha256": "398ec38e4f26b4ac91e684ccb5383fcc669e2201cb802efea13ff43af3a3f6ee",
+      "hash_match": true
+    },
+    "Stage_3C_Model_Checks.json": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\04_Model_Training\\Stage_3C_Results\\Stage_3C_Model_Checks.json",
+      "size_bytes": 10656,
+      "sha256": "b76049d39339038b4eeea1ae73696cb73b9e72bc6ebdaad14ab1bd1002a12734"
+    }
+  },
+  "checks": {
+    "frozen_model_files": {
+      "expected_models": 24,
+      "verified_models": 24,
+      "hash_failures": 0,
+      "passed": true
+    },
+    "frozen_split_reverified": {
+      "Policy_Adaptive_Admission_Control": {
+        "development_rows": 820,
+        "internal_test_rows": 204,
+        "development_blocks": 410,
+        "internal_test_blocks": 102,
+        "block_overlap": 0
+      },
+      "Policy_Protected_Evaluation": {
+        "development_rows": 820,
+        "internal_test_rows": 204,
+        "development_blocks": 410,
+        "internal_test_blocks": 102,
+        "block_overlap": 0
+      },
+      "Policy_Additional_Training_Time": {
+        "development_rows": 820,
+        "internal_test_rows": 204,
+        "development_blocks": 410,
+        "internal_test_blocks": 102,
+        "block_overlap": 0
+      }
+    },
+    "stage3c_tables": {
+      "performance_rows": 36,
+      "prediction_rows": 2448,
+      "coefficient_rows": 72,
+      "cv_candidate_rows": 96,
+      "problems": 12,
+      "models_per_problem_internal_test": 3,
+      "cv_candidates_per_problem": 8,
+      "coefficients_per_problem": 6,
+      "max_standardized_coefficient_reproduction_difference": 5.329070518200751e-15,
+      "passed": true
+    },
+    "frozen_prediction_reproduction": {
+      "maximum_absolute_difference": {
+        "Linear Regression": 1.4210854715202004e-14,
+        "Regression Tree": 1.4210854715202004e-14
+      },
+      "passed": true
+    },
+    "performance_summary": {
+      "problems": 12,
+      "linear_lower_internal_test_mae_count": 8,
+      "tree_lower_internal_test_mae_count": 4,
+      "linear_outperformed_median_mae_count": 12,
+      "tree_outperformed_median_mae_count": 12,
+      "linear_r2_min": 0.5518151084238947,
+      "linear_r2_max": 0.9146902226194163,
+      "tree_r2_min": 0.5586118650954148,
+      "tree_r2_max": 0.8906254998094016,
+      "single_family_winner_declared": false
+    },
+    "interpretation_summary": {
+      "linear_effect_rows": 72,
+      "tree_rule_rows": 90,
+      "cross_outcome_context_rows": 720,
+      "stability_rows": 72,
+      "tree_problems_covered": 12,
+      "internal_test_used_for_new_tuning": false,
+      "frozen_final_models_modified": false,
+      "new_vensim_runs": false
+    }
+  },
+  "outputs": {
+    "Model_Performance_Comparison.csv": {
+      "size_bytes": 4890,
+      "sha256": "5ac82e6b04e75ba18a7a8a67bc9fb34052c1fcf6779270e58c282f867f770aa6"
+    },
+    "Linear_Effect_Summary.csv": {
+      "size_bytes": 15694,
+      "sha256": "3defca241263e45fc82b7669dde703f39ed4d1a78f6d2dfa98134ddb5fdfb5fd"
+    },
+    "Tree_Conditional_Rules.csv": {
+      "size_bytes": 57336,
+      "sha256": "83de0826b7036cc5d28bfaa9b5bae596b77c69aa7600685a154d91a506730a29"
+    },
+    "Rule_Cross_Outcome_Context.csv": {
+      "size_bytes": 179621,
+      "sha256": "9a5844e7a40f36ec7187fd0eb4183a48e42f4c4130d4f4a2648d00fee5588e80"
+    },
+    "Model_Stability_Summary.csv": {
+      "size_bytes": 14577,
+      "sha256": "6ebd27232793f299bc02a9026c244e1761eef8df0fd7f7ec314b8c946964a584"
+    },
+    "Stage_3D_Report_FA.txt": {
+      "size_bytes": 2178,
+      "sha256": "330601715dc840d914f2e19258fb95b7ec107a4b5aa479ae27a5e342ad398137"
+    },
+    "Stage_3D_Interpretation_REBUILD.py": {
+      "size_bytes": 43525,
+      "sha256": "5a331ba740f77f6c633ca0e5ecd6c5fcd56038e7bd4879886471d082b455cf5b"
+    }
+  }
+}

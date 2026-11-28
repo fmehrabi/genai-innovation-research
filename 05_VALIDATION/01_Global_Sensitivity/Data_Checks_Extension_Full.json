@@ -1,0 +1,213 @@
+{
+  "report_name": "Data_Checks_Extension_Full",
+  "purpose": "Full audit of extension runs corresponding to global simulations 2049..4096.",
+  "model_changed": false,
+  "design_changed": false,
+  "previous_metrics_overwritten": false,
+  "executed_controls": {
+    "time_point_structure": {
+      "executed": true,
+      "passed": true,
+      "results": {
+        "Unresolved Candidate Pool": {
+          "saved_time_points": 1921,
+          "expected_saved_time_points": 1921,
+          "T1_present": true,
+          "T1921_present": true,
+          "exact_T1_to_T1921_sequence": true
+        },
+        "Human Cognitive Evaluation Capability": {
+          "saved_time_points": 1921,
+          "expected_saved_time_points": 1921,
+          "T1_present": true,
+          "T1921_present": true,
+          "exact_T1_to_T1921_sequence": true
+        },
+        "Validated Organizational Knowledge Base": {
+          "saved_time_points": 1921,
+          "expected_saved_time_points": 1921,
+          "T1_present": true,
+          "T1921_present": true,
+          "exact_T1_to_T1921_sequence": true
+        },
+        "Active Innovation Portfolio": {
+          "saved_time_points": 1921,
+          "expected_saved_time_points": 1921,
+          "T1_present": true,
+          "T1921_present": true,
+          "exact_T1_to_T1921_sequence": true
+        }
+      },
+      "time_mapping": {
+        "T1_month": 0.0,
+        "T1921_month": 60.0,
+        "save_interval_month": 0.03125,
+        "mapping_formula": "month = (T_index - 1) * 0.03125"
+      }
+    },
+    "extension_design_and_mapping": {
+      "executed": true,
+      "passed": true,
+      "sample_rows": 2048,
+      "row_map_rows": 2048,
+      "unique_sampling_blocks": 256,
+      "expected_extension_blocks": "257..512",
+      "local_simulation_mapping": "1..2048",
+      "global_simulation_mapping": "2049..4096",
+      "errors": []
+    },
+    "simulation_rows_and_ids": {
+      "executed": true,
+      "passed": true,
+      "rows": 2048,
+      "unique_local_simulation_ids": 2048,
+      "duplicate_local_ids": 0,
+      "missing_local_ids": 0,
+      "exact_local_sequence_1_to_2048": true,
+      "global_mapping_rule": "global_simulation = local_simulation + 2048"
+    },
+    "numeric_output_checks": {
+      "executed": true,
+      "passed": true,
+      "results_by_stock": {
+        "Unresolved Candidate Pool": {
+          "missing_count": 0,
+          "infinite_count": 0,
+          "negative_count": 0,
+          "minimum": 2.42575,
+          "maximum": 817.217,
+          "initial_minimum": 2.5,
+          "initial_maximum": 2.5,
+          "max_abs_initial_difference_from_reference": 0.0
+        },
+        "Human Cognitive Evaluation Capability": {
+          "missing_count": 0,
+          "infinite_count": 0,
+          "negative_count": 0,
+          "minimum": 24.2694,
+          "maximum": 96.8856,
+          "initial_minimum": 87.26,
+          "initial_maximum": 87.26,
+          "max_abs_initial_difference_from_reference": 0.0,
+          "above_100_count": 0
+        },
+        "Validated Organizational Knowledge Base": {
+          "missing_count": 0,
+          "infinite_count": 0,
+          "negative_count": 0,
+          "minimum": 2.56294,
+          "maximum": 8.97686,
+          "initial_minimum": 3.535,
+          "initial_maximum": 3.535,
+          "max_abs_initial_difference_from_reference": 0.0
+        },
+        "Active Innovation Portfolio": {
+          "missing_count": 0,
+          "infinite_count": 0,
+          "negative_count": 0,
+          "minimum": 32.2114,
+          "maximum": 66.8774,
+          "initial_minimum": 59.75,
+          "initial_maximum": 59.75,
+          "max_abs_initial_difference_from_reference": 0.0
+        }
+      }
+    },
+    "parameter_values_vs_extension_sample": {
+      "executed": true,
+      "passed": true,
+      "results": {
+        "Substitution Erosion Rate": {
+          "maximum_absolute_difference": 5.279909968125551e-07,
+          "tolerance": 1e-06,
+          "count_above_tolerance": 0
+        },
+        "Capability Recovery Time": {
+          "maximum_absolute_difference": 5.223061741999047e-07,
+          "tolerance": 1e-06,
+          "count_above_tolerance": 0
+        },
+        "Knowledge Lifetime": {
+          "maximum_absolute_difference": 5.202869175491287e-07,
+          "tolerance": 1e-06,
+          "count_above_tolerance": 0
+        },
+        "Shortcut Evaluation Effort": {
+          "maximum_absolute_difference": 5.085492134071501e-07,
+          "tolerance": 1e-06,
+          "count_above_tolerance": 0
+        },
+        "Innovation Maintenance Load": {
+          "maximum_absolute_difference": 5.225266219710534e-07,
+          "tolerance": 1e-06,
+          "count_above_tolerance": 0
+        },
+        "Knowledge Capacity Gain": {
+          "maximum_absolute_difference": 5.152242182893119e-07,
+          "tolerance": 1e-06,
+          "count_above_tolerance": 0
+        }
+      }
+    },
+    "metrics_outputs": {
+      "executed": true,
+      "extension_metrics_rows": 2048,
+      "extension_metrics_file": "HISTORICAL_WORKSPACE\\Sobel02_Global_Sensitivity_512_Extension_Package\\Analysis_Results_Extension\\Outcome_Metrics_Extension.csv",
+      "previous_metrics_rows": 2048,
+      "previous_metrics_file": "HISTORICAL_WORKSPACE\\Sobel01_Global_Sensitivity_Analyzer_Windows\\Analysis_Results\\Outcome_Metrics.csv",
+      "previous_metrics_overwritten": false,
+      "combined_4096_created": true,
+      "combined_file": "HISTORICAL_WORKSPACE\\Sobel02_Global_Sensitivity_512_Extension_Package\\Analysis_Results_Extension\\Outcome_Metrics_4096.csv"
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "required_files": {
+    "all_present": true,
+    "missing": []
+  },
+  "file_fingerprints_sha256": {
+    "Global_Sensitivity_Base_Extension_Export.tab": "f545656b84ea426249c9be7a3f5192a01026dddff2bcfafd6cd1dd5e73c89e29",
+    "Global_Sensitivity_Samples_Extension.tab": "a7ba2f93b9dd7346b615cbd9fab803671bac932b78f1a5bb0cbb6ecbdac5056f",
+    "Simulation_Row_Map_Extension.tab": "4a986025df41ffbbe41b2c984cfdec4752a4f1028b9643277736297e39be1b2d",
+    "Sensitivity_Design_Extension.json": "75b6084c66ef469246eec2578938c5e357cfbfbea91b459ce1bc15c4702ecafc",
+    "Reference_Model.mdl": "9b6a9f6d6737fbdf57ded61cbc7b4e2f42c83236bad0f8f429a5f56568e2541f",
+    "Previous Outcome_Metrics.csv": "2dae626ce6172bcd29f6b4fcad526ae7b7e187dcd492c750c4c998377f478eb6"
+  },
+  "input_export": {
+    "filename": "Global_Sensitivity_Base_Extension_Export.tab",
+    "size_bytes": 124460109,
+    "sha256": "f545656b84ea426249c9be7a3f5192a01026dddff2bcfafd6cd1dd5e73c89e29"
+  },
+  "reference_model_initial_values": {
+    "Unresolved Candidate Pool": 2.5,
+    "Human Cognitive Evaluation Capability": 87.26,
+    "Validated Organizational Knowledge Base": 3.535,
+    "Active Innovation Portfolio": 59.75
+  },
+  "time_and_metric_method": {
+    "start_month": 0.0,
+    "end_month": 60.0,
+    "saved_points": 1921,
+    "save_interval_month": 0.03125,
+    "T1": "month 0",
+    "T1921": "month 60",
+    "Unresolved Candidate Pool time average": "numpy.trapezoid(values, x=np.linspace(0,60,1921), axis=1) / 60.0",
+    "Active Innovation Portfolio time average": "numpy.trapezoid(values, x=np.linspace(0,60,1921), axis=1) / 60.0"
+  },
+  "library_versions": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "SALib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "not_executed_in_this_script": [
+    "No Vensim re-simulation was performed.",
+    "No model equation, initial value, parameter range, distribution, or policy setting was changed.",
+    "Sobol indices for 512 blocks were NOT calculated in this script.",
+    "Convergence was NOT declared or inferred here."
+  ],
+  "overall_status": "PASSED"
+}

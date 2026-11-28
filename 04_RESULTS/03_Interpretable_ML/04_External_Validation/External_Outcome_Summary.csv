@@ -1,0 +1,13 @@
+Policy,Target,External N,Median Improvement,P05 Improvement,P95 Improvement,Improved Share Percent,Negligible Share Percent,Declined Share Percent
+Policy_Adaptive_Admission_Control,Target | UCP Time Average Improvement,512,29.312899966145753,7.619791666968468e-07,165.42796966953122,94.140625,5.6640625,0.1953125
+Policy_Adaptive_Admission_Control,Target | HCEC Month 60 Improvement,512,15.7742,0,47.254559999999998,91.2109375,8.7890625,0
+Policy_Adaptive_Admission_Control,Target | VOKB Month 60 Improvement,512,0.20156499999999999,-0.051659000000000385,0.99287400000000003,81.640625,8.7890625,9.5703125
+Policy_Adaptive_Admission_Control,Target | AIP Month 60 Improvement,512,6.1935499999999983,0,12.15263,91.2109375,8.7890625,0
+Policy_Protected_Evaluation,Target | UCP Time Average Improvement,512,-40.121961666666706,-119.24941282291655,0,0,8.7890625,91.2109375
+Policy_Protected_Evaluation,Target | HCEC Month 60 Improvement,512,8.0955999999999975,0,35.078270000000003,90.0390625,8.7890625,1.171875
+Policy_Protected_Evaluation,Target | VOKB Month 60 Improvement,512,0.073819999999999997,-0.041592000000000295,0.64665499999999998,81.0546875,8.7890625,10.15625
+Policy_Protected_Evaluation,Target | AIP Month 60 Improvement,512,2.6831499999999977,0,7.0881500000000024,91.2109375,8.7890625,0
+Policy_Additional_Training_Time,Target | UCP Time Average Improvement,512,-32.873700367187681,-66.076942069791627,-13.556014784895826,0,0,100
+Policy_Additional_Training_Time,Target | HCEC Month 60 Improvement,512,-6.5251000000000019,-19.561290000000007,3.0747649999999989,13.8671875,0,86.1328125
+Policy_Additional_Training_Time,Target | VOKB Month 60 Improvement,512,-0.50360000000000005,-1.0735245000000004,-0.23866900000000013,0,0,100
+Policy_Additional_Training_Time,Target | AIP Month 60 Improvement,512,-2.5546000000000006,-6.7924549999999995,-0.40453000000000339,0,0,100

@@ -1,0 +1,13 @@
+﻿Policy,Outcome,Linear Regression Mean Absolute Error,Regression Tree Mean Absolute Error,Linear Regression Root Mean Squared Error,Regression Tree Root Mean Squared Error,Linear Regression R² (Coefficient of Determination),Regression Tree R² (Coefficient of Determination),Model Family with Lower Mean Absolute Error
+Adaptive Admission Control,Unresolved Candidate Pool Time-Average Improvement,19.08079283,15.41560483,24.49292231,24.1241282,0.78725925,0.793617565,Regression Tree
+Adaptive Admission Control,Human Cognitive Evaluation Capability at Month 60 Improvement,3.797724833,5.97963582,4.864936039,8.115998412,0.90547983,0.736940414,Linear Regression
+Adaptive Admission Control,Validated Organizational Knowledge Base at Month 60 Improvement,0.115914872,0.14317593,0.154531055,0.185414954,0.779010889,0.681852251,Linear Regression
+Adaptive Admission Control,Active Innovation Portfolio at Month 60 Improvement,1.055673335,1.279149381,1.368006834,1.655723938,0.864227663,0.801111069,Linear Regression
+Protected Evaluation,Unresolved Candidate Pool Time-Average Improvement,11.17938992,8.863800136,14.61499196,12.39177805,0.855977516,0.896461853,Regression Tree
+Protected Evaluation,Human Cognitive Evaluation Capability at Month 60 Improvement,3.556371936,4.67344699,4.316250376,6.628713815,0.874085449,0.703024103,Linear Regression
+Protected Evaluation,Validated Organizational Knowledge Base at Month 60 Improvement,0.0889547,0.083724283,0.113746177,0.112833921,0.721765122,0.726210167,Regression Tree
+Protected Evaluation,Active Innovation Portfolio at Month 60 Improvement,0.576814037,0.850841923,0.738922198,1.141450237,0.901990738,0.766125078,Linear Regression
+Additional Training Time,Unresolved Candidate Pool Time-Average Improvement,5.22569488,6.977402136,6.65906348,8.96243438,0.852297323,0.732444406,Linear Regression
+Additional Training Time,Human Cognitive Evaluation Capability at Month 60 Improvement,3.461862662,2.66821172,4.307543121,3.516579756,0.566532803,0.711106405,Regression Tree
+Additional Training Time,Validated Organizational Knowledge Base at Month 60 Improvement,0.077243099,0.098557532,0.110185524,0.131418215,0.808704507,0.72787604,Linear Regression
+Additional Training Time,Active Innovation Portfolio at Month 60 Improvement,0.695613536,0.769784022,0.967591003,1.056677835,0.790764749,0.750462163,Linear Regression

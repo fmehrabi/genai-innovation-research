@@ -1,0 +1,30 @@
+﻿PHASE 3 FINAL PACKAGE AUDIT
+Generated: 2026-09-22 15:29:24
+
+Frozen ML model files: 24
+Canonical Vensim model files: 4
+Stage QC JSON files: 7
+Total files in 09_FINAL: 101
+Total bytes in 09_FINAL: 9861403
+
+Expected core checks:
+- Frozen ML models = 24
+- Canonical Vensim models = 4
+- Stage QC JSON files = 7
+
+Additional reproducibility assets added by patch:
+- Learning target screening
+- Frozen split protocol
+- Candidate CV performance
+- Fold-level CV performance
+- Pre-test selected tree settings
+- Final Vensim control file
+- Final Vensim sample file
+- Final Vensim save list
+- Python environment summary and pip freeze
+- Scientific lineage note
+- Code-layout execution warning
+- Final SHA256 manifest
+
+IMPORTANT:
+No file in source stage folders 02-08 was deleted, moved, or renamed by this patch.

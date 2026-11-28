@@ -1,0 +1,73 @@
+﻿Policy,Outcome,Parameter,Standardized Coefficient,Absolute Effect Rank Within Prediction Problem
+Adaptive Admission Control,Active Innovation Portfolio at Month 60 Improvement,Knowledge Capacity Gain,-3.041229429448752,1
+Adaptive Admission Control,Active Innovation Portfolio at Month 60 Improvement,Innovation Maintenance Load,-1.265035165020798,2
+Adaptive Admission Control,Active Innovation Portfolio at Month 60 Improvement,Shortcut Evaluation Effort,0.8120518432239175,3
+Adaptive Admission Control,Active Innovation Portfolio at Month 60 Improvement,Substitution Erosion Rate,0.5597762308226134,4
+Adaptive Admission Control,Active Innovation Portfolio at Month 60 Improvement,Capability Recovery Time,0.432250617321371,5
+Adaptive Admission Control,Active Innovation Portfolio at Month 60 Improvement,Knowledge Lifetime,-0.0392675169279002,6
+Adaptive Admission Control,Human Cognitive Evaluation Capability at Month 60 Improvement,Knowledge Capacity Gain,-12.963809969745382,1
+Adaptive Admission Control,Human Cognitive Evaluation Capability at Month 60 Improvement,Substitution Erosion Rate,5.735319831723501,2
+Adaptive Admission Control,Human Cognitive Evaluation Capability at Month 60 Improvement,Shortcut Evaluation Effort,4.595866399765894,3
+Adaptive Admission Control,Human Cognitive Evaluation Capability at Month 60 Improvement,Capability Recovery Time,3.286854303911713,4
+Adaptive Admission Control,Human Cognitive Evaluation Capability at Month 60 Improvement,Knowledge Lifetime,-0.768129584998481,5
+Adaptive Admission Control,Human Cognitive Evaluation Capability at Month 60 Improvement,Innovation Maintenance Load,0.0827961099973549,6
+Adaptive Admission Control,Unresolved Candidate Pool Time-Average Improvement,Knowledge Capacity Gain,-42.35879992925476,1
+Adaptive Admission Control,Unresolved Candidate Pool Time-Average Improvement,Shortcut Evaluation Effort,19.148216445710503,2
+Adaptive Admission Control,Unresolved Candidate Pool Time-Average Improvement,Substitution Erosion Rate,9.939920458280213,3
+Adaptive Admission Control,Unresolved Candidate Pool Time-Average Improvement,Capability Recovery Time,6.736916229747509,4
+Adaptive Admission Control,Unresolved Candidate Pool Time-Average Improvement,Knowledge Lifetime,-2.586583210192817,5
+Adaptive Admission Control,Unresolved Candidate Pool Time-Average Improvement,Innovation Maintenance Load,0.1189204881335644,6
+Adaptive Admission Control,Validated Organizational Knowledge Base at Month 60 Improvement,Shortcut Evaluation Effort,0.2070732063411741,1
+Adaptive Admission Control,Validated Organizational Knowledge Base at Month 60 Improvement,Knowledge Capacity Gain,-0.1522131300313761,2
+Adaptive Admission Control,Validated Organizational Knowledge Base at Month 60 Improvement,Substitution Erosion Rate,0.1332442580166053,3
+Adaptive Admission Control,Validated Organizational Knowledge Base at Month 60 Improvement,Capability Recovery Time,0.0532142649848906,4
+Adaptive Admission Control,Validated Organizational Knowledge Base at Month 60 Improvement,Innovation Maintenance Load,-0.0226371751056631,5
+Adaptive Admission Control,Validated Organizational Knowledge Base at Month 60 Improvement,Knowledge Lifetime,0.0180850208567422,6
+Additional Training Time,Active Innovation Portfolio at Month 60 Improvement,Knowledge Capacity Gain,-1.804351049791868,1
+Additional Training Time,Active Innovation Portfolio at Month 60 Improvement,Innovation Maintenance Load,0.6943352752226,2
+Additional Training Time,Active Innovation Portfolio at Month 60 Improvement,Knowledge Lifetime,-0.1499539359430618,3
+Additional Training Time,Active Innovation Portfolio at Month 60 Improvement,Shortcut Evaluation Effort,-0.1061563254124377,4
+Additional Training Time,Active Innovation Portfolio at Month 60 Improvement,Capability Recovery Time,0.0763098343086901,5
+Additional Training Time,Active Innovation Portfolio at Month 60 Improvement,Substitution Erosion Rate,-0.0384576328660909,6
+Additional Training Time,Human Cognitive Evaluation Capability at Month 60 Improvement,Knowledge Capacity Gain,-4.864500805628293,1
+Additional Training Time,Human Cognitive Evaluation Capability at Month 60 Improvement,Substitution Erosion Rate,-1.0893613423849988,2
+Additional Training Time,Human Cognitive Evaluation Capability at Month 60 Improvement,Capability Recovery Time,-0.7255916244778651,3
+Additional Training Time,Human Cognitive Evaluation Capability at Month 60 Improvement,Shortcut Evaluation Effort,-0.4202446654124638,4
+Additional Training Time,Human Cognitive Evaluation Capability at Month 60 Improvement,Knowledge Lifetime,-0.3197709818712531,5
+Additional Training Time,Human Cognitive Evaluation Capability at Month 60 Improvement,Innovation Maintenance Load,0.0271913359964588,6
+Additional Training Time,Unresolved Candidate Pool Time-Average Improvement,Shortcut Evaluation Effort,-12.592319204034158,1
+Additional Training Time,Unresolved Candidate Pool Time-Average Improvement,Knowledge Capacity Gain,8.262953214721042,2
+Additional Training Time,Unresolved Candidate Pool Time-Average Improvement,Substitution Erosion Rate,-4.891133892192701,3
+Additional Training Time,Unresolved Candidate Pool Time-Average Improvement,Capability Recovery Time,-2.4012710897491534,4
+Additional Training Time,Unresolved Candidate Pool Time-Average Improvement,Knowledge Lifetime,0.5921132814991397,5
+Additional Training Time,Unresolved Candidate Pool Time-Average Improvement,Innovation Maintenance Load,-0.1380344240322153,6
+Additional Training Time,Validated Organizational Knowledge Base at Month 60 Improvement,Knowledge Capacity Gain,-0.209267596455283,1
+Additional Training Time,Validated Organizational Knowledge Base at Month 60 Improvement,Knowledge Lifetime,-0.0746444160886108,2
+Additional Training Time,Validated Organizational Knowledge Base at Month 60 Improvement,Shortcut Evaluation Effort,-0.0738687210505966,3
+Additional Training Time,Validated Organizational Knowledge Base at Month 60 Improvement,Substitution Erosion Rate,-0.032435912617503,4
+Additional Training Time,Validated Organizational Knowledge Base at Month 60 Improvement,Innovation Maintenance Load,0.0152977388967439,5
+Additional Training Time,Validated Organizational Knowledge Base at Month 60 Improvement,Capability Recovery Time,-0.0061550820971918,6
+Protected Evaluation,Active Innovation Portfolio at Month 60 Improvement,Knowledge Capacity Gain,-1.99448832939227,1
+Protected Evaluation,Active Innovation Portfolio at Month 60 Improvement,Shortcut Evaluation Effort,0.6856798969765988,2
+Protected Evaluation,Active Innovation Portfolio at Month 60 Improvement,Innovation Maintenance Load,-0.6074248428368342,3
+Protected Evaluation,Active Innovation Portfolio at Month 60 Improvement,Substitution Erosion Rate,0.3963920193882326,4
+Protected Evaluation,Active Innovation Portfolio at Month 60 Improvement,Capability Recovery Time,0.2814421141953597,5
+Protected Evaluation,Active Innovation Portfolio at Month 60 Improvement,Knowledge Lifetime,-0.0534440943618829,6
+Protected Evaluation,Human Cognitive Evaluation Capability at Month 60 Improvement,Knowledge Capacity Gain,-9.819598861901884,1
+Protected Evaluation,Human Cognitive Evaluation Capability at Month 60 Improvement,Shortcut Evaluation Effort,4.052924270823159,2
+Protected Evaluation,Human Cognitive Evaluation Capability at Month 60 Improvement,Substitution Erosion Rate,4.018627279654379,3
+Protected Evaluation,Human Cognitive Evaluation Capability at Month 60 Improvement,Capability Recovery Time,2.0403498629858308,4
+Protected Evaluation,Human Cognitive Evaluation Capability at Month 60 Improvement,Knowledge Lifetime,-0.606000916777997,5
+Protected Evaluation,Human Cognitive Evaluation Capability at Month 60 Improvement,Innovation Maintenance Load,0.0558106216004399,6
+Protected Evaluation,Unresolved Candidate Pool Time-Average Improvement,Knowledge Capacity Gain,34.33923875162911,1
+Protected Evaluation,Unresolved Candidate Pool Time-Average Improvement,Shortcut Evaluation Effort,8.45050403623165,2
+Protected Evaluation,Unresolved Candidate Pool Time-Average Improvement,Substitution Erosion Rate,3.386238205461717,3
+Protected Evaluation,Unresolved Candidate Pool Time-Average Improvement,Capability Recovery Time,-2.6751897300184506,4
+Protected Evaluation,Unresolved Candidate Pool Time-Average Improvement,Knowledge Lifetime,1.3556052918969883,5
+Protected Evaluation,Unresolved Candidate Pool Time-Average Improvement,Innovation Maintenance Load,-0.4027922908457881,6
+Protected Evaluation,Validated Organizational Knowledge Base at Month 60 Improvement,Shortcut Evaluation Effort,0.1373948467109443,1
+Protected Evaluation,Validated Organizational Knowledge Base at Month 60 Improvement,Knowledge Capacity Gain,-0.1013432607687057,2
+Protected Evaluation,Validated Organizational Knowledge Base at Month 60 Improvement,Substitution Erosion Rate,0.0761732230836178,3
+Protected Evaluation,Validated Organizational Knowledge Base at Month 60 Improvement,Capability Recovery Time,0.0233309856978021,4
+Protected Evaluation,Validated Organizational Knowledge Base at Month 60 Improvement,Innovation Maintenance Load,-0.0119268456182892,5
+Protected Evaluation,Validated Organizational Knowledge Base at Month 60 Improvement,Knowledge Lifetime,0.0083691566170529,6

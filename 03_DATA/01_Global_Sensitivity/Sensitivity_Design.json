@@ -1,0 +1,65 @@
+{
+  "purpose": "First stage of quantitative global sensitivity analysis for the frozen base configuration",
+  "sampling": "Scrambled Sobol sequence in 12 dimensions, expanded to first vector, six single-coordinate hybrid vectors, second vector in each block",
+  "seed": 20260920,
+  "independence": "Assumed for this exploratory pilot, not empirically established",
+  "parameters": [
+    {
+      "name": "Substitution Erosion Rate",
+      "base": 0.8,
+      "minimum": 0.4,
+      "maximum": 1
+    },
+    {
+      "name": "Capability Recovery Time",
+      "base": 0.5,
+      "minimum": 0.25,
+      "maximum": 0.75
+    },
+    {
+      "name": "Knowledge Lifetime",
+      "base": 0.5,
+      "minimum": 0.25,
+      "maximum": 0.75
+    },
+    {
+      "name": "Shortcut Evaluation Effort",
+      "base": 0.3,
+      "minimum": 0.2,
+      "maximum": 0.5
+    },
+    {
+      "name": "Innovation Maintenance Load",
+      "base": 0.5,
+      "minimum": 0.25,
+      "maximum": 0.75
+    },
+    {
+      "name": "Knowledge Capacity Gain",
+      "base": 0.5,
+      "minimum": 0.25,
+      "maximum": 0.75
+    }
+  ],
+  "distribution": "Uniform on each normalized parameter within the listed range; not uniform on mapped duration",
+  "fixed_policy_controls": {
+    "Admission Control": 0,
+    "Evaluation Protection": 0.1,
+    "Training Time Share": 0.05
+  },
+  "main_sample_excludes_zero_erosion": "Zero additional substitution erosion was assessed in a separate mechanism deletion experiment.",
+  "base_sample_power": 8,
+  "base_sample_size": 256,
+  "total_model_evaluations": 2048,
+  "indices": "First order and total order; no separate pairwise second order estimates",
+  "convergence_plan": "Compare estimates from first 128 full blocks (1024 rows) with 256 blocks (2048 rows). Bootstrap whole blocks jointly. If ranks or estimates remain unstable or uncertainty intervals are wide, extend to 512 blocks and/or independent scrambling. Passing is not assumed in advance.",
+  "first_row": "A sensitivity sample, NOT a baseline control. Do not prepend or remove a row.",
+  "policy_comparison": "Future stage; retain identical sample vectors across all policies. No policy changes now.",
+  "primary_outcomes": {
+    "Unresolved Candidate Pool": "Time average over 0 to 60 months",
+    "Human Cognitive Evaluation Capability": "Value at month 60",
+    "Validated Organizational Knowledge Base": "Value at month 60",
+    "Active Innovation Portfolio": "Value at month 60"
+  },
+  "excluded_uncertainties": "Initial conditions and remaining constants held fixed. This analysis cannot establish robustness to their uncertainty or to alternative structures."
+}

@@ -1,0 +1,1203 @@
+{
+  "analysis": "Paired policy robustness analysis under Sobol parameter uncertainty",
+  "code_version": "2.0.1-FINAL",
+  "overall_status": "PASSED",
+  "fatal_error": null,
+  "tolerances": {
+    "parameter_matching_atol": 1e-06,
+    "parameter_matching_rtol": 1e-09,
+    "initial_state_equality_atol": 1e-06,
+    "initial_state_equality_rtol": 1e-09,
+    "stock_bounds_atol": 1e-08,
+    "negligible_effect_atol": 1e-06,
+    "negligible_effect_rtol": 1e-09,
+    "relative_denominator_near_zero_atol": 1e-09,
+    "interpretation": "These are numerical/file-precision tolerances and are not thresholds for managerial importance."
+  },
+  "study_grid": {
+    "start_month": 0.0,
+    "end_month": 60.0,
+    "save_interval_month": 0.03125,
+    "time_points": 1921
+  },
+  "inputs": {
+    "BaseRun_Part_One.tab": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\BaseRun_Part_One.tab",
+      "size_bytes": 124472957,
+      "sha256": "fa4c5e116632b6b15c891c9da9f2c08a71ff0fa596301945c76acbee6a471d7e"
+    },
+    "BaseRun_Part_Two.tab": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\BaseRun_Part_Two.tab",
+      "size_bytes": 124460109,
+      "sha256": "f545656b84ea426249c9be7a3f5192a01026dddff2bcfafd6cd1dd5e73c89e29"
+    },
+    "Global_Sensitivity_Samples.tab": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Global_Sensitivity_Samples.tab",
+      "size_bytes": 246412,
+      "sha256": "3da612a11cb1ea76fdc7327fc6696bb4a75245779f3365154272816adc599545"
+    },
+    "Global_Sensitivity_Samples_Extension.tab": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Global_Sensitivity_Samples_Extension.tab",
+      "size_bytes": 246594,
+      "sha256": "a7ba2f93b9dd7346b615cbd9fab803671bac932b78f1a5bb0cbb6ecbdac5056f"
+    },
+    "Phase2_Rebuild_Run_QC.json": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Phase2_Rebuild_Run_QC.json",
+      "size_bytes": 31175,
+      "sha256": "8db812a90d6a69a435a9de21bee65954353bca50f09351b37e787a9c986541ec"
+    },
+    "Policy_Adaptive_Admission_Control Part 1": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Adaptive_Admission_Control_Part_One.tab",
+      "size_bytes": 124462145,
+      "sha256": "6984444cfae6bd8f81178151be6884468032bb28c409e352e098d5746faf44a2"
+    },
+    "Policy_Adaptive_Admission_Control Part 2": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Adaptive_Admission_Control_Part_Two.tab",
+      "size_bytes": 124442597,
+      "sha256": "c4b95d62457b35a6fb2bd6a6783200371b66f59f31dd86b57e04dc3f0b216f81"
+    },
+    "Policy_Protected_Evaluation Part 1": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Protected_Evaluation_Part_One.tab",
+      "size_bytes": 124471294,
+      "sha256": "552209b3a223f3cf7c589691b5974bc75ba98950616f8438e821ce6b3462aec7"
+    },
+    "Policy_Protected_Evaluation Part 2": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Protected_Evaluation_Part_Two.tab",
+      "size_bytes": 124458950,
+      "sha256": "d37b6d44b30cf86e49f361641c20fb0a078675b68430fb0223167c8320b394b7"
+    },
+    "Policy_Additional_Training_Time Part 1": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Additional_Training_Time_Part_One.tab",
+      "size_bytes": 124533937,
+      "sha256": "a0f43510b19b2974ffdb6bd3bc60ce67e21e6f8382c0a09f5714784d40d0fd3e"
+    },
+    "Policy_Additional_Training_Time Part 2": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Additional_Training_Time_Part_Two.tab",
+      "size_bytes": 124533685,
+      "sha256": "27e134383d33da89a2779758b7315d977dc9aecba4643bcbb5901c3852e58e6d"
+    },
+    "Executed Policy_Analysis.py": {
+      "path": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Analysis_Rebuild_FINAL.py",
+      "size_bytes": 88332,
+      "sha256": "eac06200ea8d6814c170e84b32ef692f3608dab3eac5c28b25e7cd040a3129b9"
+    }
+  },
+  "design_checks": {
+    "rebuild_pre_qc": {
+      "passed": true,
+      "source": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Phase2_Rebuild_Run_QC.json",
+      "overall_status": "PASSED",
+      "code_version": "2R-QC.1.0"
+    },
+    "sample_parameter_order": {
+      "passed": true,
+      "part_one": [
+        "Substitution Erosion Rate",
+        "Capability Recovery Time",
+        "Knowledge Lifetime",
+        "Shortcut Evaluation Effort",
+        "Innovation Maintenance Load",
+        "Knowledge Capacity Gain"
+      ],
+      "part_two": [
+        "Substitution Erosion Rate",
+        "Capability Recovery Time",
+        "Knowledge Lifetime",
+        "Shortcut Evaluation Effort",
+        "Innovation Maintenance Load",
+        "Knowledge Capacity Gain"
+      ],
+      "expected": [
+        "Substitution Erosion Rate",
+        "Capability Recovery Time",
+        "Knowledge Lifetime",
+        "Shortcut Evaluation Effort",
+        "Innovation Maintenance Load",
+        "Knowledge Capacity Gain"
+      ]
+    },
+    "hybrid_block_structure": {
+      "passed": true,
+      "blocks_checked": 512,
+      "rows_per_block": 8,
+      "maximum_absolute_hybrid_structure_difference": 0.0
+    },
+    "internal_row_mapping": {
+      "passed": true,
+      "source": "Derived deterministically from the verified 4096-row sample order",
+      "rows": 4096,
+      "blocks": 512,
+      "part_one_rows": 2048,
+      "part_two_rows": 2048,
+      "global_simulation_sequence_exact_1_to_4096": true
+    }
+  },
+  "base_part_classification": {
+    "mode": "Fixed filenames from rebuilt Phase-2 project folder",
+    "assigned_part_one": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\BaseRun_Part_One.tab",
+    "assigned_part_two": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\BaseRun_Part_Two.tab",
+    "part_one_matches_Global_Sensitivity_Samples.tab": true,
+    "part_two_matches_Global_Sensitivity_Samples_Extension.tab": true,
+    "part_one_diagnostics": {
+      "simulation_sequence_exact_1_to_2048": true,
+      "parameter_max_abs_differences": {
+        "Substitution Erosion Rate": 5.231472254285663e-07,
+        "Capability Recovery Time": 5.134114922089594e-07,
+        "Knowledge Lifetime": 5.1537486911446e-07,
+        "Shortcut Evaluation Effort": 5.051095486319213e-07,
+        "Innovation Maintenance Load": 5.189735293731346e-07,
+        "Knowledge Capacity Gain": 5.171157717587249e-07
+      },
+      "parameter_count_above_tolerance": {
+        "Substitution Erosion Rate": 0,
+        "Capability Recovery Time": 0,
+        "Knowledge Lifetime": 0,
+        "Shortcut Evaluation Effort": 0,
+        "Innovation Maintenance Load": 0,
+        "Knowledge Capacity Gain": 0
+      }
+    },
+    "part_two_diagnostics": {
+      "simulation_sequence_exact_1_to_2048": true,
+      "parameter_max_abs_differences": {
+        "Substitution Erosion Rate": 5.279909968125551e-07,
+        "Capability Recovery Time": 5.223061741999047e-07,
+        "Knowledge Lifetime": 5.202869175491287e-07,
+        "Shortcut Evaluation Effort": 5.085492134071501e-07,
+        "Innovation Maintenance Load": 5.225266219710534e-07,
+        "Knowledge Capacity Gain": 5.152242182893119e-07
+      },
+      "parameter_count_above_tolerance": {
+        "Substitution Erosion Rate": 0,
+        "Capability Recovery Time": 0,
+        "Knowledge Lifetime": 0,
+        "Shortcut Evaluation Effort": 0,
+        "Innovation Maintenance Load": 0,
+        "Knowledge Capacity Gain": 0
+      }
+    }
+  },
+  "status_checks": {
+    "Base": {
+      "parts": {
+        "part_1": {
+          "file": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\BaseRun_Part_One.tab",
+          "rows": 2048,
+          "unique_local_simulation_ids": 2048,
+          "columns": 7691,
+          "time_points_per_stock": 1921,
+          "parameter_constancy_assessment": "The six uncertain parameters are exported as one run-level scalar column per simulation, not as T1..T1921 series. Their values were matched to the fixed sample row for every run. Direct within-run time-series constancy is therefore not independently observable from this export format.",
+          "parameter_max_abs_difference_vs_sample": {
+            "Substitution Erosion Rate": 5.231472254285663e-07,
+            "Capability Recovery Time": 5.134114922089594e-07,
+            "Knowledge Lifetime": 5.1537486911446e-07,
+            "Shortcut Evaluation Effort": 5.051095486319213e-07,
+            "Innovation Maintenance Load": 5.189735293731346e-07,
+            "Knowledge Capacity Gain": 5.171157717587249e-07
+          },
+          "parameter_count_above_tolerance": {
+            "Substitution Erosion Rate": 0,
+            "Capability Recovery Time": 0,
+            "Knowledge Lifetime": 0,
+            "Shortcut Evaluation Effort": 0,
+            "Innovation Maintenance Load": 0,
+            "Knowledge Capacity Gain": 0
+          },
+          "output_checks": {
+            "Unresolved Candidate Pool": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.42575,
+              "maximum": 876.468,
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5
+            },
+            "Human Cognitive Evaluation Capability": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 22.4986,
+              "maximum": 96.8613,
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "above_100_beyond_tolerance_count": 0,
+              "slightly_above_100_within_tolerance_count": 0
+            },
+            "Validated Organizational Knowledge Base": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.51185,
+              "maximum": 9.17046,
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535
+            },
+            "Active Innovation Portfolio": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 32.3457,
+              "maximum": 67.589,
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75
+            }
+          },
+          "header_check": {
+            "expected_columns": 7691,
+            "actual_columns": 7691,
+            "time_grid": {
+              "T1_month": 0.0,
+              "T1921_month": 60.0,
+              "save_interval_month": 0.03125,
+              "time_points": 1921
+            }
+          }
+        },
+        "part_2": {
+          "file": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\BaseRun_Part_Two.tab",
+          "rows": 2048,
+          "unique_local_simulation_ids": 2048,
+          "columns": 7691,
+          "time_points_per_stock": 1921,
+          "parameter_constancy_assessment": "The six uncertain parameters are exported as one run-level scalar column per simulation, not as T1..T1921 series. Their values were matched to the fixed sample row for every run. Direct within-run time-series constancy is therefore not independently observable from this export format.",
+          "parameter_max_abs_difference_vs_sample": {
+            "Substitution Erosion Rate": 5.279909968125551e-07,
+            "Capability Recovery Time": 5.223061741999047e-07,
+            "Knowledge Lifetime": 5.202869175491287e-07,
+            "Shortcut Evaluation Effort": 5.085492134071501e-07,
+            "Innovation Maintenance Load": 5.225266219710534e-07,
+            "Knowledge Capacity Gain": 5.152242182893119e-07
+          },
+          "parameter_count_above_tolerance": {
+            "Substitution Erosion Rate": 0,
+            "Capability Recovery Time": 0,
+            "Knowledge Lifetime": 0,
+            "Shortcut Evaluation Effort": 0,
+            "Innovation Maintenance Load": 0,
+            "Knowledge Capacity Gain": 0
+          },
+          "output_checks": {
+            "Unresolved Candidate Pool": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.42575,
+              "maximum": 817.217,
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5
+            },
+            "Human Cognitive Evaluation Capability": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 24.2694,
+              "maximum": 96.8856,
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "above_100_beyond_tolerance_count": 0,
+              "slightly_above_100_within_tolerance_count": 0
+            },
+            "Validated Organizational Knowledge Base": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.56294,
+              "maximum": 8.97686,
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535
+            },
+            "Active Innovation Portfolio": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 32.2114,
+              "maximum": 66.8774,
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75
+            }
+          },
+          "header_check": {
+            "expected_columns": 7691,
+            "actual_columns": 7691,
+            "time_grid": {
+              "T1_month": 0.0,
+              "T1921_month": 60.0,
+              "save_interval_month": 0.03125,
+              "time_points": 1921
+            }
+          }
+        }
+      }
+    },
+    "Policy_Adaptive_Admission_Control": {
+      "parts": {
+        "part_1": {
+          "file": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Adaptive_Admission_Control_Part_One.tab",
+          "rows": 2048,
+          "unique_local_simulation_ids": 2048,
+          "columns": 7691,
+          "time_points_per_stock": 1921,
+          "parameter_constancy_assessment": "The six uncertain parameters are exported as one run-level scalar column per simulation, not as T1..T1921 series. Their values were matched to the fixed sample row for every run. Direct within-run time-series constancy is therefore not independently observable from this export format.",
+          "parameter_max_abs_difference_vs_sample": {
+            "Substitution Erosion Rate": 5.231472254285663e-07,
+            "Capability Recovery Time": 5.134114922089594e-07,
+            "Knowledge Lifetime": 5.1537486911446e-07,
+            "Shortcut Evaluation Effort": 5.051095486319213e-07,
+            "Innovation Maintenance Load": 5.189735293731346e-07,
+            "Knowledge Capacity Gain": 5.171157717587249e-07
+          },
+          "parameter_count_above_tolerance": {
+            "Substitution Erosion Rate": 0,
+            "Capability Recovery Time": 0,
+            "Knowledge Lifetime": 0,
+            "Shortcut Evaluation Effort": 0,
+            "Innovation Maintenance Load": 0,
+            "Knowledge Capacity Gain": 0
+          },
+          "output_checks": {
+            "Unresolved Candidate Pool": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.42575,
+              "maximum": 35.9923,
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5
+            },
+            "Human Cognitive Evaluation Capability": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 73.567,
+              "maximum": 96.8613,
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "above_100_beyond_tolerance_count": 0,
+              "slightly_above_100_within_tolerance_count": 0
+            },
+            "Validated Organizational Knowledge Base": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 3.38895,
+              "maximum": 9.17046,
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535
+            },
+            "Active Innovation Portfolio": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 38.5131,
+              "maximum": 67.589,
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75
+            }
+          },
+          "header_check": {
+            "expected_columns": 7691,
+            "actual_columns": 7691,
+            "time_grid": {
+              "T1_month": 0.0,
+              "T1921_month": 60.0,
+              "save_interval_month": 0.03125,
+              "time_points": 1921
+            }
+          }
+        },
+        "part_2": {
+          "file": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Adaptive_Admission_Control_Part_Two.tab",
+          "rows": 2048,
+          "unique_local_simulation_ids": 2048,
+          "columns": 7691,
+          "time_points_per_stock": 1921,
+          "parameter_constancy_assessment": "The six uncertain parameters are exported as one run-level scalar column per simulation, not as T1..T1921 series. Their values were matched to the fixed sample row for every run. Direct within-run time-series constancy is therefore not independently observable from this export format.",
+          "parameter_max_abs_difference_vs_sample": {
+            "Substitution Erosion Rate": 5.279909968125551e-07,
+            "Capability Recovery Time": 5.223061741999047e-07,
+            "Knowledge Lifetime": 5.202869175491287e-07,
+            "Shortcut Evaluation Effort": 5.085492134071501e-07,
+            "Innovation Maintenance Load": 5.225266219710534e-07,
+            "Knowledge Capacity Gain": 5.152242182893119e-07
+          },
+          "parameter_count_above_tolerance": {
+            "Substitution Erosion Rate": 0,
+            "Capability Recovery Time": 0,
+            "Knowledge Lifetime": 0,
+            "Shortcut Evaluation Effort": 0,
+            "Innovation Maintenance Load": 0,
+            "Knowledge Capacity Gain": 0
+          },
+          "output_checks": {
+            "Unresolved Candidate Pool": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.42575,
+              "maximum": 35.9936,
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5
+            },
+            "Human Cognitive Evaluation Capability": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 75.7287,
+              "maximum": 96.8856,
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "above_100_beyond_tolerance_count": 0,
+              "slightly_above_100_within_tolerance_count": 0
+            },
+            "Validated Organizational Knowledge Base": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 3.42294,
+              "maximum": 8.97686,
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535
+            },
+            "Active Innovation Portfolio": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 38.3497,
+              "maximum": 66.8774,
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75
+            }
+          },
+          "header_check": {
+            "expected_columns": 7691,
+            "actual_columns": 7691,
+            "time_grid": {
+              "T1_month": 0.0,
+              "T1921_month": 60.0,
+              "save_interval_month": 0.03125,
+              "time_points": 1921
+            }
+          }
+        }
+      }
+    },
+    "Policy_Protected_Evaluation": {
+      "parts": {
+        "part_1": {
+          "file": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Protected_Evaluation_Part_One.tab",
+          "rows": 2048,
+          "unique_local_simulation_ids": 2048,
+          "columns": 7691,
+          "time_points_per_stock": 1921,
+          "parameter_constancy_assessment": "The six uncertain parameters are exported as one run-level scalar column per simulation, not as T1..T1921 series. Their values were matched to the fixed sample row for every run. Direct within-run time-series constancy is therefore not independently observable from this export format.",
+          "parameter_max_abs_difference_vs_sample": {
+            "Substitution Erosion Rate": 5.231472254285663e-07,
+            "Capability Recovery Time": 5.134114922089594e-07,
+            "Knowledge Lifetime": 5.1537486911446e-07,
+            "Shortcut Evaluation Effort": 5.051095486319213e-07,
+            "Innovation Maintenance Load": 5.189735293731346e-07,
+            "Knowledge Capacity Gain": 5.171157717587249e-07
+          },
+          "parameter_count_above_tolerance": {
+            "Substitution Erosion Rate": 0,
+            "Capability Recovery Time": 0,
+            "Knowledge Lifetime": 0,
+            "Shortcut Evaluation Effort": 0,
+            "Innovation Maintenance Load": 0,
+            "Knowledge Capacity Gain": 0
+          },
+          "output_checks": {
+            "Unresolved Candidate Pool": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.42575,
+              "maximum": 801.582,
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5
+            },
+            "Human Cognitive Evaluation Capability": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 60.8649,
+              "maximum": 96.8613,
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "above_100_beyond_tolerance_count": 0,
+              "slightly_above_100_within_tolerance_count": 0
+            },
+            "Validated Organizational Knowledge Base": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 3.15172,
+              "maximum": 9.17046,
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535
+            },
+            "Active Innovation Portfolio": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 36.1955,
+              "maximum": 67.589,
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75
+            }
+          },
+          "header_check": {
+            "expected_columns": 7691,
+            "actual_columns": 7691,
+            "time_grid": {
+              "T1_month": 0.0,
+              "T1921_month": 60.0,
+              "save_interval_month": 0.03125,
+              "time_points": 1921
+            }
+          }
+        },
+        "part_2": {
+          "file": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Protected_Evaluation_Part_Two.tab",
+          "rows": 2048,
+          "unique_local_simulation_ids": 2048,
+          "columns": 7691,
+          "time_points_per_stock": 1921,
+          "parameter_constancy_assessment": "The six uncertain parameters are exported as one run-level scalar column per simulation, not as T1..T1921 series. Their values were matched to the fixed sample row for every run. Direct within-run time-series constancy is therefore not independently observable from this export format.",
+          "parameter_max_abs_difference_vs_sample": {
+            "Substitution Erosion Rate": 5.279909968125551e-07,
+            "Capability Recovery Time": 5.223061741999047e-07,
+            "Knowledge Lifetime": 5.202869175491287e-07,
+            "Shortcut Evaluation Effort": 5.085492134071501e-07,
+            "Innovation Maintenance Load": 5.225266219710534e-07,
+            "Knowledge Capacity Gain": 5.152242182893119e-07
+          },
+          "parameter_count_above_tolerance": {
+            "Substitution Erosion Rate": 0,
+            "Capability Recovery Time": 0,
+            "Knowledge Lifetime": 0,
+            "Shortcut Evaluation Effort": 0,
+            "Innovation Maintenance Load": 0,
+            "Knowledge Capacity Gain": 0
+          },
+          "output_checks": {
+            "Unresolved Candidate Pool": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.42575,
+              "maximum": 762.674,
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5
+            },
+            "Human Cognitive Evaluation Capability": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 63.6871,
+              "maximum": 96.8856,
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "above_100_beyond_tolerance_count": 0,
+              "slightly_above_100_within_tolerance_count": 0
+            },
+            "Validated Organizational Knowledge Base": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 3.19056,
+              "maximum": 8.97686,
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535
+            },
+            "Active Innovation Portfolio": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 36.2776,
+              "maximum": 66.8774,
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75
+            }
+          },
+          "header_check": {
+            "expected_columns": 7691,
+            "actual_columns": 7691,
+            "time_grid": {
+              "T1_month": 0.0,
+              "T1921_month": 60.0,
+              "save_interval_month": 0.03125,
+              "time_points": 1921
+            }
+          }
+        }
+      }
+    },
+    "Policy_Additional_Training_Time": {
+      "parts": {
+        "part_1": {
+          "file": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Additional_Training_Time_Part_One.tab",
+          "rows": 2048,
+          "unique_local_simulation_ids": 2048,
+          "columns": 7691,
+          "time_points_per_stock": 1921,
+          "parameter_constancy_assessment": "The six uncertain parameters are exported as one run-level scalar column per simulation, not as T1..T1921 series. Their values were matched to the fixed sample row for every run. Direct within-run time-series constancy is therefore not independently observable from this export format.",
+          "parameter_max_abs_difference_vs_sample": {
+            "Substitution Erosion Rate": 5.231472254285663e-07,
+            "Capability Recovery Time": 5.134114922089594e-07,
+            "Knowledge Lifetime": 5.1537486911446e-07,
+            "Shortcut Evaluation Effort": 5.051095486319213e-07,
+            "Innovation Maintenance Load": 5.189735293731346e-07,
+            "Knowledge Capacity Gain": 5.171157717587249e-07
+          },
+          "parameter_count_above_tolerance": {
+            "Substitution Erosion Rate": 0,
+            "Capability Recovery Time": 0,
+            "Knowledge Lifetime": 0,
+            "Shortcut Evaluation Effort": 0,
+            "Innovation Maintenance Load": 0,
+            "Knowledge Capacity Gain": 0
+          },
+          "output_checks": {
+            "Unresolved Candidate Pool": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.42575,
+              "maximum": 960.075,
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5
+            },
+            "Human Cognitive Evaluation Capability": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 27.8129,
+              "maximum": 95.0459,
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "above_100_beyond_tolerance_count": 0,
+              "slightly_above_100_within_tolerance_count": 0
+            },
+            "Validated Organizational Knowledge Base": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.4316,
+              "maximum": 8.2693,
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535
+            },
+            "Active Innovation Portfolio": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 32.0252,
+              "maximum": 62.0159,
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75
+            }
+          },
+          "header_check": {
+            "expected_columns": 7691,
+            "actual_columns": 7691,
+            "time_grid": {
+              "T1_month": 0.0,
+              "T1921_month": 60.0,
+              "save_interval_month": 0.03125,
+              "time_points": 1921
+            }
+          }
+        },
+        "part_2": {
+          "file": "HISTORICAL_WORKSPACE\\Phase02_Policy_Robustness_Rebuild\\Policy_Additional_Training_Time_Part_Two.tab",
+          "rows": 2048,
+          "unique_local_simulation_ids": 2048,
+          "columns": 7691,
+          "time_points_per_stock": 1921,
+          "parameter_constancy_assessment": "The six uncertain parameters are exported as one run-level scalar column per simulation, not as T1..T1921 series. Their values were matched to the fixed sample row for every run. Direct within-run time-series constancy is therefore not independently observable from this export format.",
+          "parameter_max_abs_difference_vs_sample": {
+            "Substitution Erosion Rate": 5.279909968125551e-07,
+            "Capability Recovery Time": 5.223061741999047e-07,
+            "Knowledge Lifetime": 5.202869175491287e-07,
+            "Shortcut Evaluation Effort": 5.085492134071501e-07,
+            "Innovation Maintenance Load": 5.225266219710534e-07,
+            "Knowledge Capacity Gain": 5.152242182893119e-07
+          },
+          "parameter_count_above_tolerance": {
+            "Substitution Erosion Rate": 0,
+            "Capability Recovery Time": 0,
+            "Knowledge Lifetime": 0,
+            "Shortcut Evaluation Effort": 0,
+            "Innovation Maintenance Load": 0,
+            "Knowledge Capacity Gain": 0
+          },
+          "output_checks": {
+            "Unresolved Candidate Pool": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.42575,
+              "maximum": 904.126,
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5
+            },
+            "Human Cognitive Evaluation Capability": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 28.5373,
+              "maximum": 95.0609,
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "above_100_beyond_tolerance_count": 0,
+              "slightly_above_100_within_tolerance_count": 0
+            },
+            "Validated Organizational Knowledge Base": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 2.4751,
+              "maximum": 8.2948,
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535
+            },
+            "Active Innovation Portfolio": {
+              "nan_count": 0,
+              "infinite_count": 0,
+              "below_zero_beyond_tolerance_count": 0,
+              "slightly_negative_within_tolerance_count": 0,
+              "minimum": 32.0372,
+              "maximum": 62.1492,
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75
+            }
+          },
+          "header_check": {
+            "expected_columns": 7691,
+            "actual_columns": 7691,
+            "time_grid": {
+              "T1_month": 0.0,
+              "T1921_month": 60.0,
+              "save_interval_month": 0.03125,
+              "time_points": 1921
+            }
+          }
+        }
+      }
+    }
+  },
+  "cross_status_checks": {
+    "initial_values": {
+      "reference_from_base_part_one": {
+        "Unresolved Candidate Pool": 2.5,
+        "Human Cognitive Evaluation Capability": 87.26,
+        "Validated Organizational Knowledge Base": 3.535,
+        "Active Innovation Portfolio": 59.75
+      },
+      "by_status": {
+        "Base": {
+          "part_1": {
+            "Unresolved Candidate Pool": {
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5,
+              "base_reference": 2.5,
+              "passed": true
+            },
+            "Human Cognitive Evaluation Capability": {
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "base_reference": 87.26,
+              "passed": true
+            },
+            "Validated Organizational Knowledge Base": {
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535,
+              "base_reference": 3.535,
+              "passed": true
+            },
+            "Active Innovation Portfolio": {
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75,
+              "base_reference": 59.75,
+              "passed": true
+            }
+          },
+          "part_2": {
+            "Unresolved Candidate Pool": {
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5,
+              "base_reference": 2.5,
+              "passed": true
+            },
+            "Human Cognitive Evaluation Capability": {
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "base_reference": 87.26,
+              "passed": true
+            },
+            "Validated Organizational Knowledge Base": {
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535,
+              "base_reference": 3.535,
+              "passed": true
+            },
+            "Active Innovation Portfolio": {
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75,
+              "base_reference": 59.75,
+              "passed": true
+            }
+          }
+        },
+        "Policy_Adaptive_Admission_Control": {
+          "part_1": {
+            "Unresolved Candidate Pool": {
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5,
+              "base_reference": 2.5,
+              "passed": true
+            },
+            "Human Cognitive Evaluation Capability": {
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "base_reference": 87.26,
+              "passed": true
+            },
+            "Validated Organizational Knowledge Base": {
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535,
+              "base_reference": 3.535,
+              "passed": true
+            },
+            "Active Innovation Portfolio": {
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75,
+              "base_reference": 59.75,
+              "passed": true
+            }
+          },
+          "part_2": {
+            "Unresolved Candidate Pool": {
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5,
+              "base_reference": 2.5,
+              "passed": true
+            },
+            "Human Cognitive Evaluation Capability": {
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "base_reference": 87.26,
+              "passed": true
+            },
+            "Validated Organizational Knowledge Base": {
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535,
+              "base_reference": 3.535,
+              "passed": true
+            },
+            "Active Innovation Portfolio": {
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75,
+              "base_reference": 59.75,
+              "passed": true
+            }
+          }
+        },
+        "Policy_Protected_Evaluation": {
+          "part_1": {
+            "Unresolved Candidate Pool": {
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5,
+              "base_reference": 2.5,
+              "passed": true
+            },
+            "Human Cognitive Evaluation Capability": {
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "base_reference": 87.26,
+              "passed": true
+            },
+            "Validated Organizational Knowledge Base": {
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535,
+              "base_reference": 3.535,
+              "passed": true
+            },
+            "Active Innovation Portfolio": {
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75,
+              "base_reference": 59.75,
+              "passed": true
+            }
+          },
+          "part_2": {
+            "Unresolved Candidate Pool": {
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5,
+              "base_reference": 2.5,
+              "passed": true
+            },
+            "Human Cognitive Evaluation Capability": {
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "base_reference": 87.26,
+              "passed": true
+            },
+            "Validated Organizational Knowledge Base": {
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535,
+              "base_reference": 3.535,
+              "passed": true
+            },
+            "Active Innovation Portfolio": {
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75,
+              "base_reference": 59.75,
+              "passed": true
+            }
+          }
+        },
+        "Policy_Additional_Training_Time": {
+          "part_1": {
+            "Unresolved Candidate Pool": {
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5,
+              "base_reference": 2.5,
+              "passed": true
+            },
+            "Human Cognitive Evaluation Capability": {
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "base_reference": 87.26,
+              "passed": true
+            },
+            "Validated Organizational Knowledge Base": {
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535,
+              "base_reference": 3.535,
+              "passed": true
+            },
+            "Active Innovation Portfolio": {
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75,
+              "base_reference": 59.75,
+              "passed": true
+            }
+          },
+          "part_2": {
+            "Unresolved Candidate Pool": {
+              "initial_minimum": 2.5,
+              "initial_maximum": 2.5,
+              "base_reference": 2.5,
+              "passed": true
+            },
+            "Human Cognitive Evaluation Capability": {
+              "initial_minimum": 87.26,
+              "initial_maximum": 87.26,
+              "base_reference": 87.26,
+              "passed": true
+            },
+            "Validated Organizational Knowledge Base": {
+              "initial_minimum": 3.535,
+              "initial_maximum": 3.535,
+              "base_reference": 3.535,
+              "passed": true
+            },
+            "Active Innovation Portfolio": {
+              "initial_minimum": 59.75,
+              "initial_maximum": 59.75,
+              "base_reference": 59.75,
+              "passed": true
+            }
+          }
+        }
+      }
+    },
+    "policy_parameters_vs_base": {
+      "Policy_Adaptive_Admission_Control": {
+        "Substitution Erosion Rate": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Capability Recovery Time": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Knowledge Lifetime": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Shortcut Evaluation Effort": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Innovation Maintenance Load": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Knowledge Capacity Gain": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        }
+      },
+      "Policy_Protected_Evaluation": {
+        "Substitution Erosion Rate": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Capability Recovery Time": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Knowledge Lifetime": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Shortcut Evaluation Effort": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Innovation Maintenance Load": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Knowledge Capacity Gain": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        }
+      },
+      "Policy_Additional_Training_Time": {
+        "Substitution Erosion Rate": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Capability Recovery Time": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Knowledge Lifetime": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Shortcut Evaluation Effort": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Innovation Maintenance Load": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        },
+        "Knowledge Capacity Gain": {
+          "maximum_absolute_difference": 0.0,
+          "count_above_tolerance": 0
+        }
+      }
+    },
+    "time_grid_alignment": {
+      "passed": true,
+      "basis": "Every Base and policy part contains the exact ordered T1..T1921 columns for all four state variables; T1=0 month and T1921=60 months with SAVE_INTERVAL=0.03125 month."
+    }
+  },
+  "versions": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2",
+    "python-docx": "1.2.0"
+  },
+  "outputs": {
+    "Policy_Outcome_Metrics.csv": {
+      "size_bytes": 3971606,
+      "sha256": "3992471ca1b31d7f021b18884146f5de8557449a57414d9016a74ad239133e17"
+    },
+    "Policy_Paired_Comparisons.csv": {
+      "size_bytes": 6127840,
+      "sha256": "398ec38e4f26b4ac91e684ccb5383fcc669e2201cb802efea13ff43af3a3f6ee"
+    },
+    "Policy_Robustness_Summary.csv": {
+      "size_bytes": 8274,
+      "sha256": "aa37e8d0d4657569af6149614c40dd447485ef78a4401aaf694e89bdc67ab8e8"
+    },
+    "Policy_Tradeoffs_Summary.csv": {
+      "size_bytes": 1222,
+      "sha256": "32d67037f13c9ce38076f352edc2bc533bc6cdc9e1507f5eef9a9dd79285269f"
+    },
+    "Policy_Analysis_Report_FA.docx": {
+      "size_bytes": 881980,
+      "sha256": "ca7cf7cc48b014cb4810ddab49a44369dcd4b49366ca109d0989464be5790358"
+    },
+    "Policy_Analysis.py": {
+      "size_bytes": 88332,
+      "sha256": "eac06200ea8d6814c170e84b32ef692f3608dab3eac5c28b25e7cd040a3129b9"
+    },
+    "README_FA.txt": {
+      "size_bytes": 3772,
+      "sha256": "992c677c30c15aad5b0d2bf00e3f6356c2fd018fda7041f7d6f769724957794c"
+    },
+    "Figures/Figure_1_Median_Trajectories_A.png": {
+      "size_bytes": 397808,
+      "sha256": "cd42873e06a1f61e4e2a1db5953beec1dc9b47507245c067d9b1d6a0ff6ce0db"
+    },
+    "Figures/Figure_2_Paired_Improvement_Distributions_A.png": {
+      "size_bytes": 247947,
+      "sha256": "1f3be609a6b17b1fc361df9591116b982cb155681f4bdf97ede8e8a65a9c7ac9"
+    },
+    "Figures/Figure_3_Outcome_Shares_A.png": {
+      "size_bytes": 268364,
+      "sha256": "ed45c1695ef616aea70b8e6edda3372faa31c392d732e0879420a60cea7f2ce7"
+    },
+    "Figures/Supplementary_Bands_Unresolved_Candidate_Pool.png": {
+      "size_bytes": 333316,
+      "sha256": "6a29d2ee5f6093f127675b6cf48a086bd69d4b171d9550ee7d9eeb2fc5c362d5"
+    },
+    "Figures/Supplementary_Bands_Human_Cognitive_Evaluation_Capability.png": {
+      "size_bytes": 387986,
+      "sha256": "22b7a4e07174aec4f5a41bf89924c703332d4deb3b306e686f0245ca730390ac"
+    },
+    "Figures/Supplementary_Bands_Validated_Organizational_Knowledge_Base.png": {
+      "size_bytes": 381053,
+      "sha256": "04ec85d3bd267a495bb7a9543ed5395e7b61cdffa3ffcd0a3fd9f36281beb7ae"
+    },
+    "Figures/Supplementary_Bands_Active_Innovation_Portfolio.png": {
+      "size_bytes": 407343,
+      "sha256": "00f53f779454a9852f22b848c48843323423477cd1cabf3af2a54cc237bdfb0a"
+    }
+  },
+  "provenance_note": {
+    "policy_data_checks_self_hash": "INTENTIONALLY_OMITTED",
+    "reason": "A file cannot contain a stable cryptographic hash of its own final bytes. The final SHA-256 of Policy_Data_Checks.json is therefore recorded in Phase2_Output_Manifest.csv, which is written after the QC JSON is finalized."
+  }
+}

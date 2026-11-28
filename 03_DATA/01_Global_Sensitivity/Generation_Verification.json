@@ -1,0 +1,14 @@
+{
+  "row_count": 2048,
+  "parameter_count": 6,
+  "complete_blocks": 256,
+  "all_values_within_bounds": true,
+  "hybrid_row_structure_verified": true,
+  "first_convergence_subset_rows": 1024,
+  "second_convergence_subset_rows": 2048,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sample_file_sha256": "3da612a11cb1ea76fdc7327fc6696bb4a75245779f3365154272816adc599545",
+  "native_vensim_execution": "Pending"
+}

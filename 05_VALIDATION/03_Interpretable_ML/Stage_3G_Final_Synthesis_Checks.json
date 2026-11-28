@@ -1,0 +1,46 @@
+{
+  "phase": "Phase 3G — Final synthesis and reviewer audit",
+  "code_version": "3G.1.1-CORRECTED",
+  "computational_synthesis_status": "PASSED",
+  "manuscript_submission_readiness": "CONDITIONAL_HOLD",
+  "reason_for_hold": [
+    "The exact Vensim integration/solver method is not independently documented in the audited package.",
+    "Formal System Dynamics structural/behavioral validation evidence must be explicitly documented in the submission package."
+  ],
+  "checks": {
+    "phase2_final_qc_passed": true,
+    "stage3d_qc_passed": true,
+    "stage3f_qc_passed": true,
+    "policy_outcome_rows": 12,
+    "evidence_matrix_rows": 12,
+    "external_problem_rows": 12,
+    "external_rule_rows": 90,
+    "all_90_rule_mean_directions_replicated": true,
+    "internal_external_lower_mae_family_same_12_of_12": true,
+    "rules_below_80_percent_run_level_concordance": 12,
+    "minimum_rule_run_level_concordance_percent": 37.81512605042017,
+    "available_phase1_sobol_rows": 24,
+    "available_phase1_max_blocks_reported": 512,
+    "full_512_block_sobol_convergence_verified_in_current_package": true,
+    "vensim_time_grid_verified": true,
+    "vensim_integration_algorithm_verified_in_current_package": false,
+    "phase1_total_ST_rank_changes_256_to_512": 0,
+    "phase1_total_S1_rank_changes_256_to_512": 2,
+    "phase1_all_mean_confidence_halfwidths_decreased": true
+  },
+  "source_hashes": {
+    "Policy_Paired_Comparisons_current.csv": "398ec38e4f26b4ac91e684ccb5383fcc669e2201cb802efea13ff43af3a3f6ee",
+    "Policy_Robustness_Summary_current.csv": "aa37e8d0d4657569af6149614c40dd447485ef78a4401aaf694e89bdc67ab8e8",
+    "Policy_Tradeoffs_Summary_current.csv": "32d67037f13c9ce38076f352edc2bc533bc6cdc9e1507f5eef9a9dd79285269f",
+    "Model_Performance_Comparison_current.csv": "5ac82e6b04e75ba18a7a8a67bc9fb34052c1fcf6779270e58c282f867f770aa6",
+    "Linear_Effect_Summary_current.csv": "3defca241263e45fc82b7669dde703f39ed4d1a78f6d2dfa98134ddb5fdfb5fd",
+    "Model_Stability_Summary_current.csv": "6ebd27232793f299bc02a9026c244e1761eef8df0fd7f7ec314b8c946964a584",
+    "External_Model_Performance_current.csv": "ef47d9d79628989563280e0711725318a025607bd9d01cf4bee994ddfd0e8731",
+    "External_Problem_Comparison_current.csv": "0f6e3ab1c74691816181c4ec578aca910cfd1b358c163b34b18066839fde841f",
+    "External_Rule_Validation_current.csv": "9d75fe4f5230bb35e83dc84820cf375bfd2846c30bb9396e458b8bde0377a192",
+    "Stage_3F_Validation_Checks_current.json": "02900a5236d94f6ef61cba5c6a958fa609f243c4915f1cd4e7f9db367e2108ed",
+    "Analysis_Summary_Persian.md": "da4bc2640bf71042dbe7b7a367d9f768d6a7960c16418198f99a3504c5c33df8",
+    "Sensitivity_Design.json": "f8f3831715add9d562ed83dd050adecd274adcda01ad9748caa7ba986c92eda1"
+  },
+  "correction_note": "Stage 3G v1.0 incorrectly flagged the 512-block Sobol analysis as missing. Archived 128/256/512 artifacts were recovered and audited."
+}

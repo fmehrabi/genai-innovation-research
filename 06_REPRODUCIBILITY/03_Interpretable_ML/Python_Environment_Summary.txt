@@ -1,0 +1,7 @@
+﻿Captured: 2026-09-22 15:29:15
+Python:
+Python 3.13.15
+
+Pip:
+pip 26.2.1 from HISTORICAL_WORKSPACE\Policy_Interpretable_ML\.venv\Lib\site-packages\pip (python 3.13)
+

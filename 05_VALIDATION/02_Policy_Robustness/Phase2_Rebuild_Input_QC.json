@@ -1,0 +1,58 @@
+{
+  "overall_status": "PASSED",
+  "files": {
+    "Global_Sensitivity_Control.vsc": {
+      "size_bytes": 49,
+      "sha256": "0c51fb2c79f4a87fd8d0c1bade2de839c8dedb802db59f07f08bdf0273bf6cba"
+    },
+    "Global_Sensitivity_Control_Extension.vsc": {
+      "size_bytes": 59,
+      "sha256": "f4d0256d1a842d687f16313963f17a9a38da6698968c1f25cd9cb12c43c67f8c"
+    },
+    "Global_Sensitivity_Samples.tab": {
+      "size_bytes": 246412,
+      "sha256": "3da612a11cb1ea76fdc7327fc6696bb4a75245779f3365154272816adc599545"
+    },
+    "Global_Sensitivity_Samples_Extension.tab": {
+      "size_bytes": 246594,
+      "sha256": "a7ba2f93b9dd7346b615cbd9fab803671bac932b78f1a5bb0cbb6ecbdac5056f"
+    },
+    "Global_Sensitivity_Save_List.lst": {
+      "size_bytes": 291,
+      "sha256": "06d49755845b886490603b7a3e5ec7733481b9dd5d497eb473dfde0a14d042e4"
+    }
+  },
+  "sample_checks": {
+    "part_one_rows": 2048,
+    "part_two_rows": 2048,
+    "columns_exact": true,
+    "missing_values": 0,
+    "duplicate_parameter_vectors": 0,
+    "hybrid_structure_failures": 0,
+    "max_hybrid_structure_abs_difference": 0.0,
+    "ranges_within_expected": {
+      "Substitution Erosion Rate": true,
+      "Capability Recovery Time": true,
+      "Knowledge Lifetime": true,
+      "Shortcut Evaluation Effort": true,
+      "Innovation Maintenance Load": true,
+      "Knowledge Capacity Gain": true
+    }
+  },
+  "control_contents": {
+    "Global_Sensitivity_Control.vsc": "2048,F,20260920,Global_Sensitivity_Samples.tab,1",
+    "Global_Sensitivity_Control_Extension.vsc": "2048,F,20260920,Global_Sensitivity_Samples_Extension.tab,1"
+  },
+  "save_list_variables": [
+    "Unresolved Candidate Pool",
+    "Human Cognitive Evaluation Capability",
+    "Validated Organizational Knowledge Base",
+    "Active Innovation Portfolio",
+    "Substitution Erosion Rate",
+    "Capability Recovery Time",
+    "Knowledge Lifetime",
+    "Shortcut Evaluation Effort",
+    "Innovation Maintenance Load",
+    "Knowledge Capacity Gain"
+  ]
+}

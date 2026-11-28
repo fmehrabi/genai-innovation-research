@@ -1,0 +1,183 @@
+{
+  "phase": "Phase 3A — Frozen Phase-2 data audit and A/B learning dataset",
+  "code_version": "3A.2.0-REBUILD",
+  "overall_status": "PASSED",
+  "fatal_error": null,
+  "frozen_phase2_input": {
+    "file": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\02_Data_Audit\\Policy_Paired_Comparisons.csv",
+    "size_bytes": 6127840,
+    "sha256": "398ec38e4f26b4ac91e684ccb5383fcc669e2201cb802efea13ff43af3a3f6ee",
+    "expected_sha256": "398ec38e4f26b4ac91e684ccb5383fcc669e2201cb802efea13ff43af3a3f6ee",
+    "hash_match": true
+  },
+  "checks": {
+    "paired_table_structure": {
+      "rows_total": 12288,
+      "expected_rows_total": 12288,
+      "policy_count": 3,
+      "policies_exact": true,
+      "global_simulation_min": 1,
+      "global_simulation_max": 4096,
+      "sampling_blocks_min": 1,
+      "sampling_blocks_max": 512
+    },
+    "per_policy_structure": {
+      "Policy_Adaptive_Admission_Control": {
+        "rows": 4096,
+        "sampling_blocks": 512,
+        "global_simulation_sequence_exact_1_to_4096": true,
+        "every_block_has_8_rows": true,
+        "every_block_has_positions_1_to_8": true,
+        "position_1_role_is_A": true,
+        "position_8_role_is_B": true
+      },
+      "Policy_Protected_Evaluation": {
+        "rows": 4096,
+        "sampling_blocks": 512,
+        "global_simulation_sequence_exact_1_to_4096": true,
+        "every_block_has_8_rows": true,
+        "every_block_has_positions_1_to_8": true,
+        "position_1_role_is_A": true,
+        "position_8_role_is_B": true
+      },
+      "Policy_Additional_Training_Time": {
+        "rows": 4096,
+        "sampling_blocks": 512,
+        "global_simulation_sequence_exact_1_to_4096": true,
+        "every_block_has_8_rows": true,
+        "every_block_has_positions_1_to_8": true,
+        "position_1_role_is_A": true,
+        "position_8_role_is_B": true
+      }
+    },
+    "ab_extraction": {
+      "rows_total": 3072,
+      "rows_per_policy_expected": 1024,
+      "A_rows_per_policy_expected": 512,
+      "B_rows_per_policy_expected": 512,
+      "per_policy": {
+        "Policy_Adaptive_Admission_Control": {
+          "rows": 1024,
+          "A_rows": 512,
+          "B_rows": 512,
+          "sampling_blocks": 512,
+          "A_and_B_exactly_once_per_block": true
+        },
+        "Policy_Protected_Evaluation": {
+          "rows": 1024,
+          "A_rows": 512,
+          "B_rows": 512,
+          "sampling_blocks": 512,
+          "A_and_B_exactly_once_per_block": true
+        },
+        "Policy_Additional_Training_Time": {
+          "rows": 1024,
+          "A_rows": 512,
+          "B_rows": 512,
+          "sampling_blocks": 512,
+          "A_and_B_exactly_once_per_block": true
+        }
+      }
+    },
+    "target_reproduction": {
+      "Unresolved Candidate Pool - Time Average": {
+        "maximum_absolute_reproduction_difference": 1.1368683772161603e-13,
+        "mismatch_count": 0,
+        "passed": true,
+        "direction_convention": "Base - Policy (lower is better)"
+      },
+      "Human Cognitive Evaluation Capability - Month 60": {
+        "maximum_absolute_reproduction_difference": 7.105427357601002e-15,
+        "mismatch_count": 0,
+        "passed": true,
+        "direction_convention": "Policy - Base (higher is better)"
+      },
+      "Validated Organizational Knowledge Base - Month 60": {
+        "maximum_absolute_reproduction_difference": 2.220446049250313e-16,
+        "mismatch_count": 0,
+        "passed": true,
+        "direction_convention": "Policy - Base (higher is better)"
+      },
+      "Active Innovation Portfolio - Month 60": {
+        "maximum_absolute_reproduction_difference": 1.7763568394002505e-15,
+        "mismatch_count": 0,
+        "passed": true,
+        "direction_convention": "Policy - Base (higher is better)"
+      }
+    },
+    "predictors": {
+      "Substitution Erosion Rate": {
+        "nan_count": 0,
+        "inf_count": 0,
+        "minimum": 0.400716,
+        "maximum": 0.999678
+      },
+      "Capability Recovery Time": {
+        "nan_count": 0,
+        "inf_count": 0,
+        "minimum": 0.25006,
+        "maximum": 0.749894
+      },
+      "Knowledge Lifetime": {
+        "nan_count": 0,
+        "inf_count": 0,
+        "minimum": 0.250136,
+        "maximum": 0.749691
+      },
+      "Shortcut Evaluation Effort": {
+        "nan_count": 0,
+        "inf_count": 0,
+        "minimum": 0.200288,
+        "maximum": 0.499833
+      },
+      "Innovation Maintenance Load": {
+        "nan_count": 0,
+        "inf_count": 0,
+        "minimum": 0.250532,
+        "maximum": 0.74949
+      },
+      "Knowledge Capacity Gain": {
+        "nan_count": 0,
+        "inf_count": 0,
+        "minimum": 0.250056,
+        "maximum": 0.749588
+      }
+    },
+    "learning_dataset": {
+      "rows_total": 3072,
+      "rows_per_policy": 1024,
+      "A_rows_per_policy": 512,
+      "B_rows_per_policy": 512,
+      "predictor_count": 6,
+      "target_count_per_policy": 4,
+      "total_policy_outcome_problems": 12,
+      "duplicate_identity_rows": 0,
+      "train_test_split_created": false,
+      "machine_learning_trained": false
+    }
+  },
+  "versions": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6"
+  },
+  "outputs": {
+    "Learning_AB_Data.csv": {
+      "size_bytes": 513086,
+      "sha256": "1f2cd2cf629b528f6d8397ee27247fcdc63fc0c9ec9213549ff4fbe14d6d12ab"
+    },
+    "Learning_Target_Screening.csv": {
+      "size_bytes": 3530,
+      "sha256": "3a6abf524bf77c17a60c52ae1590953d1f3d4370952df80ac2f7b4477fc7519f"
+    },
+    "Stage_3A_Report_FA.txt": {
+      "size_bytes": 1672,
+      "sha256": "3e56903de1b0ac9e30bdaac8867ca27af44e04c0aac6c4b075ecceae98b348e5"
+    },
+    "Stage_3A_Data_Audit_REBUILD.py": {
+      "size_bytes": 18406,
+      "sha256": "8a1af47d902a34c7a46ca305f74548e6b553e56628320ddc103e0140ea39e672"
+    }
+  }
+}

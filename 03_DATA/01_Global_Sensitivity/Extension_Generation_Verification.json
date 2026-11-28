@@ -1,0 +1,39 @@
+{
+  "seed": 20260920,
+  "parameter_count": 6,
+  "parameter_order": [
+    "Substitution Erosion Rate",
+    "Capability Recovery Time",
+    "Knowledge Lifetime",
+    "Shortcut Evaluation Effort",
+    "Innovation Maintenance Load",
+    "Knowledge Capacity Gain"
+  ],
+  "previous_design_blocks": 256,
+  "extended_design_blocks": 512,
+  "full_rows_if_combined": 4096,
+  "extension_blocks": [
+    257,
+    512
+  ],
+  "extension_rows": 2048,
+  "extension_local_simulation_ids": [
+    1,
+    2048
+  ],
+  "extension_global_simulation_ids": [
+    2049,
+    4096
+  ],
+  "first_2048_rows_numeric_identical_to_previous": true,
+  "maximum_absolute_difference_first_2048": 0.0,
+  "eight_row_hybrid_structure_verified_for_all_512_blocks": true,
+  "all_extension_values_within_bounds": true,
+  "python_used_for_generation": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy_used_for_generation": "2.3.5",
+  "scipy_used_for_generation": "1.17.0",
+  "previous_sample_sha256": "3da612a11cb1ea76fdc7327fc6696bb4a75245779f3365154272816adc599545",
+  "extension_sample_sha256": "a7ba2f93b9dd7346b615cbd9fab803671bac932b78f1a5bb0cbb6ecbdac5056f",
+  "vensim_control_file": "Global_Sensitivity_Control_Extension.vsc",
+  "vensim_sample_method": "File"
+}

@@ -1,0 +1,911 @@
+{
+  "files": [
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3A_Data_Audit_REBUILD.py",
+      "destination": "Phase3/02_Data_Audit/Stage_3A_Data_Audit_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3B_Freeze_Split_REBUILD.py",
+      "destination": "Phase3/03_Grouped_Split/Stage_3B_Freeze_Split_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3C_Model_Training_REBUILD.py",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Model_Training_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3D_Interpretation_REBUILD.py",
+      "destination": "Phase3/05_Interpretation/Stage_3D_Interpretation_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3E_Fresh_Validation_Design_REBUILD.py",
+      "destination": "Phase3/06_External_Validation_Design/Stage_3E_Fresh_Validation_Design_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3F_External_Validation_REBUILD.py",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage_3F_External_Validation_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3G_Final_Synthesis_REBUILD.py",
+      "destination": "Phase3/08_Final_Synthesis/Stage_3G_Final_Synthesis_REBUILD.py"
+    },
+    {
+      "source": "03_DATA/02_Policy_Robustness/Policy_Paired_Comparisons.csv",
+      "destination": "Phase3/02_Data_Audit/Policy_Paired_Comparisons.csv"
+    },
+    {
+      "source": "03_DATA/02_Policy_Robustness/Policy_Paired_Comparisons.csv",
+      "destination": "Phase3/01_Inputs_Frozen/Policy_Paired_Comparisons.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Learning_AB_Data.csv",
+      "destination": "Phase3/02_Data_Audit/Stage_3A_Results/Learning_AB_Data.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Learning_Target_Screening.csv",
+      "destination": "Phase3/02_Data_Audit/Stage_3A_Results/Learning_Target_Screening.csv"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3A_Learning_Data_Checks.json",
+      "destination": "Phase3/02_Data_Audit/Stage_3A_Results/Learning_Data_Checks.json"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Learning_Data_Split.csv",
+      "destination": "Phase3/03_Grouped_Split/Stage_3B_Results/Learning_Data_Split.csv"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Learning_Protocol.json",
+      "destination": "Phase3/03_Grouped_Split/Stage_3B_Results/Learning_Protocol.json"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3B_Split_Checks.json",
+      "destination": "Phase3/03_Grouped_Split/Stage_3B_Results/Stage_3B_Split_Checks.json"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Training_Diagnostics/Learning_Candidate_CV_Performance.csv",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Learning_Candidate_CV_Performance.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Training_Diagnostics/Learning_CV_Fold_Performance.csv",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Learning_CV_Fold_Performance.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Training_Diagnostics/Selected_Tree_Settings_Before_Internal_Test.json",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Selected_Tree_Settings_Before_Internal_Test.json"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/Learning_Model_Performance.csv",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Learning_Model_Performance.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/Learning_Test_Predictions.csv",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Learning_Test_Predictions.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Linear_Coefficients.csv",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Linear_Coefficients.csv"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3C_Model_Checks.json",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Stage_3C_Model_Checks.json"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/Model_Performance_Comparison.csv",
+      "destination": "Phase3/05_Interpretation/Stage_3D_Results/Model_Performance_Comparison.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Linear_Effect_Summary.csv",
+      "destination": "Phase3/05_Interpretation/Stage_3D_Results/Linear_Effect_Summary.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Tree_Conditional_Rules.csv",
+      "destination": "Phase3/05_Interpretation/Stage_3D_Results/Tree_Conditional_Rules.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Rule_Cross_Outcome_Context.csv",
+      "destination": "Phase3/05_Interpretation/Stage_3D_Results/Rule_Cross_Outcome_Context.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Model_Stability_Summary.csv",
+      "destination": "Phase3/05_Interpretation/Stage_3D_Results/Model_Stability_Summary.csv"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3D_Interpretation_Checks.json",
+      "destination": "Phase3/05_Interpretation/Stage_3D_Results/Stage_3D_Interpretation_Checks.json"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Fresh_Validation_Samples.tab",
+      "destination": "Phase3/06_External_Validation_Design/Stage_3E_Results/Fresh_Validation_Samples.tab"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Fresh_Validation_Run_Map.csv",
+      "destination": "Phase3/06_External_Validation_Design/Stage_3E_Results/Fresh_Validation_Run_Map.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Fresh_Validation_Predictions_Before_Simulation.csv",
+      "destination": "Phase3/06_External_Validation_Design/Stage_3E_Results/Fresh_Validation_Predictions_Before_Simulation.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Fresh_Validation_Rule_Coverage_Before_Simulation.csv",
+      "destination": "Phase3/06_External_Validation_Design/Stage_3E_Results/Fresh_Validation_Rule_Coverage_Before_Simulation.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Fresh_Validation_Design.json",
+      "destination": "Phase3/06_External_Validation_Design/Stage_3E_Results/Fresh_Validation_Design.json"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Validation_Freeze_Manifest.json",
+      "destination": "Phase3/06_External_Validation_Design/Stage_3E_Results/Validation_Freeze_Manifest.json"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3E_Design_Checks.json",
+      "destination": "Phase3/06_External_Validation_Design/Stage_3E_Results/Stage_3E_Design_Checks.json"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/04_External_Validation/External_Outcome_Metrics.csv",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage_3F_Results/External_Outcome_Metrics.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/External_Paired_Targets.csv",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage_3F_Results/External_Paired_Targets.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/04_External_Validation/External_Predictions_vs_Actual.csv",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage_3F_Results/External_Predictions_vs_Actual.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/External_Model_Performance.csv",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage_3F_Results/External_Model_Performance.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/External_Problem_Comparison.csv",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage_3F_Results/External_Problem_Comparison.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/04_External_Validation/External_Rule_Validation.csv",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage_3F_Results/External_Rule_Validation.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/04_External_Validation/External_Outcome_Summary.csv",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage_3F_Results/External_Outcome_Summary.csv"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3F_Validation_Checks.json",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage_3F_Results/Stage_3F_Validation_Checks.json"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_AIP_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Adaptive_Admission_Control_AIP_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_AIP_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Adaptive_Admission_Control_AIP_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_HCEC_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Adaptive_Admission_Control_HCEC_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_HCEC_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Adaptive_Admission_Control_HCEC_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_UCP_Time_Average_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Adaptive_Admission_Control_UCP_Time_Average_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_UCP_Time_Average_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Adaptive_Admission_Control_UCP_Time_Average_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_VOKB_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Adaptive_Admission_Control_VOKB_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_VOKB_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Adaptive_Admission_Control_VOKB_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_AIP_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Additional_Training_Time_AIP_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_AIP_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Additional_Training_Time_AIP_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_HCEC_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Additional_Training_Time_HCEC_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_HCEC_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Additional_Training_Time_HCEC_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_UCP_Time_Average_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Additional_Training_Time_UCP_Time_Average_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_UCP_Time_Average_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Additional_Training_Time_UCP_Time_Average_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_VOKB_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Additional_Training_Time_VOKB_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_VOKB_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Additional_Training_Time_VOKB_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_AIP_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Protected_Evaluation_AIP_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_AIP_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Protected_Evaluation_AIP_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_HCEC_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Protected_Evaluation_HCEC_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_HCEC_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Protected_Evaluation_HCEC_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_UCP_Time_Average_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Protected_Evaluation_UCP_Time_Average_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_UCP_Time_Average_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Protected_Evaluation_UCP_Time_Average_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_VOKB_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Protected_Evaluation_VOKB_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_VOKB_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/04_Model_Training/Stage_3C_Results/Models/Protected_Evaluation_VOKB_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "01_MODEL/03_Fresh_Validation/Stage3E_External_Validation_Control_FINAL.vsc",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage3E_External_Validation_Control_FINAL.vsc"
+    },
+    {
+      "source": "01_MODEL/03_Fresh_Validation/Stage3E_External_Validation_Samples_FINAL.tab",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage3E_External_Validation_Samples_FINAL.tab"
+    },
+    {
+      "source": "01_MODEL/03_Fresh_Validation/Stage3E_External_Validation_Save_List_FINAL.lst",
+      "destination": "Phase3/07_External_Vensim_Validation/Stage3E_External_Validation_Save_List_FINAL.lst"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Generate_Phase3_Publication_Figures_And_Tables.py",
+      "destination": "Phase3/Generate_Phase3_Publication_Figures_And_Tables.py"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/External_Model_Performance.csv",
+      "destination": "Phase3/09_FINAL/01_Core_Evidence/External_Model_Performance.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/External_Problem_Comparison.csv",
+      "destination": "Phase3/09_FINAL/01_Core_Evidence/External_Problem_Comparison.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/Final_Evidence_Matrix.csv",
+      "destination": "Phase3/09_FINAL/01_Core_Evidence/Final_Evidence_Matrix.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Learning_AB_Data.csv",
+      "destination": "Phase3/09_FINAL/01_Core_Evidence/Learning_AB_Data.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Learning_Data_Split.csv",
+      "destination": "Phase3/09_FINAL/01_Core_Evidence/Learning_Data_Split.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/Learning_Model_Performance.csv",
+      "destination": "Phase3/09_FINAL/01_Core_Evidence/Learning_Model_Performance.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Learning_Target_Screening.csv",
+      "destination": "Phase3/09_FINAL/01_Core_Evidence/Learning_Target_Screening.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/Learning_Test_Predictions.csv",
+      "destination": "Phase3/09_FINAL/01_Core_Evidence/Learning_Test_Predictions.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/Model_Performance_Comparison.csv",
+      "destination": "Phase3/09_FINAL/01_Core_Evidence/Model_Performance_Comparison.csv"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3A_Learning_Data_Checks.json",
+      "destination": "Phase3/09_FINAL/02_QC/Stage_3A_Learning_Data_Checks.json"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3B_Split_Checks.json",
+      "destination": "Phase3/09_FINAL/02_QC/Stage_3B_Split_Checks.json"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3C_Model_Checks.json",
+      "destination": "Phase3/09_FINAL/02_QC/Stage_3C_Model_Checks.json"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3D_Interpretation_Checks.json",
+      "destination": "Phase3/09_FINAL/02_QC/Stage_3D_Interpretation_Checks.json"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3E_Design_Checks.json",
+      "destination": "Phase3/09_FINAL/02_QC/Stage_3E_Design_Checks.json"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3F_Validation_Checks.json",
+      "destination": "Phase3/09_FINAL/02_QC/Stage_3F_Validation_Checks.json"
+    },
+    {
+      "source": "05_VALIDATION/03_Interpretable_ML/Stage_3G_Final_Synthesis_Checks.json",
+      "destination": "Phase3/09_FINAL/02_QC/Stage_3G_Final_Synthesis_Checks.json"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Linear_Coefficients.csv",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Linear_Coefficients.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Linear_Effect_Summary.csv",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Linear_Effect_Summary.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Model_Stability_Summary.csv",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Model_Stability_Summary.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Rule_Cross_Outcome_Context.csv",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Rule_Cross_Outcome_Context.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Tree_Conditional_Rules.csv",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Tree_Conditional_Rules.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_AIP_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_AIP_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_AIP_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_AIP_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_HCEC_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_HCEC_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_HCEC_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_HCEC_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_UCP_Time_Average_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_UCP_Time_Average_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_UCP_Time_Average_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_UCP_Time_Average_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_VOKB_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_VOKB_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_VOKB_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Adaptive_Admission_Control_VOKB_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_AIP_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_AIP_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_AIP_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_AIP_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_HCEC_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_HCEC_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_HCEC_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_HCEC_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_UCP_Time_Average_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_UCP_Time_Average_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_UCP_Time_Average_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_UCP_Time_Average_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_VOKB_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_VOKB_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_VOKB_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Additional_Training_Time_VOKB_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_AIP_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_AIP_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_AIP_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_AIP_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_HCEC_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_HCEC_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_HCEC_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_HCEC_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_UCP_Time_Average_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_UCP_Time_Average_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_UCP_Time_Average_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_UCP_Time_Average_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_VOKB_Month_60_Improvement_Linear_Regression.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_VOKB_Month_60_Improvement_Linear_Regression.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_VOKB_Month_60_Improvement_Regression_Tree.joblib",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Models_Frozen/Protected_Evaluation_VOKB_Month_60_Improvement_Regression_Tree.joblib"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Training_Diagnostics/Learning_Candidate_CV_Performance.csv",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Training_Diagnostics/Learning_Candidate_CV_Performance.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Training_Diagnostics/Learning_CV_Fold_Performance.csv",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Training_Diagnostics/Learning_CV_Fold_Performance.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Training_Diagnostics/Selected_Tree_Settings_Before_Internal_Test.json",
+      "destination": "Phase3/09_FINAL/03_Models_and_Interpretation/Training_Diagnostics/Selected_Tree_Settings_Before_Internal_Test.json"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/04_External_Validation/External_Outcome_Metrics.csv",
+      "destination": "Phase3/09_FINAL/04_External_Validation/External_Outcome_Metrics.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/04_External_Validation/External_Outcome_Summary.csv",
+      "destination": "Phase3/09_FINAL/04_External_Validation/External_Outcome_Summary.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/External_Paired_Targets.csv",
+      "destination": "Phase3/09_FINAL/04_External_Validation/External_Paired_Targets.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/04_External_Validation/External_Predictions_vs_Actual.csv",
+      "destination": "Phase3/09_FINAL/04_External_Validation/External_Predictions_vs_Actual.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/04_External_Validation/External_Rule_Validation.csv",
+      "destination": "Phase3/09_FINAL/04_External_Validation/External_Rule_Validation.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Fresh_Validation_Design.json",
+      "destination": "Phase3/09_FINAL/04_External_Validation/Fresh_Validation_Design.json"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Fresh_Validation_Predictions_Before_Simulation.csv",
+      "destination": "Phase3/09_FINAL/04_External_Validation/Fresh_Validation_Predictions_Before_Simulation.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Fresh_Validation_Rule_Coverage_Before_Simulation.csv",
+      "destination": "Phase3/09_FINAL/04_External_Validation/Fresh_Validation_Rule_Coverage_Before_Simulation.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Fresh_Validation_Run_Map.csv",
+      "destination": "Phase3/09_FINAL/04_External_Validation/Fresh_Validation_Run_Map.csv"
+    },
+    {
+      "source": "03_DATA/03_Interpretable_ML/Fresh_Validation_Samples.tab",
+      "destination": "Phase3/09_FINAL/04_External_Validation/Fresh_Validation_Samples.tab"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Validation_Freeze_Manifest.json",
+      "destination": "Phase3/09_FINAL/04_External_Validation/Validation_Freeze_Manifest.json"
+    },
+    {
+      "source": "01_MODEL/03_Fresh_Validation/Stage3E_External_Validation_Control_FINAL.vsc",
+      "destination": "Phase3/09_FINAL/04_External_Validation/Vensim_Run_Config/Stage3E_External_Validation_Control_FINAL.vsc"
+    },
+    {
+      "source": "01_MODEL/03_Fresh_Validation/Stage3E_External_Validation_Save_List_FINAL.lst",
+      "destination": "Phase3/09_FINAL/04_External_Validation/Vensim_Run_Config/Stage3E_External_Validation_Save_List_FINAL.lst"
+    },
+    {
+      "source": "04_RESULTS/01_Global_Sensitivity/Convergence_Comparison_128_256_512.csv",
+      "destination": "Phase3/09_FINAL/05_Synthesis/Convergence_Comparison_128_256_512.csv"
+    },
+    {
+      "source": "04_RESULTS/01_Global_Sensitivity/Convergence_Summary_128_256_512.csv",
+      "destination": "Phase3/09_FINAL/05_Synthesis/Convergence_Summary_128_256_512.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/05_Synthesis/Final_Claim_Register.csv",
+      "destination": "Phase3/09_FINAL/05_Synthesis/Final_Claim_Register.csv"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Final_Freeze_Manifest.json",
+      "destination": "Phase3/09_FINAL/05_Synthesis/Final_Freeze_Manifest.json"
+    },
+    {
+      "source": "04_RESULTS/01_Global_Sensitivity/Final_Global_Sensitivity_Context.csv",
+      "destination": "Phase3/09_FINAL/05_Synthesis/Final_Global_Sensitivity_Context.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/05_Synthesis/Final_Policy_Tradeoff_Summary.csv",
+      "destination": "Phase3/09_FINAL/05_Synthesis/Final_Policy_Tradeoff_Summary.csv"
+    },
+    {
+      "source": "04_RESULTS/01_Global_Sensitivity/Sensitivity_Indices_128_256_512.csv",
+      "destination": "Phase3/09_FINAL/05_Synthesis/Sensitivity_Indices_128_256_512.csv"
+    },
+    {
+      "source": "04_RESULTS/01_Global_Sensitivity/Sobol_512_Convergence_Audit.csv",
+      "destination": "Phase3/09_FINAL/05_Synthesis/Sobol_512_Convergence_Audit.csv"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/README_Code_Layout.md",
+      "destination": "Phase3/09_FINAL/06_Reproducibility_Code/README_Code_Layout.md"
+    },
+    {
+      "source": "02_CODE/01_Global_Sensitivity/Run_Sobol_128_256_512.py",
+      "destination": "Phase3/09_FINAL/06_Reproducibility_Code/Run_Sobol_128_256_512.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3A_Data_Audit_REBUILD.py",
+      "destination": "Phase3/09_FINAL/06_Reproducibility_Code/Stage_3A_Data_Audit_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3B_Freeze_Split_REBUILD.py",
+      "destination": "Phase3/09_FINAL/06_Reproducibility_Code/Stage_3B_Freeze_Split_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3C_Model_Training_REBUILD.py",
+      "destination": "Phase3/09_FINAL/06_Reproducibility_Code/Stage_3C_Model_Training_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3D_Interpretation_REBUILD.py",
+      "destination": "Phase3/09_FINAL/06_Reproducibility_Code/Stage_3D_Interpretation_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3E_Fresh_Validation_Design_REBUILD.py",
+      "destination": "Phase3/09_FINAL/06_Reproducibility_Code/Stage_3E_Fresh_Validation_Design_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3F_External_Validation_REBUILD.py",
+      "destination": "Phase3/09_FINAL/06_Reproducibility_Code/Stage_3F_External_Validation_REBUILD.py"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Stage_3G_Final_Synthesis_REBUILD.py",
+      "destination": "Phase3/09_FINAL/06_Reproducibility_Code/Stage_3G_Final_Synthesis_REBUILD.py"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Learning_Protocol.json",
+      "destination": "Phase3/09_FINAL/07_Manifests/Learning_Protocol.json"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Phase3_Final_Package_Audit.txt",
+      "destination": "Phase3/09_FINAL/07_Manifests/Phase3_Final_Package_Audit.txt"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Phase3_Final_SHA256_Manifest.csv",
+      "destination": "Phase3/09_FINAL/07_Manifests/Phase3_Final_SHA256_Manifest.csv"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Phase3_Provenance_Manifest.csv",
+      "destination": "Phase3/09_FINAL/07_Manifests/Phase3_Provenance_Manifest.csv"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Phase3_Scientific_Lineage.md",
+      "destination": "Phase3/09_FINAL/07_Manifests/Phase3_Scientific_Lineage.md"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Phase3_Source_SHA256_Manifest.csv",
+      "destination": "Phase3/09_FINAL/07_Manifests/Phase3_Source_SHA256_Manifest.csv"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Python_Environment_Pip_Freeze.txt",
+      "destination": "Phase3/09_FINAL/07_Manifests/Python_Environment_Pip_Freeze.txt"
+    },
+    {
+      "source": "06_REPRODUCIBILITY/03_Interpretable_ML/Python_Environment_Summary.txt",
+      "destination": "Phase3/09_FINAL/07_Manifests/Python_Environment_Summary.txt"
+    },
+    {
+      "source": "02_CODE/01_Global_Sensitivity/Sensitivity_Analyzer.py",
+      "destination": "Sobol01_Global_Sensitivity_Analyzer_Windows/Sensitivity_Analyzer.py"
+    },
+    {
+      "source": "02_CODE/01_Global_Sensitivity/Generate_Data_Checks_Full.py",
+      "destination": "Sobol01_Global_Sensitivity_Analyzer_Windows/Generate_Data_Checks_Full.py"
+    },
+    {
+      "source": "03_DATA/01_Global_Sensitivity/Global_Sensitivity_Samples.tab",
+      "destination": "Sobol01_Global_Sensitivity_Analyzer_Windows/Design_Files/Global_Sensitivity_Samples.tab"
+    },
+    {
+      "source": "03_DATA/01_Global_Sensitivity/Simulation_Row_Map.tab",
+      "destination": "Sobol01_Global_Sensitivity_Analyzer_Windows/Design_Files/Simulation_Row_Map.tab"
+    },
+    {
+      "source": "03_DATA/01_Global_Sensitivity/Sensitivity_Design.json",
+      "destination": "Sobol01_Global_Sensitivity_Analyzer_Windows/Design_Files/Sensitivity_Design.json"
+    },
+    {
+      "source": "01_MODEL/01_Global_Sensitivity/Global_Sensitivity_Control.vsc",
+      "destination": "Sobol01_Global_Sensitivity_Analyzer_Windows/Design_Files/Global_Sensitivity_Control.vsc"
+    },
+    {
+      "source": "01_MODEL/01_Global_Sensitivity/Global_Sensitivity_Save_List.lst",
+      "destination": "Sobol01_Global_Sensitivity_Analyzer_Windows/Design_Files/Global_Sensitivity_Save_List.lst"
+    },
+    {
+      "source": "04_RESULTS/01_Global_Sensitivity/Outcome_Metrics.csv",
+      "destination": "Sobol01_Global_Sensitivity_Analyzer_Windows/Analysis_Results/Outcome_Metrics.csv"
+    },
+    {
+      "source": "02_CODE/01_Global_Sensitivity/Generate_Sensitivity_Extension.py",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Generate_Sensitivity_Extension.py"
+    },
+    {
+      "source": "02_CODE/01_Global_Sensitivity/Extension_Full_Check_And_Metrics.py",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Extension_Full_Check_And_Metrics.py"
+    },
+    {
+      "source": "02_CODE/01_Global_Sensitivity/Check_Extension_Header.py",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Check_Extension_Header.py"
+    },
+    {
+      "source": "02_CODE/01_Global_Sensitivity/Run_Sobol_128_256_512.py",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Run_Sobol_128_256_512.py"
+    },
+    {
+      "source": "03_DATA/01_Global_Sensitivity/Global_Sensitivity_Samples.tab",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Global_Sensitivity_Samples.tab"
+    },
+    {
+      "source": "03_DATA/01_Global_Sensitivity/Sensitivity_Design.json",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Sensitivity_Design.json"
+    },
+    {
+      "source": "03_DATA/01_Global_Sensitivity/Global_Sensitivity_Samples_Extension.tab",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Global_Sensitivity_Samples_Extension.tab"
+    },
+    {
+      "source": "03_DATA/01_Global_Sensitivity/Simulation_Row_Map_Extension.tab",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Simulation_Row_Map_Extension.tab"
+    },
+    {
+      "source": "03_DATA/01_Global_Sensitivity/Sensitivity_Design_Extension.json",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Sensitivity_Design_Extension.json"
+    },
+    {
+      "source": "01_MODEL/01_Global_Sensitivity/Global_Sensitivity_Control_Extension.vsc",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Global_Sensitivity_Control_Extension.vsc"
+    },
+    {
+      "source": "01_MODEL/01_Global_Sensitivity/Global_Sensitivity_Save_List.lst",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Global_Sensitivity_Save_List.lst"
+    },
+    {
+      "source": "04_RESULTS/01_Global_Sensitivity/Outcome_Metrics_4096.csv",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Analysis_Results_Extension/Outcome_Metrics_4096.csv"
+    },
+    {
+      "source": "04_RESULTS/01_Global_Sensitivity/Outcome_Metrics_Extension.csv",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Analysis_Results_Extension/Outcome_Metrics_Extension.csv"
+    },
+    {
+      "source": "02_CODE/02_Policy_Robustness/Policy_Analysis_Rebuild_FINAL.py",
+      "destination": "Phase2/Policy_Analysis_Rebuild_FINAL.py"
+    },
+    {
+      "source": "02_CODE/02_Policy_Robustness/Phase2_Rebuild_Run_QC.py",
+      "destination": "Phase2/Phase2_Rebuild_Run_QC.py"
+    },
+    {
+      "source": "03_DATA/01_Global_Sensitivity/Global_Sensitivity_Samples.tab",
+      "destination": "Phase2/Global_Sensitivity_Samples.tab"
+    },
+    {
+      "source": "03_DATA/01_Global_Sensitivity/Global_Sensitivity_Samples_Extension.tab",
+      "destination": "Phase2/Global_Sensitivity_Samples_Extension.tab"
+    },
+    {
+      "source": "05_VALIDATION/02_Policy_Robustness/Phase2_Rebuild_Run_QC.json",
+      "destination": "Phase2/Phase2_Rebuild_Run_QC.json"
+    },
+    {
+      "source": "01_MODEL/01_Global_Sensitivity/Global_Sensitivity_Control.vsc",
+      "destination": "Phase2/Global_Sensitivity_Control.vsc"
+    },
+    {
+      "source": "01_MODEL/01_Global_Sensitivity/Global_Sensitivity_Control_Extension.vsc",
+      "destination": "Phase2/Global_Sensitivity_Control_Extension.vsc"
+    },
+    {
+      "source": "01_MODEL/01_Global_Sensitivity/Global_Sensitivity_Save_List.lst",
+      "destination": "Phase2/Global_Sensitivity_Save_List.lst"
+    },
+    {
+      "source": "02_CODE/02_Policy_Robustness/plot_policy_comparison.py",
+      "destination": "Figures/plot_policy_comparison/plot_policy_comparison.py"
+    },
+    {
+      "source": "03_DATA/02_Policy_Robustness/Nominal_Trajectories/Active Innovation Portfolio.txt",
+      "destination": "Figures/plot_policy_comparison/Active Innovation Portfolio.txt"
+    },
+    {
+      "source": "03_DATA/02_Policy_Robustness/Nominal_Trajectories/Human Cognitive Evaluation Capability.txt",
+      "destination": "Figures/plot_policy_comparison/Human Cognitive Evaluation Capability.txt"
+    },
+    {
+      "source": "03_DATA/02_Policy_Robustness/Nominal_Trajectories/Unresolved Candidate Pool.txt",
+      "destination": "Figures/plot_policy_comparison/Unresolved Candidate Pool.txt"
+    },
+    {
+      "source": "03_DATA/02_Policy_Robustness/Nominal_Trajectories/Validated Organizational Knowledge Base.txt",
+      "destination": "Figures/plot_policy_comparison/Validated Organizational Knowledge Base.txt"
+    },
+    {
+      "source": "02_CODE/02_Policy_Robustness/plot_policy_robustness.py",
+      "destination": "Figures/plot_policy_robustness/plot_policy_robustness.py"
+    },
+    {
+      "source": "04_RESULTS/02_Policy_Robustness/Policy_Robustness_Summary.csv",
+      "destination": "Figures/plot_policy_robustness/Policy_Robustness_Summary.csv"
+    },
+    {
+      "source": "02_CODE/02_Policy_Robustness/plot_integrated_policy_tradeoffs.py",
+      "destination": "Figures/plot_integrated_policy_tradeoffs/plot_integrated_policy_tradeoffs.py"
+    },
+    {
+      "source": "04_RESULTS/02_Policy_Robustness/Policy_Tradeoffs_Summary.csv",
+      "destination": "Figures/plot_integrated_policy_tradeoffs/Policy_Tradeoffs_Summary.csv"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Figures/plot_internal_validation.py",
+      "destination": "Figures/plot_internal_validation/plot_internal_validation.py"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/Learning_Model_Performance.csv",
+      "destination": "Figures/plot_internal_validation/Learning_Model_Performance.csv"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Figures/plot_predicted_vs_simulated.py",
+      "destination": "Figures/plot_predicted_vs_simulated/plot_predicted_vs_simulated.py"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/Learning_Test_Predictions.csv",
+      "destination": "Figures/plot_predicted_vs_simulated/Learning_Test_Predictions.csv"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Figures/plot_interpretable_ml_results.py",
+      "destination": "Figures/plot_interpretable_ml_results/plot_interpretable_ml_results.py"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/03_Models_and_Interpretation/Linear_Effect_Summary.csv",
+      "destination": "Figures/plot_interpretable_ml_results/Linear_Effect_Summary.csv"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Figures/external_validation_figures.py",
+      "destination": "Figures/external_validation_figures/external_validation_figures.py"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/External_Model_Performance.csv",
+      "destination": "Figures/external_validation_figures/External_Model_Performance.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/04_External_Validation/External_Predictions_vs_Actual.csv",
+      "destination": "Figures/external_validation_figures/External_Predictions_vs_Actual.csv"
+    },
+    {
+      "source": "02_CODE/03_Interpretable_ML/Figures/plot_consistency_and_rule_validation.py",
+      "destination": "Figures/plot_consistency_and_rule_validation/plot_consistency_and_rule_validation.py"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/01_Core_Evidence/External_Problem_Comparison.csv",
+      "destination": "Figures/plot_consistency_and_rule_validation/External_Problem_Comparison.csv"
+    },
+    {
+      "source": "04_RESULTS/03_Interpretable_ML/04_External_Validation/External_Rule_Validation.csv",
+      "destination": "Figures/plot_consistency_and_rule_validation/External_Rule_Validation.csv"
+    }
+  ],
+  "raw": [
+    {
+      "source": "02_Policy_Robustness/Additional_Training_Time/Policy_Additional_Training_Time_Part_One.tab",
+      "destination": "Phase2/Policy_Additional_Training_Time_Part_One.tab"
+    },
+    {
+      "source": "02_Policy_Robustness/Additional_Training_Time/Policy_Additional_Training_Time_Part_Two.tab",
+      "destination": "Phase2/Policy_Additional_Training_Time_Part_Two.tab"
+    },
+    {
+      "source": "02_Policy_Robustness/Protected_Evaluation/Policy_Protected_Evaluation_Part_One.tab",
+      "destination": "Phase2/Policy_Protected_Evaluation_Part_One.tab"
+    },
+    {
+      "source": "02_Policy_Robustness/Protected_Evaluation/Policy_Protected_Evaluation_Part_Two.tab",
+      "destination": "Phase2/Policy_Protected_Evaluation_Part_Two.tab"
+    },
+    {
+      "source": "03_Fresh_Validation/FreshValidation_Adaptive.tab",
+      "destination": "Phase3/07_External_Vensim_Validation/FreshValidation_Adaptive.tab"
+    },
+    {
+      "source": "03_Fresh_Validation/FreshValidation_Additional.tab",
+      "destination": "Phase3/07_External_Vensim_Validation/FreshValidation_Additional.tab"
+    },
+    {
+      "source": "03_Fresh_Validation/FreshValidation_Base.tab",
+      "destination": "Phase3/07_External_Vensim_Validation/FreshValidation_Base.tab"
+    },
+    {
+      "source": "03_Fresh_Validation/FreshValidation_Protected.tab",
+      "destination": "Phase3/07_External_Vensim_Validation/FreshValidation_Protected.tab"
+    },
+    {
+      "source": "01_Shared_Base_Outputs/BaseRun_Part_One.tab",
+      "destination": "Phase2/BaseRun_Part_One.tab"
+    },
+    {
+      "source": "01_Shared_Base_Outputs/BaseRun_Part_One.tab",
+      "destination": "Sobol01_Global_Sensitivity_Analyzer_Windows/Design_Files/Global_Sensitivity_Base_Model_Export.tab"
+    },
+    {
+      "source": "01_Shared_Base_Outputs/BaseRun_Part_Two.tab",
+      "destination": "Phase2/BaseRun_Part_Two.tab"
+    },
+    {
+      "source": "01_Shared_Base_Outputs/BaseRun_Part_Two.tab",
+      "destination": "Sobol02_Global_Sensitivity_512_Extension_Package/Global_Sensitivity_Base_Extension_Export.tab"
+    },
+    {
+      "source": "02_Policy_Robustness/Adaptive_Admission_Control/Policy_Adaptive_Admission_Control_Part_One.tab",
+      "destination": "Phase2/Policy_Adaptive_Admission_Control_Part_One.tab"
+    },
+    {
+      "source": "02_Policy_Robustness/Adaptive_Admission_Control/Policy_Adaptive_Admission_Control_Part_Two.tab",
+      "destination": "Phase2/Policy_Adaptive_Admission_Control_Part_Two.tab"
+    }
+  ],
+  "historical_to_release_hashes": {
+    "8db812a90d6a69a435a9de21bee65954353bca50f09351b37e787a9c986541ec": "8f0e98c490f0ffd2a5f93e60c4ca5164234628f4e85758493570f689edeb7c27",
+    "cdc5e67eab6f10a34e71d38444a03bff5ac5ba978f494ee49899bea5c193ea8a": "f2b2af381d35b187fb7c43b261599fed91fafaff709c6a741e32e4574146c979",
+    "207ec82e079d2416d3fd5e03114022ed7abdb113a10e56efca307efb25d4b3e9": "20d74dee4dd8c822d03dce037a41cee75428d425e1f35e32c4b85e8689e7a2b4",
+    "b76049d39339038b4eeea1ae73696cb73b9e72bc6ebdaad14ab1bd1002a12734": "f4eac6ca4b6bf74ab6fbd06a02415253d151d39f7969f51a1d9c7398f10eb770",
+    "3fd78fc7ec2e79f5e732852c3b2ad2e99868fc122f505100cd044be9c03b6fd9": "a34dbf381c5d6eb63e66ba0f0b4e8646a944b9f95ab0b80efce8e56a0749109f",
+    "d6800aab1f53b9161932fb3690f1e0330c0b4c2426cf2308f9ee7c6f01f5c3f2": "b70269c09f3b7741e65262bc6e943044382e3fdebcf00cc06989f0bcdb2b761e",
+    "02900a5236d94f6ef61cba5c6a958fa609f243c4915f1cd4e7f9db367e2108ed": "7e32df7ce0c454082a60ede7d64be9143d52a2243330e8d9794d9d30c2011661",
+    "6990e6adc9d40c7aa4d538f2a071a30fad5a43ed46eb1aa0d54622e1b5c0f369": "29a8a4c46e625cfb47c2311c5976e0ba0a20f225a83316841bd31d6fe51ba6e9",
+    "a9c51a733e6502eb804aa117b3ad91f9f298a1fcea6b44abc0a043aee3f0a566": "bac0306957ad0225c851f892c2003b22363f7006df8000cb5c260e97a2d65feb",
+    "fba90d08b1f5a884b5a59447f7e68ef5c2e68bdee331bad7493b0d14ac38aa48": "2676b808069848d0fe5a5cb272fc9c8701c2fac9b5ac3b9c97d1f7d68b4fe8dc",
+    "09aec9ab69c812154c86b84bf4530802d352196409591a316edb92d69d9ec99e": "d5f340df81ce94f7c64cef20b1274d5edec632f586e89922e59c09578def5a09",
+    "f4c6f6a6942faaf51902d9e621008b79d5f85317beb9332d88dc880913fea21a": "0c51fb2c79f4a87fd8d0c1bade2de839c8dedb802db59f07f08bdf0273bf6cba",
+    "b71b07ca296a1239dfeb4b78e43c2ef35b12eb01c3025865581c46dedf5f4d7d": "f4d0256d1a842d687f16313963f17a9a38da6698968c1f25cd9cb12c43c67f8c",
+    "e8c256c7f604d91591a4bd42d9d3dfc765b97b503d97a0f67dc99c40e7e83389": "b5c7bae406a19104d3e9c2b6f49b0236a37a73870675fd827604812976e8942e",
+    "a085878ff2b4a6f04b8c44c063a0fa803455e7d4777e6a80e96fa64be96c9d62": "183ff9158fa73cf3a8e957de93c26074f983abfebffd328761dd4af86a0e2d6d",
+    "4c887d798d317c39fa0a69c7cf51336e768abbcf494fd56a585b640ae8364bb9": "cd0dc54cf6f41af3e13b620e869bb69ac06434dffbc5f13d80ae333de97e2191",
+    "c50b6c7d48459d4d60c7570c6fb2f6beb7b8be7d136f58b15e8d164cbc69763f": "f6775b494da851dbd20277ce775b9a9dfb017d126128e2d4f4edd24fd64c754a",
+    "1f55e0bd3a40eb3c9b1b1dd2401f4032d941f37ba51ba877032e5d0c3cda25ef": "796050670e83d757e25c08cba58d9be60bc452ae9abb1447892dde034b36d778",
+    "8ae1e934cc47c07476ae61f91d022bfc7cfb5621dfa68df3c034a49705ebc254": "3586be348776b7ab4b693ef698e7bc65195913ddc72de63c59a97c91deda595c"
+  }
+}

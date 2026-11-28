@@ -1,0 +1,196 @@
+{
+  "phase": "Phase 3E — Fresh external validation design and pre-simulation freeze",
+  "code_version": "3E.2.0-REBUILD",
+  "overall_status": "PASSED",
+  "fatal_error": null,
+  "versions": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "design": {
+    "generator": "scipy.stats.qmc.Sobol",
+    "dimension": 6,
+    "scramble": true,
+    "seed": 20261001,
+    "prohibited_previous_external_validation_seed": 20260922,
+    "sample_size": 512,
+    "generation_method": "random_base2(m=9)",
+    "purpose": "Fresh external prediction/rule validation; NOT a Saltelli/Sobol sensitivity-index design",
+    "parameter_ranges": {
+      "Substitution Erosion Rate": {
+        "lower": 0.4,
+        "upper": 1.0
+      },
+      "Capability Recovery Time": {
+        "lower": 0.25,
+        "upper": 0.75
+      },
+      "Knowledge Lifetime": {
+        "lower": 0.25,
+        "upper": 0.75
+      },
+      "Shortcut Evaluation Effort": {
+        "lower": 0.2,
+        "upper": 0.5
+      },
+      "Innovation Maintenance Load": {
+        "lower": 0.25,
+        "upper": 0.75
+      },
+      "Knowledge Capacity Gain": {
+        "lower": 0.25,
+        "upper": 0.75
+      }
+    }
+  },
+  "inputs": {
+    "Policy_Paired_Comparisons.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\02_Data_Audit\\Policy_Paired_Comparisons.csv",
+      "size_bytes": 6127840,
+      "sha256": "398ec38e4f26b4ac91e684ccb5383fcc669e2201cb802efea13ff43af3a3f6ee",
+      "expected_sha256": "398ec38e4f26b4ac91e684ccb5383fcc669e2201cb802efea13ff43af3a3f6ee",
+      "hash_match": true
+    },
+    "Stage_3C_Model_Checks.json": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\04_Model_Training\\Stage_3C_Results\\Stage_3C_Model_Checks.json",
+      "size_bytes": 10656,
+      "sha256": "b76049d39339038b4eeea1ae73696cb73b9e72bc6ebdaad14ab1bd1002a12734",
+      "expected_sha256": "b76049d39339038b4eeea1ae73696cb73b9e72bc6ebdaad14ab1bd1002a12734",
+      "hash_match": true
+    },
+    "Stage_3D_Interpretation_Checks.json": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\05_Interpretation\\Stage_3D_Results\\Stage_3D_Interpretation_Checks.json",
+      "size_bytes": 8233,
+      "sha256": "3fd78fc7ec2e79f5e732852c3b2ad2e99868fc122f505100cd044be9c03b6fd9"
+    },
+    "Model_Performance_Comparison.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\05_Interpretation\\Stage_3D_Results\\Model_Performance_Comparison.csv",
+      "size_bytes": 4890,
+      "sha256": "5ac82e6b04e75ba18a7a8a67bc9fb34052c1fcf6779270e58c282f867f770aa6",
+      "expected_sha256": "5ac82e6b04e75ba18a7a8a67bc9fb34052c1fcf6779270e58c282f867f770aa6",
+      "hash_match": true
+    },
+    "Linear_Effect_Summary.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\05_Interpretation\\Stage_3D_Results\\Linear_Effect_Summary.csv",
+      "size_bytes": 15694,
+      "sha256": "3defca241263e45fc82b7669dde703f39ed4d1a78f6d2dfa98134ddb5fdfb5fd",
+      "expected_sha256": "3defca241263e45fc82b7669dde703f39ed4d1a78f6d2dfa98134ddb5fdfb5fd",
+      "hash_match": true
+    },
+    "Tree_Conditional_Rules.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\05_Interpretation\\Stage_3D_Results\\Tree_Conditional_Rules.csv",
+      "size_bytes": 57336,
+      "sha256": "83de0826b7036cc5d28bfaa9b5bae596b77c69aa7600685a154d91a506730a29",
+      "expected_sha256": "83de0826b7036cc5d28bfaa9b5bae596b77c69aa7600685a154d91a506730a29",
+      "hash_match": true
+    },
+    "Rule_Cross_Outcome_Context.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\05_Interpretation\\Stage_3D_Results\\Rule_Cross_Outcome_Context.csv",
+      "size_bytes": 179621,
+      "sha256": "9a5844e7a40f36ec7187fd0eb4183a48e42f4c4130d4f4a2648d00fee5588e80",
+      "expected_sha256": "9a5844e7a40f36ec7187fd0eb4183a48e42f4c4130d4f4a2648d00fee5588e80",
+      "hash_match": true
+    },
+    "Model_Stability_Summary.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\05_Interpretation\\Stage_3D_Results\\Model_Stability_Summary.csv",
+      "size_bytes": 14577,
+      "sha256": "6ebd27232793f299bc02a9026c244e1761eef8df0fd7f7ec314b8c946964a584",
+      "expected_sha256": "6ebd27232793f299bc02a9026c244e1761eef8df0fd7f7ec314b8c946964a584",
+      "hash_match": true
+    }
+  },
+  "checks": {
+    "frozen_models": {
+      "linear_models_loaded": 12,
+      "tree_models_loaded": 12,
+      "all_24_model_hashes_match_stage3c_qc": true,
+      "all_available_feature_lists_exact": true,
+      "models_refit_or_retuned": false,
+      "passed": true
+    },
+    "new_design": {
+      "rows": 512,
+      "unique_parameter_vectors": 512,
+      "old_design_rows_compared": 4096,
+      "old_design_overlap_count": 0,
+      "normalized_duplicate_tolerance": 1e-12,
+      "minimum_normalized_nearest_neighbor_distance_to_old_design": 0.07415020767505923,
+      "median_normalized_nearest_neighbor_distance_to_old_design": 0.19260345551033228,
+      "minimum_normalized_nearest_neighbor_distance_within_new_design": 0.12810334209478283,
+      "median_normalized_nearest_neighbor_distance_within_new_design": 0.3069892319233181,
+      "same_original_vectors_across_all_policies": true,
+      "prior_external_validation_seed_reused": false,
+      "passed": true
+    },
+    "sample_file_roundtrip": {
+      "rows": 512,
+      "columns": 6,
+      "header_order_exact": true,
+      "maximum_absolute_difference": 2.220446049250313e-16,
+      "absolute_tolerance": 1e-15,
+      "numerically_preserved_to_machine_precision": true,
+      "passed": true
+    },
+    "pre_simulation_freeze": {
+      "predictions_rows": 6144,
+      "validation_runs": 512,
+      "policy_outcome_problems": 12,
+      "rows_per_problem": 512,
+      "all_tree_predictions_mapped_to_existing_rule_ids": true,
+      "frozen_rules_total": 90,
+      "frozen_rules_represented_by_new_design": 90,
+      "frozen_rules_not_represented_by_new_design": 0,
+      "minimum_validation_points_per_frozen_rule": 28,
+      "prediction_file_written_before_new_vensim_results": true,
+      "new_vensim_results_read_by_this_script": false,
+      "models_refit_or_retuned": false,
+      "rules_changed": false,
+      "passed": true
+    },
+    "freeze_manifest": {
+      "manifest_file": "Validation_Freeze_Manifest.json",
+      "manifest_sha256": "1fb6c1e2030cf9e017a73ff64cc261d87a89ec35457e2d5a8bee7673f79651ef",
+      "manifest_written_before_any_new_vensim_results": true,
+      "self_hash_intentionally_not_embedded_in_manifest": true,
+      "passed": true
+    }
+  },
+  "outputs": {
+    "Fresh_Validation_Samples.tab": {
+      "size_bytes": 61266,
+      "sha256": "b3a569a6f9df91ef262bffd4ed6586bbc02efdaf9f97f8f7fd75d33eee686802"
+    },
+    "Fresh_Validation_Run_Map.csv": {
+      "size_bytes": 63734,
+      "sha256": "9f61460e857a5e2fee58e0a88586ab249db6646c2d4aafd2240522d8ea620bd2"
+    },
+    "Fresh_Validation_Predictions_Before_Simulation.csv": {
+      "size_bytes": 3322693,
+      "sha256": "9dfd6cca0b07a480c62480d2c32412c5a37f0d60bc200031f7ed61960cf9b9ba"
+    },
+    "Fresh_Validation_Rule_Coverage_Before_Simulation.csv": {
+      "size_bytes": 22836,
+      "sha256": "41aca2a21198e5bc0a2cc35e9060dc71ac0d113400dd06352fd3b7703d80e2b5"
+    },
+    "Fresh_Validation_Design.json": {
+      "size_bytes": 3140,
+      "sha256": "eba2175c47f054bc67c930c0e20886082803857cba91966241e220b67dfb9828"
+    },
+    "Validation_Freeze_Manifest.json": {
+      "size_bytes": 6152,
+      "sha256": "1fb6c1e2030cf9e017a73ff64cc261d87a89ec35457e2d5a8bee7673f79651ef"
+    },
+    "Vensim_Validation_Instructions_FA.txt": {
+      "size_bytes": 2370,
+      "sha256": "6c1110e7c31818eb68e4958c7ec701e39435d53572341920d888738b6e1fee1f"
+    },
+    "Stage_3E_Fresh_Validation_Design_REBUILD.py": {
+      "size_bytes": 35652,
+      "sha256": "dcf12aab8e5ae2d3327e21c63c25a1581022a62f71a23c95b049e7aad8ba88a8"
+    }
+  }
+}

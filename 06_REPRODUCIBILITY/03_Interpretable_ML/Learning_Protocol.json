@@ -1,0 +1,78 @@
+{
+  "phase": "Phase 3 modeling protocol frozen before model fitting",
+  "protocol_version": "3B-PROTOCOL-2.0",
+  "data": {
+    "rows_total": 3072,
+    "policies": [
+      "Policy_Adaptive_Admission_Control",
+      "Policy_Protected_Evaluation",
+      "Policy_Additional_Training_Time"
+    ],
+    "predictors": [
+      "Substitution Erosion Rate",
+      "Capability Recovery Time",
+      "Knowledge Lifetime",
+      "Shortcut Evaluation Effort",
+      "Innovation Maintenance Load",
+      "Knowledge Capacity Gain"
+    ],
+    "targets": [
+      "Target | UCP Time Average Improvement",
+      "Target | HCEC Month 60 Improvement",
+      "Target | VOKB Month 60 Improvement",
+      "Target | AIP Month 60 Improvement"
+    ],
+    "problems": 12,
+    "target_orientation": "Positive always means policy improvement vs Base"
+  },
+  "split": {
+    "group_variable": "Sampling Block",
+    "development_blocks": 410,
+    "internal_test_blocks": 102,
+    "development_rows_per_policy": 820,
+    "internal_test_rows_per_policy": 204,
+    "seed": 20260921,
+    "internal_test_is_untouched_until_final_internal_evaluation": true
+  },
+  "development_resampling": {
+    "method": "5-fold GroupKFold",
+    "group_variable": "Sampling Block",
+    "only_development_data_used": true
+  },
+  "models": {
+    "benchmark": "Median constant prediction computed within each training fold",
+    "linear_model": "Ordinary least squares Linear Regression",
+    "linear_scaling": "StandardScaler fitted within each development training fold; report standardized and raw-scale coefficient interpretations",
+    "tree_model": "Shallow Regression Tree",
+    "tree_hyperparameter_grid": {
+      "max_depth": [
+        1,
+        2,
+        3
+      ],
+      "min_samples_leaf_fraction": [
+        0.05,
+        0.1
+      ]
+    },
+    "tree_selection": "Development-only 5-fold grouped cross-validation; primary metric MAE; one-standard-error rule favoring the simpler tree",
+    "family_selection_before_internal_test": false,
+    "interpret_both_linear_and_tree": true
+  },
+  "metrics": {
+    "primary": "Mean Absolute Error (MAE)",
+    "secondary": [
+      "Root Mean Squared Error (RMSE)",
+      "R-squared",
+      "Median Absolute Error"
+    ],
+    "metrics_evaluated_separately_for_each_policy_target_problem": true
+  },
+  "guardrails": {
+    "no_internal_test_use_for_tree_tuning": true,
+    "no_internal_test_use_for_feature_selection": true,
+    "no_target_transform_selected_from_internal_test": true,
+    "no_policy_outcome_problem_dropped_based_on_internal_test": true,
+    "no_external_validation_used_for_retuning": true
+  }
+}

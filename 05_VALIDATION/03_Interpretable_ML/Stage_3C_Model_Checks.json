@@ -1,0 +1,232 @@
+{
+  "phase": "Phase 3C — Interpretable model training and internal test",
+  "code_version": "3C.2.0-REBUILD",
+  "overall_status": "PASSED",
+  "fatal_error": null,
+  "versions": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "inputs": {
+    "Learning_AB_Data.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\02_Data_Audit\\Stage_3A_Results\\Learning_AB_Data.csv",
+      "size_bytes": 513086,
+      "sha256": "1f2cd2cf629b528f6d8397ee27247fcdc63fc0c9ec9213549ff4fbe14d6d12ab",
+      "expected_sha256": "1f2cd2cf629b528f6d8397ee27247fcdc63fc0c9ec9213549ff4fbe14d6d12ab",
+      "hash_match": true
+    },
+    "Learning_Data_Checks.json": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\02_Data_Audit\\Stage_3A_Results\\Learning_Data_Checks.json",
+      "size_bytes": 6115,
+      "sha256": "cdc5e67eab6f10a34e71d38444a03bff5ac5ba978f494ee49899bea5c193ea8a",
+      "expected_sha256": "cdc5e67eab6f10a34e71d38444a03bff5ac5ba978f494ee49899bea5c193ea8a",
+      "hash_match": true
+    },
+    "Learning_Data_Split.csv": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\03_Grouped_Split\\Stage_3B_Results\\Learning_Data_Split.csv",
+      "size_bytes": 8822,
+      "sha256": "e471fcbca70d32e1ed4a1f4d932ccd46609be1ca5c52daf1d42cd2911498792a",
+      "expected_sha256": "e471fcbca70d32e1ed4a1f4d932ccd46609be1ca5c52daf1d42cd2911498792a",
+      "hash_match": true
+    },
+    "Learning_Protocol.json": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\03_Grouped_Split\\Stage_3B_Results\\Learning_Protocol.json",
+      "size_bytes": 2683,
+      "sha256": "9a6f471e9edec2007a6d382d686ecee53684f3f0ab9b8d4065df97d33d7b267f",
+      "expected_sha256": "9a6f471e9edec2007a6d382d686ecee53684f3f0ab9b8d4065df97d33d7b267f",
+      "hash_match": true
+    },
+    "Stage_3B_Split_Checks.json": {
+      "path": "HISTORICAL_WORKSPACE\\03_Phase3_Interpretable_ML\\03_Grouped_Split\\Stage_3B_Results\\Stage_3B_Split_Checks.json",
+      "size_bytes": 5490,
+      "sha256": "207ec82e079d2416d3fd5e03114022ed7abdb113a10e56efca307efb25d4b3e9",
+      "expected_sha256": "207ec82e079d2416d3fd5e03114022ed7abdb113a10e56efca307efb25d4b3e9",
+      "hash_match": true
+    }
+  },
+  "checks": {
+    "frozen_split_reverified": {
+      "Policy_Adaptive_Admission_Control": {
+        "development_rows": 820,
+        "internal_test_rows": 204,
+        "development_blocks": 410,
+        "internal_test_blocks": 102,
+        "block_overlap": 0
+      },
+      "Policy_Protected_Evaluation": {
+        "development_rows": 820,
+        "internal_test_rows": 204,
+        "development_blocks": 410,
+        "internal_test_blocks": 102,
+        "block_overlap": 0
+      },
+      "Policy_Additional_Training_Time": {
+        "development_rows": 820,
+        "internal_test_rows": 204,
+        "development_blocks": 410,
+        "internal_test_blocks": 102,
+        "block_overlap": 0
+      }
+    },
+    "tree_settings_frozen_before_internal_test": {
+      "passed": true,
+      "selection_manifest_file": "Selected_Tree_Settings_Before_Internal_Test.json",
+      "selection_manifest_sha256": "39aa9abd2ba65e5fdb75332c14c8e4488fcb03ee7535f159deca02fa33b93358",
+      "problems": 12,
+      "internal_test_used_for_tree_tuning": false
+    },
+    "modeling_summary": {
+      "problems_evaluated": 12,
+      "development_rows_per_problem": 820,
+      "internal_test_rows_per_problem": 204,
+      "candidate_models_per_problem": 8,
+      "development_cv_folds": 5,
+      "development_cv_group_variable": "Sampling Block",
+      "tree_settings_selected_before_internal_test": true,
+      "internal_test_used_for_selection_or_tuning": false,
+      "models_evaluated_on_internal_test_per_problem": [
+        "Median Benchmark",
+        "Linear Regression",
+        "Regression Tree"
+      ],
+      "single_model_family_winner_declared": false,
+      "saved_interpretable_models": 24
+    }
+  },
+  "outputs": {
+    "Learning_Candidate_CV_Performance.csv": {
+      "size_bytes": 20192,
+      "sha256": "50cb57d964fad01b225c05c06e0588937d71fd8716182623efa5f420a7b55602"
+    },
+    "Learning_CV_Fold_Performance.csv": {
+      "size_bytes": 89309,
+      "sha256": "ddc5f6a008c5305ea6c7d04c4505297e69abe2e9f36fd37452135425cc2514ba"
+    },
+    "Selected_Tree_Settings_Before_Internal_Test.json": {
+      "size_bytes": 5657,
+      "sha256": "39aa9abd2ba65e5fdb75332c14c8e4488fcb03ee7535f159deca02fa33b93358"
+    },
+    "Learning_Model_Performance.csv": {
+      "size_bytes": 6386,
+      "sha256": "23746f7d7f46dcacb338fd832da908457286d331135d742e2a4597b11b1c31c4"
+    },
+    "Learning_Test_Predictions.csv": {
+      "size_bytes": 374070,
+      "sha256": "104b8b157719eaef1db062bec78ae0336815f616f530f00e6c26a5e4fcc3ba6e"
+    },
+    "Linear_Coefficients.csv": {
+      "size_bytes": 13694,
+      "sha256": "ff96c9934606612031e9145492f02848e2e608eeb17e1a78f74d2ff04e752186"
+    },
+    "Stage_3C_Report_FA.txt": {
+      "size_bytes": 1774,
+      "sha256": "bcc9e0f3f1aa63ea31d206559fe1eb11974ef35bbd31ddb4fd02b9b51492bcb4"
+    },
+    "Stage_3C_Model_Training_REBUILD.py": {
+      "size_bytes": 30819,
+      "sha256": "bf1c241acc38b82f67e27aba8cf507915d64e7486c6dfb5c33ef2a60eb8f8126"
+    },
+    "Models": {
+      "Adaptive_Admission_Control_UCP_Time_Average_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "ec039ae4a9e7c801def284ac060f95eff025646af4daa86c2c2f0312cafdd9ef"
+      },
+      "Adaptive_Admission_Control_UCP_Time_Average_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2641,
+        "sha256": "1f02abd02828b79907e4ead21849d68780b5d4a99112dad79471529898c2d8de"
+      },
+      "Adaptive_Admission_Control_HCEC_Month_60_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "26cc4e1746f56f5344e45569eb699ec931185a4f0047a3e59f86cbf3d4c79cf8"
+      },
+      "Adaptive_Admission_Control_HCEC_Month_60_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2497,
+        "sha256": "613b5b7330fe0d3006dbb8d2cec2725b30557ae33ee4c930683639b90b622e62"
+      },
+      "Adaptive_Admission_Control_VOKB_Month_60_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "2a11d38584ad9ca0d5c0baf235f3888b56d0469db633bcc5560c06adfd0973e3"
+      },
+      "Adaptive_Admission_Control_VOKB_Month_60_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2497,
+        "sha256": "a055c94bea3250a230eee24de0e64c17df7f983c4297c0caf17c88861d30a459"
+      },
+      "Adaptive_Admission_Control_AIP_Month_60_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "d8398a9873c55fc75d7f19553a9bdfc832e6b03bead08064b875bc0a88d2086f"
+      },
+      "Adaptive_Admission_Control_AIP_Month_60_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2353,
+        "sha256": "022dc8d3359f01f3a1d4b0fbf365503edc90cb8501be7e66a57e83512444a2d4"
+      },
+      "Protected_Evaluation_UCP_Time_Average_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "fa7d0cf8dac37e5a91a56ec97aa6607e9e3624228d7fe1bae862e8d11fa4824b"
+      },
+      "Protected_Evaluation_UCP_Time_Average_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2641,
+        "sha256": "7d0f8f92468e6b14aa474192f541370691dd8d336007a58db9eba3273ae8721a"
+      },
+      "Protected_Evaluation_HCEC_Month_60_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "fc22e6e7c8a7105826a36f94c9b515e64803f374b180ff8ce53f6d05f6c1a545"
+      },
+      "Protected_Evaluation_HCEC_Month_60_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2641,
+        "sha256": "366285555e7824c9a43fad05f0e27151f6c2236a1278f5e45111f8eda9a474e9"
+      },
+      "Protected_Evaluation_VOKB_Month_60_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "ae0984e57ef80d471a1c073f36b2bc758c99b9c5b44ec8a14a16910f40f99bd8"
+      },
+      "Protected_Evaluation_VOKB_Month_60_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2497,
+        "sha256": "252c5d2f215eaa545d0796d40b39053734b69ca433324a4ade702aab7db43b8b"
+      },
+      "Protected_Evaluation_AIP_Month_60_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "efa9fddd73ae17a27a5ec6e6eae18be07443457656b77cdaa02d5b64fa4a473d"
+      },
+      "Protected_Evaluation_AIP_Month_60_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2497,
+        "sha256": "cf1389e8a5d92d0b85a6cef5a69b030897392eef8a1247f38bbd6166af8a0968"
+      },
+      "Additional_Training_Time_UCP_Time_Average_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "1120ce58ec2752696d8a4681d44925248ddd266540d73397362b3e289a2ac8a5"
+      },
+      "Additional_Training_Time_UCP_Time_Average_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2641,
+        "sha256": "a26ac0a17478c9055693f551d8999cd348239b08c28939ae4f3ab31d77dc854b"
+      },
+      "Additional_Training_Time_HCEC_Month_60_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "7aa73a3862674c2c0a8bb5031ff59b679ced9d942f48048804df9c0502cb7e56"
+      },
+      "Additional_Training_Time_HCEC_Month_60_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2641,
+        "sha256": "864ef472a3e4cdabd97eac789b45f6f1a3c60201dc72048f38594747f85cd5aa"
+      },
+      "Additional_Training_Time_VOKB_Month_60_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "f3c9f7c8cf429b94a44a62ce6e83de3b7137e994d649b74a841f2573af8d779c"
+      },
+      "Additional_Training_Time_VOKB_Month_60_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2641,
+        "sha256": "bf47c2062369860ff7cf5aa05b8414ef759d194acf575bb41b37468ff99d24fc"
+      },
+      "Additional_Training_Time_AIP_Month_60_Improvement_Linear_Regression.joblib": {
+        "size_bytes": 1697,
+        "sha256": "da130b38d69dce3f6859a2926b8b359a31372d30216785eda8b9b94e02e186fd"
+      },
+      "Additional_Training_Time_AIP_Month_60_Improvement_Regression_Tree.joblib": {
+        "size_bytes": 2641,
+        "sha256": "65db1b5d562704aafd6653c9cca32d974d310b00a85cc9fc40335d26da12a9bd"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Policy,Subset,Valid N,No Metric Worse and At Least One Better N,No Metric Worse and At Least One Better Share Percent,Tradeoff Better and Worse N,Tradeoff Better and Worse Share Percent,No Metric Better and At Least One Worse N,No Metric Better and At Least One Worse Share Percent,All Four Metrics Numerically Negligible N,All Four Metrics Numerically Negligible Share Percent
+Policy_Adaptive_Admission_Control,A_512,512,442,86.328125,45,8.7890625,1,0.1953125,24,4.6875
+Policy_Protected_Evaluation,A_512,512,0,0,466,91.015625,0,0,46,8.984375
+Policy_Additional_Training_Time,A_512,512,0,0,68,13.28125,444,86.71875,0,0

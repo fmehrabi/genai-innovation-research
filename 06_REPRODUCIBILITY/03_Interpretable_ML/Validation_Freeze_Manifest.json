@@ -1,0 +1,79 @@
+{
+  "freeze_point": "BEFORE any fresh Vensim external-validation output is read",
+  "code_version": "3E.2.0-REBUILD",
+  "fresh_validation_seed": 20261001,
+  "prohibited_old_validation_seed": 20260922,
+  "validation_parameter_vectors": 512,
+  "planned_vensim_statuses": 4,
+  "planned_total_new_vensim_runs": 2048,
+  "files": {
+    "Fresh_Validation_Samples.tab": {
+      "size_bytes": 61266,
+      "sha256": "b3a569a6f9df91ef262bffd4ed6586bbc02efdaf9f97f8f7fd75d33eee686802"
+    },
+    "Fresh_Validation_Run_Map.csv": {
+      "size_bytes": 63734,
+      "sha256": "9f61460e857a5e2fee58e0a88586ab249db6646c2d4aafd2240522d8ea620bd2"
+    },
+    "Fresh_Validation_Predictions_Before_Simulation.csv": {
+      "size_bytes": 3322693,
+      "sha256": "9dfd6cca0b07a480c62480d2c32412c5a37f0d60bc200031f7ed61960cf9b9ba"
+    },
+    "Fresh_Validation_Rule_Coverage_Before_Simulation.csv": {
+      "size_bytes": 22836,
+      "sha256": "41aca2a21198e5bc0a2cc35e9060dc71ac0d113400dd06352fd3b7703d80e2b5"
+    },
+    "Fresh_Validation_Design.json": {
+      "size_bytes": 3140,
+      "sha256": "eba2175c47f054bc67c930c0e20886082803857cba91966241e220b67dfb9828"
+    },
+    "Vensim_Validation_Instructions_FA.txt": {
+      "size_bytes": 2370,
+      "sha256": "6c1110e7c31818eb68e4958c7ec701e39435d53572341920d888738b6e1fee1f"
+    },
+    "Stage_3E_Fresh_Validation_Design_REBUILD.py": {
+      "size_bytes": 35652,
+      "sha256": "dcf12aab8e5ae2d3327e21c63c25a1581022a62f71a23c95b049e7aad8ba88a8"
+    }
+  },
+  "frozen_stage3c_models": {
+    "Adaptive_Admission_Control_AIP_Month_60_Improvement_Linear_Regression.joblib": "d8398a9873c55fc75d7f19553a9bdfc832e6b03bead08064b875bc0a88d2086f",
+    "Adaptive_Admission_Control_AIP_Month_60_Improvement_Regression_Tree.joblib": "022dc8d3359f01f3a1d4b0fbf365503edc90cb8501be7e66a57e83512444a2d4",
+    "Adaptive_Admission_Control_HCEC_Month_60_Improvement_Linear_Regression.joblib": "26cc4e1746f56f5344e45569eb699ec931185a4f0047a3e59f86cbf3d4c79cf8",
+    "Adaptive_Admission_Control_HCEC_Month_60_Improvement_Regression_Tree.joblib": "613b5b7330fe0d3006dbb8d2cec2725b30557ae33ee4c930683639b90b622e62",
+    "Adaptive_Admission_Control_UCP_Time_Average_Improvement_Linear_Regression.joblib": "ec039ae4a9e7c801def284ac060f95eff025646af4daa86c2c2f0312cafdd9ef",
+    "Adaptive_Admission_Control_UCP_Time_Average_Improvement_Regression_Tree.joblib": "1f02abd02828b79907e4ead21849d68780b5d4a99112dad79471529898c2d8de",
+    "Adaptive_Admission_Control_VOKB_Month_60_Improvement_Linear_Regression.joblib": "2a11d38584ad9ca0d5c0baf235f3888b56d0469db633bcc5560c06adfd0973e3",
+    "Adaptive_Admission_Control_VOKB_Month_60_Improvement_Regression_Tree.joblib": "a055c94bea3250a230eee24de0e64c17df7f983c4297c0caf17c88861d30a459",
+    "Additional_Training_Time_AIP_Month_60_Improvement_Linear_Regression.joblib": "da130b38d69dce3f6859a2926b8b359a31372d30216785eda8b9b94e02e186fd",
+    "Additional_Training_Time_AIP_Month_60_Improvement_Regression_Tree.joblib": "65db1b5d562704aafd6653c9cca32d974d310b00a85cc9fc40335d26da12a9bd",
+    "Additional_Training_Time_HCEC_Month_60_Improvement_Linear_Regression.joblib": "7aa73a3862674c2c0a8bb5031ff59b679ced9d942f48048804df9c0502cb7e56",
+    "Additional_Training_Time_HCEC_Month_60_Improvement_Regression_Tree.joblib": "864ef472a3e4cdabd97eac789b45f6f1a3c60201dc72048f38594747f85cd5aa",
+    "Additional_Training_Time_UCP_Time_Average_Improvement_Linear_Regression.joblib": "1120ce58ec2752696d8a4681d44925248ddd266540d73397362b3e289a2ac8a5",
+    "Additional_Training_Time_UCP_Time_Average_Improvement_Regression_Tree.joblib": "a26ac0a17478c9055693f551d8999cd348239b08c28939ae4f3ab31d77dc854b",
+    "Additional_Training_Time_VOKB_Month_60_Improvement_Linear_Regression.joblib": "f3c9f7c8cf429b94a44a62ce6e83de3b7137e994d649b74a841f2573af8d779c",
+    "Additional_Training_Time_VOKB_Month_60_Improvement_Regression_Tree.joblib": "bf47c2062369860ff7cf5aa05b8414ef759d194acf575bb41b37468ff99d24fc",
+    "Protected_Evaluation_AIP_Month_60_Improvement_Linear_Regression.joblib": "efa9fddd73ae17a27a5ec6e6eae18be07443457656b77cdaa02d5b64fa4a473d",
+    "Protected_Evaluation_AIP_Month_60_Improvement_Regression_Tree.joblib": "cf1389e8a5d92d0b85a6cef5a69b030897392eef8a1247f38bbd6166af8a0968",
+    "Protected_Evaluation_HCEC_Month_60_Improvement_Linear_Regression.joblib": "fc22e6e7c8a7105826a36f94c9b515e64803f374b180ff8ce53f6d05f6c1a545",
+    "Protected_Evaluation_HCEC_Month_60_Improvement_Regression_Tree.joblib": "366285555e7824c9a43fad05f0e27151f6c2236a1278f5e45111f8eda9a474e9",
+    "Protected_Evaluation_UCP_Time_Average_Improvement_Linear_Regression.joblib": "fa7d0cf8dac37e5a91a56ec97aa6607e9e3624228d7fe1bae862e8d11fa4824b",
+    "Protected_Evaluation_UCP_Time_Average_Improvement_Regression_Tree.joblib": "7d0f8f92468e6b14aa474192f541370691dd8d336007a58db9eba3273ae8721a",
+    "Protected_Evaluation_VOKB_Month_60_Improvement_Linear_Regression.joblib": "ae0984e57ef80d471a1c073f36b2bc758c99b9c5b44ec8a14a16910f40f99bd8",
+    "Protected_Evaluation_VOKB_Month_60_Improvement_Regression_Tree.joblib": "252c5d2f215eaa545d0796d40b39053734b69ca433324a4ade702aab7db43b8b"
+  },
+  "frozen_stage3d_artifacts": {
+    "Model_Performance_Comparison.csv": "5ac82e6b04e75ba18a7a8a67bc9fb34052c1fcf6779270e58c282f867f770aa6",
+    "Linear_Effect_Summary.csv": "3defca241263e45fc82b7669dde703f39ed4d1a78f6d2dfa98134ddb5fdfb5fd",
+    "Tree_Conditional_Rules.csv": "83de0826b7036cc5d28bfaa9b5bae596b77c69aa7600685a154d91a506730a29",
+    "Rule_Cross_Outcome_Context.csv": "9a5844e7a40f36ec7187fd0eb4183a48e42f4c4130d4f4a2648d00fee5588e80",
+    "Model_Stability_Summary.csv": "6ebd27232793f299bc02a9026c244e1761eef8df0fd7f7ec314b8c946964a584",
+    "Stage_3D_Interpretation_Checks.json": "3fd78fc7ec2e79f5e732852c3b2ad2e99868fc122f505100cd044be9c03b6fd9"
+  },
+  "guardrails": {
+    "models_must_not_be_refit_after_external_results": true,
+    "hyperparameters_must_not_be_retuned_after_external_results": true,
+    "rules_must_not_be_modified_after_external_results": true,
+    "validation_sample_must_not_be_replaced_after_external_results": true
+  }
+}

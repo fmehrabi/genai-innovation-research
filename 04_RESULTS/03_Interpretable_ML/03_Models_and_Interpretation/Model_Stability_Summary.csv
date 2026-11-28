@@ -1,0 +1,73 @@
+Policy,Target,Predictor,Linear Positive Coefficient Folds N,Linear Negative Coefficient Folds N,Linear Standardized Coefficient Minimum,Linear Standardized Coefficient Median,Linear Standardized Coefficient Maximum,Linear Sign Stable Across 5 Folds,Tree Used in Folds N,Tree Root Feature in Folds N,Tree Split Threshold Count,Tree Split Threshold Minimum,Tree Split Threshold Median,Tree Split Threshold Maximum
+Policy_Adaptive_Admission_Control,Target | UCP Time Average Improvement,Substitution Erosion Rate,5,0,9.411980663764009,10.03935249432402,10.395728010591979,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | UCP Time Average Improvement,Capability Recovery Time,5,0,6.104571966495191,6.465622257617465,8.005422988098621,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | UCP Time Average Improvement,Knowledge Lifetime,0,5,-3.643693854530765,-2.432922125410705,-2.099074568868871,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | UCP Time Average Improvement,Shortcut Evaluation Effort,5,0,17.9558236404958,19.49013717777761,19.827236738842547,True,5,0,14,0.28557848930358887,0.35997749865055084,0.4252540022134781
+Policy_Adaptive_Admission_Control,Target | UCP Time Average Improvement,Innovation Maintenance Load,2,3,-0.3633845983527686,-0.07714684569989316,0.6728700176977194,False,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | UCP Time Average Improvement,Knowledge Capacity Gain,0,5,-42.98944658726358,-42.44079762931223,-41.39320370770488,True,5,5,21,0.3074540048837662,0.436055988073349,0.6399340033531189
+Policy_Adaptive_Admission_Control,Target | HCEC Month 60 Improvement,Substitution Erosion Rate,5,0,5.623764788466619,5.770100875012496,5.805673560837484,True,5,0,6,0.7028490006923676,0.7041065096855164,0.7221480011940002
+Policy_Adaptive_Admission_Control,Target | HCEC Month 60 Improvement,Capability Recovery Time,5,0,3.1808961641191016,3.2493941444950396,3.425614931798181,True,1,0,1,0.48244398832321167,0.48244398832321167,0.48244398832321167
+Policy_Adaptive_Admission_Control,Target | HCEC Month 60 Improvement,Knowledge Lifetime,0,5,-0.9401878890866486,-0.7389860463640229,-0.6833614306024274,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | HCEC Month 60 Improvement,Shortcut Evaluation Effort,5,0,4.456813154460448,4.584859646423419,4.786312264727349,True,5,0,9,0.3305169939994812,0.355323001742363,0.3763840049505234
+Policy_Adaptive_Admission_Control,Target | HCEC Month 60 Improvement,Innovation Maintenance Load,5,0,0.015125369432268138,0.0510789019817155,0.2630279079595703,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | HCEC Month 60 Improvement,Knowledge Capacity Gain,0,5,-13.03745446094488,-12.972488130666648,-12.893036298691632,True,5,5,16,0.38166549801826477,0.6108722537755966,0.6834844946861267
+Policy_Adaptive_Admission_Control,Target | VOKB Month 60 Improvement,Substitution Erosion Rate,5,0,0.13021831232244976,0.13356249373902304,0.1351615081667537,True,5,0,10,0.6502725183963776,0.7348805069923401,0.7630565166473389
+Policy_Adaptive_Admission_Control,Target | VOKB Month 60 Improvement,Capability Recovery Time,5,0,0.051631918072417966,0.05209641774780453,0.056790407976432075,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | VOKB Month 60 Improvement,Knowledge Lifetime,5,0,0.011089611135924854,0.018872304055785043,0.02305766329397998,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | VOKB Month 60 Improvement,Shortcut Evaluation Effort,5,0,0.20271363154163066,0.20531189056811003,0.21324969671786098,True,5,5,10,0.2782514989376068,0.3321707546710968,0.39143601059913635
+Policy_Adaptive_Admission_Control,Target | VOKB Month 60 Improvement,Innovation Maintenance Load,0,5,-0.02738778486037908,-0.02399439638672494,-0.01439216512208017,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | VOKB Month 60 Improvement,Knowledge Capacity Gain,0,5,-0.15673369344402946,-0.15149167333466004,-0.1504371250134537,True,5,0,9,0.5465084910392761,0.5632214844226837,0.6099615097045898
+Policy_Adaptive_Admission_Control,Target | AIP Month 60 Improvement,Substitution Erosion Rate,5,0,0.5421953888921552,0.5516638826936876,0.6018599062544328,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | AIP Month 60 Improvement,Capability Recovery Time,5,0,0.3884712979957442,0.44315511467528085,0.4611264210459807,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | AIP Month 60 Improvement,Knowledge Lifetime,0,5,-0.09318021243264386,-0.036647286101821885,-0.0018775344868302013,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | AIP Month 60 Improvement,Shortcut Evaluation Effort,5,0,0.7782409441904974,0.8162185188345917,0.8470048325449674,True,0,0,0,,,
+Policy_Adaptive_Admission_Control,Target | AIP Month 60 Improvement,Innovation Maintenance Load,0,5,-1.308313129798864,-1.2835666632972895,-1.1770578267734475,True,5,0,5,0.45608951151371,0.4668485075235367,0.46697700023651123
+Policy_Adaptive_Admission_Control,Target | AIP Month 60 Improvement,Knowledge Capacity Gain,0,5,-3.095353261858815,-3.0467376706661153,-2.988369421059618,True,5,5,22,0.42940400540828705,0.5721844881772995,0.7049640119075775
+Policy_Protected_Evaluation,Target | UCP Time Average Improvement,Substitution Erosion Rate,5,0,2.8341944109027155,3.3745103668717324,3.9512089231630947,True,4,0,4,0.7185844779014587,0.7460435181856155,0.7687995135784149
+Policy_Protected_Evaluation,Target | UCP Time Average Improvement,Capability Recovery Time,0,5,-2.9919904847372774,-2.679426799552356,-2.2965507695027245,True,0,0,0,,,
+Policy_Protected_Evaluation,Target | UCP Time Average Improvement,Knowledge Lifetime,5,0,0.561842076186597,1.4783825389946146,1.8565727018948652,True,0,0,0,,,
+Policy_Protected_Evaluation,Target | UCP Time Average Improvement,Shortcut Evaluation Effort,5,0,7.791392129891024,8.478262051884778,8.940175879798034,True,5,0,6,0.3593614995479584,0.3866557478904724,0.42392249405384064
+Policy_Protected_Evaluation,Target | UCP Time Average Improvement,Innovation Maintenance Load,1,4,-0.8649222509010241,-0.3928958734885699,0.06719928683333531,False,0,0,0,,,
+Policy_Protected_Evaluation,Target | UCP Time Average Improvement,Knowledge Capacity Gain,5,0,33.79057466597611,34.43762265732722,34.95675852128416,True,5,5,25,0.37332549691200256,0.546312004327774,0.6566550135612488
+Policy_Protected_Evaluation,Target | HCEC Month 60 Improvement,Substitution Erosion Rate,5,0,3.8997666644034243,4.04922799437058,4.074162626966914,True,5,0,6,0.6991859972476959,0.7028490006923676,0.7758899927139282
+Policy_Protected_Evaluation,Target | HCEC Month 60 Improvement,Capability Recovery Time,5,0,1.9389037949664907,2.010167967524975,2.2180706204509244,True,2,0,2,0.6127499938011169,0.6127499938011169,0.6127499938011169
+Policy_Protected_Evaluation,Target | HCEC Month 60 Improvement,Knowledge Lifetime,0,5,-0.7455803269101522,-0.5600378377296551,-0.5461648976529454,True,0,0,0,,,
+Policy_Protected_Evaluation,Target | HCEC Month 60 Improvement,Shortcut Evaluation Effort,5,0,3.905953250944462,4.020676915077801,4.20165710316286,True,5,0,12,0.2881399989128113,0.36923349648714066,0.4121890068054199
+Policy_Protected_Evaluation,Target | HCEC Month 60 Improvement,Innovation Maintenance Load,5,0,0.0066486324113183455,0.021315972356309165,0.1829778281616652,True,0,0,0,,,
+Policy_Protected_Evaluation,Target | HCEC Month 60 Improvement,Knowledge Capacity Gain,0,5,-9.90828658197374,-9.819811920878,-9.750608049207857,True,5,5,15,0.47932150959968567,0.5748439729213715,0.6197094917297363
+Policy_Protected_Evaluation,Target | VOKB Month 60 Improvement,Substitution Erosion Rate,5,0,0.07405888973573546,0.07694361478459684,0.0781577708714945,True,5,0,10,0.6964355111122131,0.7084637433290482,0.7930970191955566
+Policy_Protected_Evaluation,Target | VOKB Month 60 Improvement,Capability Recovery Time,5,0,0.021405559193663663,0.022561379605255123,0.026839743370836302,True,0,0,0,,,
+Policy_Protected_Evaluation,Target | VOKB Month 60 Improvement,Knowledge Lifetime,5,0,0.002828470453399911,0.009095120840524787,0.011974445481713312,True,0,0,0,,,
+Policy_Protected_Evaluation,Target | VOKB Month 60 Improvement,Shortcut Evaluation Effort,5,0,0.13278106957948885,0.13695804361835937,0.14228825326284555,True,5,5,10,0.28518249094486237,0.33760450035333633,0.39143601059913635
+Policy_Protected_Evaluation,Target | VOKB Month 60 Improvement,Innovation Maintenance Load,0,5,-0.015503833326212213,-0.013127004370726239,-0.006027294156176175,True,0,0,0,,,
+Policy_Protected_Evaluation,Target | VOKB Month 60 Improvement,Knowledge Capacity Gain,0,5,-0.10512971132463893,-0.10022223373897234,-0.09943216085689248,True,5,0,11,0.5104489922523499,0.5353965163230896,0.6117829978466034
+Policy_Protected_Evaluation,Target | AIP Month 60 Improvement,Substitution Erosion Rate,5,0,0.37929774650627035,0.39514430261580874,0.4112522773182447,True,0,0,0,,,
+Policy_Protected_Evaluation,Target | AIP Month 60 Improvement,Capability Recovery Time,5,0,0.27715064973528547,0.2781832750887474,0.2930849866971442,True,0,0,0,,,
+Policy_Protected_Evaluation,Target | AIP Month 60 Improvement,Knowledge Lifetime,0,5,-0.0814382315047386,-0.05271458305149879,-0.03720922342988156,True,0,0,0,,,
+Policy_Protected_Evaluation,Target | AIP Month 60 Improvement,Shortcut Evaluation Effort,5,0,0.6696372966925901,0.6811220719915976,0.7093234352209912,True,5,0,8,0.28944049775600433,0.357831247150898,0.3801349997520447
+Policy_Protected_Evaluation,Target | AIP Month 60 Improvement,Innovation Maintenance Load,0,5,-0.6267668622330863,-0.6140720826598379,-0.5656914037129388,True,5,0,5,0.4576665014028549,0.4637245088815689,0.46697700023651123
+Policy_Protected_Evaluation,Target | AIP Month 60 Improvement,Knowledge Capacity Gain,0,5,-2.015941638573607,-1.998902079631163,-1.9689833683599152,True,5,5,17,0.4028884917497635,0.6051575243473053,0.6871619820594788
+Policy_Additional_Training_Time,Target | UCP Time Average Improvement,Substitution Erosion Rate,0,5,-5.1787552141028526,-4.845687550596379,-4.720036430732807,True,3,0,4,0.5330590009689331,0.6645369976758957,0.7483344972133636
+Policy_Additional_Training_Time,Target | UCP Time Average Improvement,Capability Recovery Time,0,5,-2.5176642677304137,-2.418476845799897,-2.2877556549038442,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | UCP Time Average Improvement,Knowledge Lifetime,5,0,0.5597449889702113,0.5751599612313099,0.6397348464006736,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | UCP Time Average Improvement,Shortcut Evaluation Effort,0,5,-12.772378134453753,-12.643871993558514,-12.353316305092974,True,5,5,21,0.24915049970149994,0.3439825028181076,0.45372799038887024
+Policy_Additional_Training_Time,Target | UCP Time Average Improvement,Innovation Maintenance Load,2,3,-0.3241890919514876,-0.1776832790789014,0.012879358883009118,False,0,0,0,,,
+Policy_Additional_Training_Time,Target | UCP Time Average Improvement,Knowledge Capacity Gain,5,0,8.11735928130256,8.264504008416452,8.379857093021457,True,5,0,10,0.3984359949827194,0.49351225793361664,0.5632214844226837
+Policy_Additional_Training_Time,Target | HCEC Month 60 Improvement,Substitution Erosion Rate,0,5,-1.153855986680253,-1.1286365496267556,-0.9348574539004382,True,5,0,5,0.7644999921321869,0.7644999921321869,0.7894734740257263
+Policy_Additional_Training_Time,Target | HCEC Month 60 Improvement,Capability Recovery Time,0,5,-0.8308250086296085,-0.7393033762250876,-0.5514652257729993,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | HCEC Month 60 Improvement,Knowledge Lifetime,0,5,-0.459631896367553,-0.29248181864161127,-0.24189642544856005,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | HCEC Month 60 Improvement,Shortcut Evaluation Effort,0,5,-0.5127881659600255,-0.40783089428730873,-0.29567596874140467,True,5,0,15,0.32720449566841125,0.36043649911880493,0.4134939908981323
+Policy_Additional_Training_Time,Target | HCEC Month 60 Improvement,Innovation Maintenance Load,3,2,-0.0354087721220413,0.01418799905468543,0.1616235976373554,False,0,0,0,,,
+Policy_Additional_Training_Time,Target | HCEC Month 60 Improvement,Knowledge Capacity Gain,0,5,-4.949890703226321,-4.872377489083088,-4.721686087777511,True,5,5,15,0.34206949174404144,0.4442625045776367,0.5868834853172302
+Policy_Additional_Training_Time,Target | VOKB Month 60 Improvement,Substitution Erosion Rate,0,5,-0.03602410610679172,-0.032537537486256665,-0.029178993631516697,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | VOKB Month 60 Improvement,Capability Recovery Time,0,5,-0.008665654546143958,-0.005858724860861061,-0.003462748668519283,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | VOKB Month 60 Improvement,Knowledge Lifetime,0,5,-0.07929610458666343,-0.07442299341923149,-0.07210202599626378,True,5,0,8,0.41338299214839935,0.506316751241684,0.5610069930553436
+Policy_Additional_Training_Time,Target | VOKB Month 60 Improvement,Shortcut Evaluation Effort,0,5,-0.0771346162669366,-0.07403901634980557,-0.07052016816685136,True,5,0,8,0.27682100236415863,0.3707582503557205,0.3791254907846451
+Policy_Additional_Training_Time,Target | VOKB Month 60 Improvement,Innovation Maintenance Load,5,0,0.013839999385005842,0.01424530217556365,0.02001713964457797,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | VOKB Month 60 Improvement,Knowledge Capacity Gain,0,5,-0.21211497796650497,-0.2097518627704268,-0.2065266379596955,True,5,5,19,0.35285599529743195,0.5104489922523499,0.6281654834747314
+Policy_Additional_Training_Time,Target | AIP Month 60 Improvement,Substitution Erosion Rate,0,5,-0.05595787045468458,-0.040455623374488416,-0.016227084846571423,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | AIP Month 60 Improvement,Capability Recovery Time,5,0,0.06614554319957489,0.07868768927630887,0.08848195915362034,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | AIP Month 60 Improvement,Knowledge Lifetime,0,5,-0.17903243010421466,-0.15622246719359778,-0.11518770689635863,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | AIP Month 60 Improvement,Shortcut Evaluation Effort,0,5,-0.13193976864903456,-0.10499059447285827,-0.06404668950616461,True,0,0,0,,,
+Policy_Additional_Training_Time,Target | AIP Month 60 Improvement,Innovation Maintenance Load,5,0,0.6635163626908568,0.6913983398805398,0.7380322446305229,True,5,0,11,0.3939889967441559,0.48658300936222076,0.5326260030269623
+Policy_Additional_Training_Time,Target | AIP Month 60 Improvement,Knowledge Capacity Gain,0,5,-1.8351320139777967,-1.8065498041562087,-1.7862981958369606,True,5,5,24,0.34206949174404144,0.5167072415351868,0.6642704904079437

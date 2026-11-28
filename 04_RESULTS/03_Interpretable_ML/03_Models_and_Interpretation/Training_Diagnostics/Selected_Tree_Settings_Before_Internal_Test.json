@@ -1,0 +1,130 @@
+{
+  "phase": "Tree settings frozen before internal-test evaluation",
+  "code_version": "3C.2.0-REBUILD",
+  "primary_metric": "MAE",
+  "development_only": true,
+  "cross_validation": "5-fold GroupKFold by Sampling Block",
+  "selection_rule": "One-standard-error rule within tree family; prefer smaller max_depth, then larger min_samples_leaf fraction",
+  "problems": {
+    "Policy_Adaptive_Admission_Control || Target | UCP Time Average Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.05,
+      "Best Mean MAE": 15.528892859548979,
+      "Best Mean MAE SE": 0.5960777772912831,
+      "One-SE Threshold": 16.12497063684026,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.05,
+      "Selected CV Mean MAE": 15.528892859548979
+    },
+    "Policy_Adaptive_Admission_Control || Target | HCEC Month 60 Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.1,
+      "Best Mean MAE": 5.929964463154376,
+      "Best Mean MAE SE": 0.13032003029305256,
+      "One-SE Threshold": 6.060284493447429,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.1,
+      "Selected CV Mean MAE": 5.929964463154376
+    },
+    "Policy_Adaptive_Admission_Control || Target | VOKB Month 60 Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.05,
+      "Best Mean MAE": 0.1439848025149594,
+      "Best Mean MAE SE": 0.004012291606607031,
+      "One-SE Threshold": 0.14799709412156645,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.1,
+      "Selected CV Mean MAE": 0.1470874392741864
+    },
+    "Policy_Adaptive_Admission_Control || Target | AIP Month 60 Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.05,
+      "Best Mean MAE": 1.254999302453133,
+      "Best Mean MAE SE": 0.0378610574444796,
+      "One-SE Threshold": 1.2928603598976125,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.1,
+      "Selected CV Mean MAE": 1.2776072974594528
+    },
+    "Policy_Protected_Evaluation || Target | UCP Time Average Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.05,
+      "Best Mean MAE": 9.034086830678135,
+      "Best Mean MAE SE": 0.2916585982776138,
+      "One-SE Threshold": 9.325745428955749,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.05,
+      "Selected CV Mean MAE": 9.034086830678135
+    },
+    "Policy_Protected_Evaluation || Target | HCEC Month 60 Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.05,
+      "Best Mean MAE": 4.407080078403631,
+      "Best Mean MAE SE": 0.12123987801192024,
+      "One-SE Threshold": 4.528319956415551,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.05,
+      "Selected CV Mean MAE": 4.407080078403631
+    },
+    "Policy_Protected_Evaluation || Target | VOKB Month 60 Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.05,
+      "Best Mean MAE": 0.08652899374053616,
+      "Best Mean MAE SE": 0.004569983209011449,
+      "One-SE Threshold": 0.0910989769495476,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.1,
+      "Selected CV Mean MAE": 0.08981932199600318
+    },
+    "Policy_Protected_Evaluation || Target | AIP Month 60 Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.05,
+      "Best Mean MAE": 0.8560312765502196,
+      "Best Mean MAE SE": 0.026968576807665068,
+      "One-SE Threshold": 0.8829998533578847,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.1,
+      "Selected CV Mean MAE": 0.8716962534828785
+    },
+    "Policy_Additional_Training_Time || Target | UCP Time Average Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.05,
+      "Best Mean MAE": 6.799558307085761,
+      "Best Mean MAE SE": 0.1370348804361482,
+      "One-SE Threshold": 6.9365931875219085,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.05,
+      "Selected CV Mean MAE": 6.799558307085761
+    },
+    "Policy_Additional_Training_Time || Target | HCEC Month 60 Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.05,
+      "Best Mean MAE": 2.7197563279022385,
+      "Best Mean MAE SE": 0.07866418262333238,
+      "One-SE Threshold": 2.798420510525571,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.05,
+      "Selected CV Mean MAE": 2.7197563279022385
+    },
+    "Policy_Additional_Training_Time || Target | VOKB Month 60 Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.1,
+      "Best Mean MAE": 0.09749632602443926,
+      "Best Mean MAE SE": 0.0027175135744284223,
+      "One-SE Threshold": 0.10021383959886769,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.1,
+      "Selected CV Mean MAE": 0.09749632602443926
+    },
+    "Policy_Additional_Training_Time || Target | AIP Month 60 Improvement": {
+      "Best Mean MAE Depth": 3,
+      "Best Mean MAE Min Leaf Fraction": 0.05,
+      "Best Mean MAE": 0.7639456602946308,
+      "Best Mean MAE SE": 0.015759525332961273,
+      "One-SE Threshold": 0.7797051856275922,
+      "Selected Max Depth": 3,
+      "Selected Min Samples Leaf Fraction": 0.05,
+      "Selected CV Mean MAE": 0.7639456602946308
+    }
+  }
+}

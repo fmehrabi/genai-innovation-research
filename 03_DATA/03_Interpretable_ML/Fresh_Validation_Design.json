@@ -1,0 +1,93 @@
+{
+  "phase": "Phase 3E — Fresh external validation design",
+  "code_version": "3E.2.0-REBUILD",
+  "freeze_timing": "Generated after Stage 3D freeze and before any fresh Vensim external-validation output is read.",
+  "generator": {
+    "type": "scrambled Sobol low-discrepancy sequence",
+    "implementation": "scipy.stats.qmc.Sobol",
+    "dimension": 6,
+    "scramble": true,
+    "seed": 20261001,
+    "sample_size": 512,
+    "generation_method": "random_base2(m=9)",
+    "old_external_validation_seed_explicitly_excluded": 20260922
+  },
+  "purpose": "Out-of-design external validation of frozen Linear Regression predictions, frozen shallow Regression Tree predictions, and frozen tree conditional rules.",
+  "not_for": [
+    "Sobol sensitivity-index estimation",
+    "model retraining",
+    "hyperparameter retuning",
+    "rule modification"
+  ],
+  "parameter_order": [
+    "Substitution Erosion Rate",
+    "Capability Recovery Time",
+    "Knowledge Lifetime",
+    "Shortcut Evaluation Effort",
+    "Innovation Maintenance Load",
+    "Knowledge Capacity Gain"
+  ],
+  "parameter_ranges": {
+    "Substitution Erosion Rate": {
+      "lower": 0.4,
+      "upper": 1.0,
+      "distributional_design_assumption": "Uniform design range"
+    },
+    "Capability Recovery Time": {
+      "lower": 0.25,
+      "upper": 0.75,
+      "distributional_design_assumption": "Uniform design range"
+    },
+    "Knowledge Lifetime": {
+      "lower": 0.25,
+      "upper": 0.75,
+      "distributional_design_assumption": "Uniform design range"
+    },
+    "Shortcut Evaluation Effort": {
+      "lower": 0.2,
+      "upper": 0.5,
+      "distributional_design_assumption": "Uniform design range"
+    },
+    "Innovation Maintenance Load": {
+      "lower": 0.25,
+      "upper": 0.75,
+      "distributional_design_assumption": "Uniform design range"
+    },
+    "Knowledge Capacity Gain": {
+      "lower": 0.25,
+      "upper": 0.75,
+      "distributional_design_assumption": "Uniform design range"
+    }
+  },
+  "planned_vensim_evaluations": {
+    "parameter_vectors": 512,
+    "statuses": [
+      "Base",
+      "Adaptive Admission Control",
+      "Protected Evaluation",
+      "Additional Training Time"
+    ],
+    "runs_per_status": 512,
+    "total_new_vensim_runs": 2048,
+    "same_parameter_vectors_used_for_all_statuses": true
+  },
+  "target_convention": {
+    "UCP Time Average Improvement": "Base - Policy",
+    "HCEC Month 60 Improvement": "Policy - Base",
+    "VOKB Month 60 Improvement": "Policy - Base",
+    "AIP Month 60 Improvement": "Policy - Base",
+    "positive_means": "Policy improvement vs Base"
+  },
+  "external_evaluation_plan": {
+    "predictive_metrics": [
+      "MAE",
+      "RMSE",
+      "R-squared",
+      "Median Absolute Error"
+    ],
+    "rule_validation": "Compare actual Vensim outcomes inside each pre-frozen Tree Rule ID with the rule's pre-simulation prediction and directional behavior.",
+    "no_retraining_after_external_results": true,
+    "no_retuning_after_external_results": true,
+    "no_rule_editing_after_external_results": true
+  }
+}
