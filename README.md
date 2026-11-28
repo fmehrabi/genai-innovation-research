@@ -42,11 +42,3 @@ python prepare_workspace.py ../geai_replay --raw /path/to/downloaded/raw_data
 The staging utility verifies file integrity and prepares working copies with documented portability adjustments. Separate working copies should be used for individual analysis stages to preserve frozen reference outputs.
 
 Full end-to-end reproduction has not been independently tested.
-
-## File Integrity
-
-`Release_SHA256_Manifest.csv` records the released file hashes, while `Release_Source_Mapping.csv` documents file provenance and portability adjustments. Historical manifests and quality-control reports are retained as supporting evidence.
-
-## Release Status
-
-Final Vensim models and the corrected Stage 3G script are pending inclusion. The available Stage 3G script (3G.1.0-REBUILD) does not fully reproduce the corrected synthesis report (3G.1.1-CORRECTED).
